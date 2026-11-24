@@ -1,0 +1,17 @@
+[project]
+name = "agentic-document-intelligence"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "HenryLin", email = "48403099+Chun-Yu-Lin@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+agentic-document-intelligence = "agentic_document_intelligence:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
