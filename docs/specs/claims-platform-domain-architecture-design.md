@@ -1,7 +1,6 @@
 # Claims Intelligence Platform — Domain & Architecture Design
 
 - **Status:** Draft for review
-- **Date:** 2026-11-24
 - **Scope:** Business problem, domain model, system architecture, build order, and cross-cutting concerns shared by all modules. Each module (see `docs/initial_build_ideas.md`) gets its own spec → plan → implementation cycle that builds on this document.
 
 ---

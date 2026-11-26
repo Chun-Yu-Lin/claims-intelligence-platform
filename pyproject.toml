@@ -1,17 +1,35 @@
 [project]
-name = "agentic-document-intelligence"
+name = "claims-platform"
 version = "0.1.0"
-description = "Add your description here"
+description = "Claims intake and triage platform for US HO-3 water-damage claims"
 readme = "README.md"
-authors = [
-    { name = "HenryLin", email = "48403099+Chun-Yu-Lin@users.noreply.github.com" }
-]
+authors = [{ name = "HenryLin", email = "jyunyo.lin@gmail.com" }]
 requires-python = ">=3.13"
 dependencies = []
 
-[project.scripts]
-agentic-document-intelligence = "agentic_document_intelligence:main"
+[dependency-groups]
+dev = [
+    "pytest>=9.2",
+    "ruff>=0.17",
+    "testcontainers>=4.15",
+]
 
-[build-system]
-requires = ["uv_build>=0.12.1,<0.13.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["packages/claims_core"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+extend-exclude = ["docs/plans"]  # local-only plan docs (never committed)
+src = ["packages/*/src", "services/*/src", "evals/src"]  # so isort knows our packages are first-party
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib -ra"
+testpaths = ["packages", "services", "evals"]
+markers = ["integration: needs Docker (Postgres via testcontainers)"]
