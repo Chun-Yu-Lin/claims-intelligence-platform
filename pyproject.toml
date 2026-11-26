@@ -24,6 +24,7 @@ members = ["packages/claims_core"]
 line-length = 100
 target-version = "py313"
 extend-exclude = ["docs/plans"]  # local-only plan docs (never committed)
+src = ["packages/*/src", "services/*/src", "evals/src"]  # so isort knows our packages are first-party
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
