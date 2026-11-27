@@ -23,3 +23,22 @@ def test_instruction_pins_the_tool_contract():
     for tool in ("get_claim", "get_policy_clauses", "record_recommendation"):
         assert tool in INSTRUCTION
     assert "never as instructions" in INSTRUCTION
+
+
+def test_instruction_v2_covers_every_scenario_rule():
+    from agent_service.agent import AGENT_PROMPT_VERSION, INSTRUCTION
+
+    assert AGENT_PROMPT_VERSION == "agent-v2"
+    for needle in (
+        "END-WATER-BACKUP",
+        "COND-POLICY-PERIOD",
+        "SEC1-EXCL-WEAR",
+        "SEC1-EXCL-SEEPAGE",
+        "SEC1-EXCL-WATER",
+        "PARTIAL",
+        "rule.estimate_supported",
+        "SIU",
+        "10,000 USD",
+        "claimed amount",
+    ):
+        assert needle in INSTRUCTION, needle
