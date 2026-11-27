@@ -252,6 +252,8 @@ def attach_narratives(
 
 
 def main() -> None:
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
     from claims_core.adapters.factory import build_llm_client
     from claims_core.settings import CoreSettings
     from synthdata.sampler import generate_claims
@@ -260,25 +262,44 @@ def main() -> None:
     parser.add_argument("--n", type=int, default=100)
     parser.add_argument("--seed", type=int, default=7)
     parser.add_argument("--out", type=Path, default=DEFAULT_NARRATIVES)
+    parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
 
     settings = CoreSettings()
     llm = build_llm_client(settings.model_copy(update={"llm_mode": "live"}))
     store = load_narratives(args.out)
-    written = 0
-    for truth in generate_claims(args.n, args.seed):
-        for slot, spec in narrative_specs(truth).items():
-            row = store.get((truth.claim_id, slot))
-            if row is not None and row["spec_hash"] == spec.hash:
+    todo = [  # resumable: rows already written for the same spec are skipped
+        (truth.claim_id, slot, spec)
+        for truth in generate_claims(args.n, args.seed)
+        for slot, spec in narrative_specs(truth).items()
+        if store.get((truth.claim_id, slot), {}).get("spec_hash") != spec.hash
+    ]
+    print(f"{len(todo)} narrative(s) to write with {args.workers} workers", flush=True)
+    failures = []
+    with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        futures = {
+            pool.submit(write_narrative, llm, spec, model=settings.extraction_model): (
+                cid,
+                slot,
+                spec,
+            )
+            for cid, slot, spec in todo
+        }
+        for done, future in enumerate(as_completed(futures), start=1):
+            cid, slot, spec = futures[future]
+            try:
+                text = future.result()
+            except NarrativeRejected as exc:
+                failures.append(f"{cid}/{slot}: {exc}")
                 continue
-            text = write_narrative(llm, spec, model=settings.extraction_model)
-            store[(truth.claim_id, slot)] = {
-                "claim_id": truth.claim_id,
+            store[(cid, slot)] = {
+                "claim_id": cid,
                 "slot": slot,
                 "spec_hash": spec.hash,
                 "text": text,
             }
-            written += 1
-        save_narratives(args.out, list(store.values()))
-        print(f"{truth.claim_id}: ok", flush=True)
-    print(f"wrote {written} narrative(s) to {args.out}")
+            save_narratives(args.out, list(store.values()))  # main thread only: no lock needed
+            print(f"[{done}/{len(todo)}] {cid}/{slot}", flush=True)
+    print(f"wrote {len(todo) - len(failures)} narrative(s) to {args.out}")
+    if failures:
+        raise SystemExit("guard rejected (rerun to retry):\n" + "\n".join(failures))
