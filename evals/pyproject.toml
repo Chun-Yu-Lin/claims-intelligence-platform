@@ -1,0 +1,17 @@
+[project]
+name = "claims-evals"
+version = "0.1.0"
+description = "Evaluation suites and reports"
+requires-python = ">=3.13"
+dependencies = ["claims-core", "synthdata"]
+
+[project.scripts]
+eval-extraction = "claims_evals.extraction_accuracy:main"
+
+[tool.uv.sources]
+claims-core = { workspace = true }
+synthdata = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"

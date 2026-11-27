@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>{{ css }}</style></head>
+<body>
+<header><h1>Lone Star Mutual Insurance</h1><h2>First Notice of Loss - Property</h2></header>
+<table class="kv">
+  <tr><th>Claim reference</th><td>{{ claim_id }}</td></tr>
+  <tr><th>Policy number</th><td>{{ f.policy_number }}</td></tr>
+  <tr><th>Insured</th><td>{{ f.insured_name }}</td></tr>
+  <tr><th>Property address</th><td>{{ f.property_address }}</td></tr>
+  <tr><th>Date of loss</th><td>{{ f.date_of_loss | us_date }}</td></tr>
+  <tr><th>Date reported</th><td>{{ f.reported_date | us_date }}</td></tr>
+  <tr><th>Rooms affected</th><td>{{ f.affected_rooms | join(", ") }}</td></tr>
+  <tr><th>Catastrophe code</th><td>{{ cat_event_code }}</td></tr>
+</table>
+<h3>Description of loss (insured's words)</h3>
+<p>{{ f.loss_description }}</p>
+</body></html>

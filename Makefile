@@ -1,4 +1,7 @@
-.PHONY: sync lint fmt test db-up db-down migrate
+# WeasyPrint on macOS finds Homebrew's pango through this path (harmless elsewhere).
+export DYLD_FALLBACK_LIBRARY_PATH := /opt/homebrew/lib
+
+.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset eval-extraction
 
 sync:
 	uv sync --all-packages
@@ -22,3 +25,32 @@ db-down:
 
 migrate:
 	uv run claims-migrate
+
+synth:
+	uv run synth-generate --out data/synth/v1 --n 20 --seed 7
+
+ingest:
+	uv run claims-ingest --data-dir data/synth/v1
+
+openapi:
+	uv run python -m claims_gateway.export_openapi > services/review_ui/openapi.json
+	cd services/review_ui && npm run gen:api
+
+ui-dev:
+	cd services/review_ui && npm run dev
+
+ui-test:
+	cd services/review_ui && npm run typecheck && npm test
+
+up:
+	docker compose up --build
+
+down:
+	docker compose down
+
+reset:
+	docker compose down -v
+	rm -rf data
+
+eval-extraction:
+	uv run eval-extraction --data-dir data/synth/v1 --out evals/reports/phase1-extraction

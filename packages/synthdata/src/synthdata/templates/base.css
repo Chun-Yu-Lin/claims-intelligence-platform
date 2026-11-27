@@ -1,0 +1,11 @@
+@page { size: Letter; margin: 2cm; }
+body { font-family: "Helvetica", "Arial", sans-serif; font-size: 11pt; color: #111; }
+header { border-bottom: 2px solid #333; margin-bottom: 1em; }
+h1 { font-size: 16pt; margin: 0; }
+h2 { font-size: 12pt; margin: 0.2em 0 0.6em; font-weight: normal; }
+h3 { font-size: 11pt; margin-top: 1.2em; }
+table { border-collapse: collapse; width: 100%; }
+table.kv th { text-align: left; width: 35%; padding: 3px 6px; background: #f2f2f2; }
+table.kv td { padding: 3px 6px; }
+table.grid th, table.grid td { border: 1px solid #999; padding: 4px 6px; text-align: left; }
+tr.total td { font-weight: bold; }

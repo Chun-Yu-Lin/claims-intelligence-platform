@@ -1,0 +1,43 @@
+import time
+
+from google import genai
+from google.genai import types
+
+from claims_core.ports import LLMRequest, LLMResponse
+
+
+class GeminiLLMClient:
+    """LLMClient on the Gemini API. The same SDK targets Vertex AI in Phase 7."""
+
+    def __init__(self, client: genai.Client):
+        self._client = client
+
+    @classmethod
+    def from_api_key(cls, api_key: str) -> "GeminiLLMClient":
+        return cls(genai.Client(api_key=api_key))
+
+    def generate_json(self, request: LLMRequest) -> LLMResponse:
+        start = time.perf_counter()
+        response = self._client.models.generate_content(
+            model=request.model,
+            contents=[
+                types.Part.from_bytes(data=request.document, mime_type=request.mime_type),
+                request.prompt,
+            ],
+            config=types.GenerateContentConfig(
+                temperature=request.temperature,
+                response_mime_type="application/json",
+                response_json_schema=request.json_schema,
+            ),
+        )
+        usage = response.usage_metadata
+        input_tokens = (usage.prompt_token_count or 0) if usage else 0
+        output_tokens = (
+            (usage.candidates_token_count or 0) + (usage.thoughts_token_count or 0) if usage else 0
+        )
+        return LLMResponse(
+            text=response.text or "",
+            input_tokens=input_tokens,
+            output_tokens=output_tokens,
+            latency_ms=int((time.perf_counter() - start) * 1000),
+        )

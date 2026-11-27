@@ -20,4 +20,16 @@ def test_migrate_creates_tables_and_is_idempotent(pg_url):
             r[0]
             for r in conn.execute("SELECT tablename FROM pg_tables WHERE schemaname = 'public'")
         }
-    assert {"schema_migrations", "claims", "claim_status_events"} <= tables
+    assert {
+        "schema_migrations",
+        "claims",
+        "claim_status_events",
+        "policies",
+        "documents",
+        "extraction_runs",
+        "extracted_fields",
+        "check_results",
+        "agent_recommendations",
+        "review_decisions",
+        "tool_call_log",
+    } <= tables

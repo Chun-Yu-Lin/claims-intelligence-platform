@@ -1,0 +1,20 @@
+[project]
+name = "agent-service"
+version = "0.1.0"
+description = "ADK claims-review agent; reaches data only through the claims-gateway"
+requires-python = ">=3.13"
+dependencies = [
+    "claims-core",
+    "google-adk>=2.15",
+    "httpx>=0.28",
+]
+
+[project.scripts]
+agent-service = "agent_service.main:main"
+
+[tool.uv.sources]
+claims-core = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"

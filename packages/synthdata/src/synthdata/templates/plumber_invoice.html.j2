@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>{{ css }}</style></head>
+<body>
+<header><h1>{{ p.vendor_name }}</h1><h2>Licensed Master Plumber - Invoice</h2></header>
+<table class="kv">
+  <tr><th>Invoice number</th><td>{{ p.invoice_number }}</td></tr>
+  <tr><th>Service date</th><td>{{ p.service_date | us_date }}</td></tr>
+  <tr><th>Customer</th><td>{{ customer_name }}</td></tr>
+  <tr><th>Service address</th><td>{{ address }}</td></tr>
+</table>
+<h3>Work performed</h3>
+<p>{{ narrative }}</p>
+<p><strong>Estimated leak duration:</strong> {{ duration_text }}</p>
+<table class="grid">
+  <tr><th>Item</th><th>Amount</th></tr>
+  {% for description, amount in line_items %}
+  <tr><td>{{ description }}</td><td>{{ amount | money }}</td></tr>
+  {% endfor %}
+  <tr class="total"><td>Total due</td><td>{{ p.total_amount | money }}</td></tr>
+</table>
+</body></html>
