@@ -1,13 +1,25 @@
 """What we extract from each document type. Ground truth (synthdata) reuses these models."""
 
 from datetime import date
-from typing import Literal
+from typing import Any, Literal, get_args
 
 from pydantic import BaseModel, Field
 
 from claims_core.domain.enums import DocType
 
-CauseCategory = Literal["sudden_discharge", "gradual_seepage", "external_flood", "other"]
+CauseCategory = Literal[
+    "sudden_discharge",
+    "gradual_seepage",
+    "external_flood",
+    "sewer_backup",
+    "wear_and_tear",
+    "other",
+]
+DamageType = Literal["water_stain", "standing_water", "mold", "sewage"]
+Room = Literal[
+    "kitchen", "main bathroom", "laundry room", "basement", "hallway", "primary bedroom", "other"
+]
+ROOM_NAMES: tuple[str, ...] = get_args(Room)[:-1]
 
 
 class FnolExtraction(BaseModel):
@@ -29,6 +41,9 @@ class DeclarationsExtraction(BaseModel):
     coverage_a_limit: float | None = Field(None, description="Coverage A (Dwelling) limit, USD")
     deductible: float | None = Field(None, description="All-perils deductible, USD")
     endorsements: list[str] = Field(default_factory=list)
+    water_backup_sublimit: float | None = Field(
+        None, description="Water back-up endorsement sublimit, USD; null if no such endorsement"
+    )
 
 
 class PlumberInvoiceExtraction(BaseModel):
@@ -42,13 +57,55 @@ class PlumberInvoiceExtraction(BaseModel):
     total_amount: float | None = Field(None, description="Invoice total due, USD")
 
 
+class MitigationInvoiceExtraction(BaseModel):
+    invoice_number: str | None = None
+    vendor_name: str | None = None
+    start_date: date | None = Field(None, description="First day of water removal and drying")
+    end_date: date | None = Field(None, description="Last day of water removal and drying")
+    cause_description: str | None = None
+    total_amount: float | None = Field(None, description="Invoice total due, USD")
+
+
+class LineItem(BaseModel):
+    description: str | None = None
+    quantity: float | None = None
+    unit_price: float | None = None
+    amount: float | None = None
+
+
+class RepairEstimateExtraction(BaseModel):
+    estimate_date: date | None = None
+    line_items: list[LineItem] = Field(default_factory=list)
+    subtotal: float | None = Field(None, description="Sum of line items before tax, USD")
+    tax: float | None = Field(None, description="Sales tax, USD")
+    total_amount: float | None = Field(None, description="Estimate total including tax, USD")
+
+
+class AdjusterNotesExtraction(BaseModel):
+    inspection_date: date | None = Field(None, description="Date the adjuster inspected the loss")
+    observed_cause_category: CauseCategory | None = None
+    standing_water_observed: bool | None = None
+    affected_rooms: list[str] = Field(default_factory=list)
+
+
+class PhotoObservation(BaseModel):
+    room: Room | None = Field(None, description="Room shown in the photo")
+    damage_type: DamageType | None = None
+    standing_water: bool | None = Field(None, description="Is water pooled on the floor?")
+
+
 EXTRACTION_SCHEMAS: dict[DocType, type[BaseModel]] = {
     DocType.FNOL: FnolExtraction,
     DocType.DECLARATIONS: DeclarationsExtraction,
     DocType.PLUMBER_INVOICE: PlumberInvoiceExtraction,
+    DocType.MITIGATION_INVOICE: MitigationInvoiceExtraction,
+    DocType.REPAIR_ESTIMATE: RepairEstimateExtraction,
+    DocType.ADJUSTER_NOTES: AdjusterNotesExtraction,
+    DocType.PHOTO: PhotoObservation,
 }
 
-# Fields whose correctness decides routing; measured for accuracy and required by the gates.
+# Fields whose correctness decides routing; measured for accuracy and (except photos and
+# NULLABLE_BY_DESIGN) required by the straight-through gates.
 CRITICAL_FIELDS: dict[DocType, tuple[str, ...]] = {
     DocType.FNOL: ("policy_number", "date_of_loss", "reported_date"),
     DocType.DECLARATIONS: (
@@ -57,6 +114,7 @@ CRITICAL_FIELDS: dict[DocType, tuple[str, ...]] = {
         "term_end",
         "coverage_a_limit",
         "deductible",
+        "water_backup_sublimit",
     ),
     DocType.PLUMBER_INVOICE: (
         "service_date",
@@ -64,13 +122,45 @@ CRITICAL_FIELDS: dict[DocType, tuple[str, ...]] = {
         "leak_duration_days",
         "total_amount",
     ),
+    DocType.MITIGATION_INVOICE: ("start_date", "total_amount"),
+    DocType.REPAIR_ESTIMATE: ("subtotal", "tax", "total_amount"),
+    DocType.PHOTO: ("standing_water",),
 }
 
+# Critical fields where null is a legitimate value (most policies have no back-up endorsement).
+# The gates must not treat their null as "weak"; Phase 2b revisits null handling generally.
+NULLABLE_BY_DESIGN = frozenset({"declarations.water_backup_sublimit"})
 
-def field_key(doc_type: DocType, field: str) -> str:
-    return f"{doc_type.value}.{field}"
+
+def doc_key(doc_type: DocType, index: int | None = None) -> str:
+    """Key of one document within a claim: the doc type, or photo_<n> for photos."""
+    return str(doc_type) if index is None else f"{doc_type}_{index}"
+
+
+def field_key(doc: DocType | str, field: str) -> str:
+    return f"{doc}.{field}"
 
 
 ALL_CRITICAL_KEYS: tuple[str, ...] = tuple(
-    field_key(dt, f) for dt, names in CRITICAL_FIELDS.items() for f in names
+    field_key(dt, f) for dt, names in CRITICAL_FIELDS.items() if dt != DocType.PHOTO for f in names
 )
+GATE_CRITICAL_KEYS: tuple[str, ...] = tuple(
+    k for k in ALL_CRITICAL_KEYS if k not in NULLABLE_BY_DESIGN
+)
+
+
+def json_schema(model: type[BaseModel]) -> dict[str, Any]:
+    """The model's JSON schema with every $ref inlined (no $defs for the LLM to resolve)."""
+    schema = model.model_json_schema()
+    defs = schema.pop("$defs", {})
+
+    def inline(node: Any) -> Any:
+        if isinstance(node, dict):
+            if "$ref" in node:
+                return inline(defs[node["$ref"].rsplit("/", 1)[1]])
+            return {k: inline(v) for k, v in node.items()}
+        if isinstance(node, list):
+            return [inline(v) for v in node]
+        return node
+
+    return inline(schema)

@@ -22,11 +22,21 @@
   {
     "clause_id": "SEC1-EXCL-WATER",
     "title": "Water exclusion",
-    "text": "We do not insure loss caused by flood, surface water, waves, tidal water, overflow of a body of water, or spray from any of these, whether or not driven by wind; or water below the surface of the ground that seeps through a foundation, wall, floor or other part of the building."
+    "text": "We do not insure loss caused by flood, surface water, waves, tidal water, overflow of a body of water, or spray from any of these, whether or not driven by wind; water which backs up through sewers or drains or which overflows or is discharged from a sump, sump pump or related equipment; or water below the surface of the ground that seeps through a foundation, wall, floor or other part of the building."
   },
   {
     "clause_id": "SEC1-EXCL-WEAR",
     "title": "Wear and tear",
     "text": "We do not insure loss caused by wear and tear, marring, deterioration, mechanical breakdown, latent defect, rust, corrosion or other gradual deterioration."
+  },
+  {
+    "clause_id": "END-WATER-BACKUP",
+    "title": "Water Back-up and Sump Discharge or Overflow (endorsement)",
+    "text": "When this endorsement is shown in the Declarations, we cover direct physical loss caused by water which backs up through sewers or drains, or which overflows or is discharged from a sump, sump pump or related equipment, even if caused by the mechanical breakdown of a sump pump. The most we pay for this coverage is the water back-up sublimit shown in the Declarations; the amount above the sublimit is not covered."
+  },
+  {
+    "clause_id": "COND-POLICY-PERIOD",
+    "title": "Policy period",
+    "text": "This policy applies only to loss which occurs during the policy period shown in the Declarations. Loss that occurs before the policy period begins or after it ends is not covered."
   }
 ]

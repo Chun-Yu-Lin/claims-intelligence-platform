@@ -214,7 +214,8 @@ The order follows a **walking skeleton**: one claim flows end to end first, then
 |---|---|---|
 | 0. Foundations | git, uv workspace, Docker Compose (Postgres), domain models, state machine with tests, CI for lint and tests | — |
 | 1. Thin slice | About 20 clean claims across 3 scenarios (burst pipe → covered, seepage → excluded, flood → excluded) using FNOL, declarations and plumber invoice. One model with N=3 agreement, 2 rule checks, gateway tools `get_claim` and `record_recommendation` plus the gates, a minimal ADK agent, a bare review UI, and a first extraction-accuracy number. **One command runs everything locally.** | 1, 5, 6, 7 (thin) |
-| 2. Trust layer depth | All doc types plus photos, mess transforms, second model adapter, LLM sense check, calibration (ECE), routing thresholds justified by data, extraction eval suite | 1, 7 |
+| 2a. Realistic data | 100-claim dataset over 8 scenarios, all doc types plus photos, mess transforms, LLM narratives with a fact guard, more rule checks, in-process extraction eval with cassettes, accuracy on clean vs messy docs ([spec](phase-2a-messy-data-design.md)) | 1, 7 |
+| 2b. Trust measurement | Second model adapter, LLM sense check, calibration (ECE), routing thresholds justified by data, consistency and agent evals | 1, 7 |
 | 3. Retrieval + specialist | HO-3 corpus, clause-aware chunking, hybrid search, groundedness, citation and refusal evals, coverage specialist over A2A, reconciliation | 3, 5 |
 | 4. Governed data layer | Iceberg export, legacy migration with a reconciliation report, dbt marts, Spark job with a tuning note, catalog, lineage, PII policy tags, data contracts | 2 |
 | 5. Fraud model | Baseline → calibrated model → cost-based threshold, `/risk-score`, drift baseline, explanations in the UI | 4 |

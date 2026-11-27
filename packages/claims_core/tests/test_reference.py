@@ -10,5 +10,8 @@ def test_clauses_load_with_unique_ids():
         "SEC1-PERIL-ACCIDENTAL-DISCHARGE",
         "SEC1-EXCL-SEEPAGE",
         "SEC1-EXCL-WATER",
+        "SEC1-EXCL-WEAR",
+        "END-WATER-BACKUP",
+        "COND-POLICY-PERIOD",
     } <= set(ids)
     assert all(c.text.strip() for c in clauses)
