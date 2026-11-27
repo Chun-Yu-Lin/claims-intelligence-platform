@@ -1,12 +1,18 @@
 from claims_core.domain.enums import CoveragePosition, Route
 from claims_core.domain.models import AgentRecommendation, CheckResult, ExtractedField
-from claims_core.trust.schemas import ALL_CRITICAL_KEYS
-from claims_gateway.gates import GateConfig, evaluate_gates, is_straight_through
+from claims_core.trust.schemas import GATE_CRITICAL_KEYS
+from claims_gateway.gates import GateConfig, claimed_amount, evaluate_gates, is_straight_through
 
 
-def fields(agreement=1.0, amount=1800.0, **overrides):
-    values = {k: "x" for k in ALL_CRITICAL_KEYS}
-    values["plumber_invoice.total_amount"] = amount
+def fields(agreement=1.0, claimed=1800.0, **overrides):
+    values = {k: "x" for k in GATE_CRITICAL_KEYS}
+    values.update(
+        {
+            "mitigation_invoice.total_amount": claimed / 2,
+            "plumber_invoice.total_amount": claimed / 4,
+            "repair_estimate.total_amount": claimed / 4,
+        }
+    )
     values.update(overrides)
     return {
         k: ExtractedField(
@@ -37,8 +43,7 @@ def names_failed(results):
 
 def test_clean_covered_fast_track_claim_goes_straight_through():
     results = evaluate_gates(rec(), fields(), CHECKS_OK, GateConfig())
-    assert names_failed(results) == []
-    assert is_straight_through(results)
+    assert names_failed(results) == [] and is_straight_through(results)
     risk = next(r for r in results if r.name == "risk_score_below_threshold")
     assert "disabled" in risk.detail
 
@@ -56,21 +61,39 @@ def test_each_gate_can_block():
     assert names_failed(evaluate_gates(rec(route=Route.DESK), fields(), CHECKS_OK, cfg)) == [
         "route_fast_track"
     ]
-    assert names_failed(evaluate_gates(rec(), fields(amount=10_000.01), CHECKS_OK, cfg)) == [
+    assert names_failed(evaluate_gates(rec(), fields(claimed=10_000.01), CHECKS_OK, cfg)) == [
         "amount_under_threshold"
     ]
 
 
-def test_missing_or_null_critical_field_blocks():
+def test_amount_is_the_sum_of_the_three_documents():
+    f = fields(claimed=9_000.0, **{"repair_estimate.total_amount": 4_250.0})
+    assert claimed_amount(f) == 11_000.0
+    assert "amount_under_threshold" in names_failed(
+        evaluate_gates(rec(), f, CHECKS_OK, GateConfig())
+    )
+
+
+def test_missing_critical_field_or_amount_component_blocks():
     f = fields()
     del f["fnol.date_of_loss"]
     assert "critical_fields_confident" in names_failed(
         evaluate_gates(rec(), f, CHECKS_OK, GateConfig())
     )
+    f = fields()
+    del f["repair_estimate.total_amount"]
+    assert claimed_amount(f) is None
+    failed = names_failed(evaluate_gates(rec(), f, CHECKS_OK, GateConfig()))
+    assert {"critical_fields_confident", "amount_under_threshold"} <= set(failed)
     f = fields(**{"plumber_invoice.cause_category": None})
     assert "critical_fields_confident" in names_failed(
         evaluate_gates(rec(), f, CHECKS_OK, GateConfig())
     )
+
+
+def test_null_water_backup_sublimit_does_not_block():
+    f = fields(**{"declarations.water_backup_sublimit": None})
+    assert is_straight_through(evaluate_gates(rec(), f, CHECKS_OK, GateConfig()))
 
 
 def test_risk_gate_enabled_without_a_score_blocks():

@@ -5,9 +5,13 @@ from dataclasses import dataclass
 
 from claims_core.domain.enums import CoveragePosition, Route
 from claims_core.domain.models import AgentRecommendation, CheckResult, ExtractedField
-from claims_core.trust.schemas import ALL_CRITICAL_KEYS
+from claims_core.trust.schemas import GATE_CRITICAL_KEYS
 
-AMOUNT_FIELD = "plumber_invoice.total_amount"
+AMOUNT_FIELDS = (
+    "mitigation_invoice.total_amount",
+    "plumber_invoice.total_amount",
+    "repair_estimate.total_amount",
+)
 
 
 @dataclass(frozen=True)
@@ -24,6 +28,17 @@ class GateResult:
     detail: str
 
 
+def claimed_amount(fields: Mapping[str, ExtractedField]) -> float | None:
+    """Mitigation + plumber + repair-estimate totals; None if any is missing or not a number."""
+    total = 0.0
+    for key in AMOUNT_FIELDS:
+        value = fields[key].value if key in fields else None
+        if not isinstance(value, int | float) or isinstance(value, bool):
+            return None
+        total += value
+    return round(total, 2)
+
+
 def evaluate_gates(
     rec: AgentRecommendation,
     fields: Mapping[str, ExtractedField],
@@ -32,12 +47,12 @@ def evaluate_gates(
 ) -> list[GateResult]:
     weak = [
         k
-        for k in ALL_CRITICAL_KEYS
+        for k in GATE_CRITICAL_KEYS
         if k not in fields or fields[k].value is None or fields[k].agreement < config.min_agreement
     ]
     flagged = [c.check_id for c in checks if not c.passed]
-    amount = fields[AMOUNT_FIELD].value if AMOUNT_FIELD in fields else None
-    amount_ok = isinstance(amount, int | float) and amount <= config.max_amount
+    amount = claimed_amount(fields)
+    amount_ok = amount is not None and amount <= config.max_amount
 
     results = [
         GateResult(
@@ -57,7 +72,9 @@ def evaluate_gates(
         ),
         GateResult("route_fast_track", rec.route == Route.FAST_TRACK, f"route {rec.route}"),
         GateResult(
-            "amount_under_threshold", amount_ok, f"amount {amount} vs max {config.max_amount}"
+            "amount_under_threshold",
+            amount_ok,
+            f"claimed amount {amount} vs max {config.max_amount}",
         ),
     ]
     if config.risk_gate_enabled:
