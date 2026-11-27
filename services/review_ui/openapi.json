@@ -595,6 +595,17 @@
             "type": "array",
             "title": "Endorsements",
             "default": []
+          },
+          "water_backup_sublimit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Water Backup Sublimit"
           }
         },
         "additionalProperties": false,

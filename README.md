@@ -13,12 +13,12 @@ Prerequisites: Docker, a Gemini API key ([Google AI Studio](https://aistudio.goo
 
 ```bash
 cp .env.example .env    # then set GOOGLE_API_KEY
-make up                 # Postgres, seed 20 synthetic claims, gateway, trust worker, agent, UI
+make up                 # Postgres, seed 20 dev claims (SEED_LIMIT), gateway, trust worker, agent, UI
 ```
 
 - Review UI: <http://localhost:5173>
 - Gateway API docs: <http://localhost:8000/docs> · MCP endpoint: `http://localhost:8000/agent/mcp`
-- Extraction accuracy report: `make eval-extraction` → `evals/reports/phase1-extraction.md`
+- Extraction eval (free, replays recorded model calls): `make synth && make eval-dev` → `evals/reports/phase2a-extraction-dev.md`
 
 ## Development
 
@@ -27,6 +27,17 @@ Prerequisites: uv ≥ 0.12, Docker, Node 24, and on macOS `brew install pango`.
 ```bash
 make sync && make test && make ui-test
 ```
+
+### Synthetic data and evals
+
+```bash
+make synth              # rebuild data/synth/v2 (100 claims) from committed narratives and photos
+make eval-dev           # score extraction on the dev split from recorded calls (no API key)
+make eval-dev-record    # record any missing calls (needs GOOGLE_API_KEY)
+```
+
+One-off generators, which need an API key and whose output is committed:
+`uv run synth-photos` (photo library) and `uv run synth-narratives` (fact-guarded narratives).
 
 ## Results
 
@@ -39,7 +50,7 @@ make sync && make test && make ui-test
 | Cost per claim | ≤$1.50 | Phase 2 (per-run cost already recorded in `extraction_runs`) |
 | Consistency (5 runs) | ≥95% | Phase 2 |
 
-## Known limitations (Phase 1)
+## Known limitations
 
 - Static dev bearer tokens; real identity (OIDC / Workload Identity) arrives in Phase 7.
 - Coverage rules are in the agent prompt; retrieval over policy wording + a coverage specialist arrive in Phase 3.
@@ -48,3 +59,6 @@ make sync && make test && make ui-test
 - No OpenTelemetry tracing yet; logs are structured JSON per service.
 - The agent's model calls have no per-call timeout or retry: a stalled or dropped Gemini call
   uses up the review budget and the claim fails closed to review (2 of 20 in the first run).
+- Gate thresholds and the `rule.estimate_supported` ratio (2.0x) are placeholders until Phase 2b.
+- The dataset is byte-reproducible per platform; recorded eval calls from macOS will not replay
+  against a dataset built on Linux (see ADR 0004).
