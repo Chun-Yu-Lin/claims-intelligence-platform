@@ -18,7 +18,7 @@ dev = [
 package = false
 
 [tool.uv.workspace]
-members = ["packages/claims_core", "packages/synthdata", "services/trust_worker", "services/claims_gateway"]
+members = ["packages/claims_core", "packages/synthdata", "services/trust_worker", "services/claims_gateway", "services/agent_service"]
 
 [tool.ruff]
 line-length = 100
