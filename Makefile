@@ -1,4 +1,7 @@
-.PHONY: sync lint fmt test db-up db-down migrate
+# WeasyPrint on macOS finds Homebrew's pango through this path (harmless elsewhere).
+export DYLD_FALLBACK_LIBRARY_PATH := /opt/homebrew/lib
+
+.PHONY: sync lint fmt test db-up db-down migrate synth
 
 sync:
 	uv sync --all-packages
@@ -22,3 +25,6 @@ db-down:
 
 migrate:
 	uv run claims-migrate
+
+synth:
+	uv run synth-generate --out data/synth/v1 --n 20 --seed 7
