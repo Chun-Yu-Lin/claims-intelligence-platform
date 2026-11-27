@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8272091\",\"insured_name\":\"Dr. Gina Clark MD\",\"property_address\":\"972 Wilson Estates, Port Chad, TX 76199\",\"term_start\":\"2025-04-10\",\"term_end\":\"2026-04-10\",\"coverage_a_limit\":530000.0,\"deductible\":500.0,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":25000.0}",
+  "input_tokens": 754,
+  "output_tokens": 666,
+  "latency_ms": 4459
+}

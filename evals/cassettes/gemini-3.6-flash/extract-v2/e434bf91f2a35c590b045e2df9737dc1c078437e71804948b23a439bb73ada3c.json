@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-72754\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":null,\"end_date\":\"2026-02-22\",\"cause_description\":\"During the recent hard freeze, a water supply pipe burst suddenly after freezing, releasing a large volume of clean water. The water rapidly filled the basement and affected structural materials, flooring, and drywall. Emergency mitigation technicians extracted the standing water and placed professional drying equipment throughout the basement to prevent secondary damage.\",\"total_amount\":2447.19}",
+  "input_tokens": 724,
+  "output_tokens": 1021,
+  "latency_ms": 6344
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6968027\",\"insured_name\":\"Chad Clark\",\"property_address\":\"764 Miller Mission, Port Jessica, TX 76683\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"Noticed a warped floor and musty smell in the main bathroom; water under cabinet.\",\"affected_rooms\":[\"main bathroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 876,
+  "latency_ms": 6299
+}

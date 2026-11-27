@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-69055\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-19\",\"end_date\":\"2026-02-25\",\"cause_description\":\"Water entered the property's basement from the exterior due to heavy snowmelt runoff. An inspection confirmed that the plumbing system was intact and not the source of the intrusion. The cause of loss is classified as exterior surface water entering the structure.\",\"total_amount\":3522.87}",
+  "input_tokens": 724,
+  "output_tokens": 890,
+  "latency_ms": 6152
+}

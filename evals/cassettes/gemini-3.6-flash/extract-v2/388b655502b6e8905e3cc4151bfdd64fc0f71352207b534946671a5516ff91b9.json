@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-18293\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-22\",\"cause_description\":\"A water supply pipe burst suddenly when it froze during the hard freeze. This resulted in sudden water damage throughout the kitchen area. Emergency mitigation technicians extracted the standing water and installed drying equipment to stabilize the property.\",\"total_amount\":2831.42}",
+  "input_tokens": 724,
+  "output_tokens": 452,
+  "latency_ms": 4033
+}

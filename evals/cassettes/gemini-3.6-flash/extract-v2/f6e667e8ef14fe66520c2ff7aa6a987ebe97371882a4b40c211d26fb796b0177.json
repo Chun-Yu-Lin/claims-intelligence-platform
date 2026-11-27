@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9155847\",\"insured_name\":\"Dr. Angel Smith\",\"property_address\":\"46139 Kenneth Trafficway, Port Kellyport, TX 79478\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"A pipe burst in the hallway during the freeze and water spread fast.\",\"affected_rooms\":[\"hallway\"]}",
+  "input_tokens": 724,
+  "output_tokens": 799,
+  "latency_ms": 4952
+}

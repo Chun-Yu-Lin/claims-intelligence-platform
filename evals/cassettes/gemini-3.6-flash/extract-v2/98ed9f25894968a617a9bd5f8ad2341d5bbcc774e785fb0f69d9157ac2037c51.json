@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3209765\",\"insured_name\":\"Denise Cox\",\"property_address\":\"58775 Jeremiah Harbors, New Brandiburgh, TX 77595\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Water came into the laundry room from outside after the snow melted.\",\"affected_rooms\":[\"laundry room\",\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 658,
+  "latency_ms": 5748
+}

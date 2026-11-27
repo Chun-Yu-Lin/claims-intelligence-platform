@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8583595\",\"insured_name\":\"Susan Robinson\",\"property_address\":\"64507 Diana Dale, Lake Bailey, TX 75578\",\"term_start\":\"2025-09-23\",\"term_end\":\"2026-09-23\",\"coverage_a_limit\":385000,\"deductible\":null,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 754,
+  "output_tokens": 882,
+  "latency_ms": 5292
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-85362\",\"vendor_name\":\"Pecan Street Restoration\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-22\",\"cause_description\":\"Water damage in the main bathroom occurred after a slow leak went undetected for weeks. The moisture began to seep into surrounding building materials, causing concealed structural damage. Emergency water mitigation services were performed to extract moisture and thoroughly dry the impacted area.\",\"total_amount\":3515.93}",
+  "input_tokens": 724,
+  "output_tokens": 481,
+  "latency_ms": 5092
+}

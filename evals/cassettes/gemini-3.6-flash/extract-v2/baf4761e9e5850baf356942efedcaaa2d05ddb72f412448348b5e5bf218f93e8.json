@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5983891\",\"insured_name\":\"Sarah Wilson\",\"property_address\":\"3942 Pace Square Apt. 503, North Mikayla, TX 79518\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Water came into the basement from outside after the snow melted.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 450,
+  "latency_ms": 3774
+}

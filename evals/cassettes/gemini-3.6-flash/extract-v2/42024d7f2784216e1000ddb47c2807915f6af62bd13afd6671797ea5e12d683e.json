@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3959999\",\"insured_name\":\"David Schwartz\",\"property_address\":\"340 Lawson Overpass Apt. 517, New Julie, TX 79625\",\"term_start\":\"2025-08-14\",\"term_end\":\"2026-08-14\",\"coverage_a_limit\":380000.0,\"deductible\":500.0,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 695,
+  "latency_ms": 4463
+}

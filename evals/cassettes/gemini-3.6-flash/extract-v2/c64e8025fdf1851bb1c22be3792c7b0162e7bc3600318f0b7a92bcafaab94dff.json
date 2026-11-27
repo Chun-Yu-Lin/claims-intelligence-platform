@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-4594430\",\n  \"insured_name\": \"Jamie Morgan\",\n  \"property_address\": \"228 Candace Locks, Stephensberg, TX 77827\",\n  \"term_start\": \"2025-05-05\",\n  \"term_end\": \"2026-05-05\",\n  \"coverage_a_limit\": 200000,\n  \"deductible\": 500,\n  \"endorsements\": [],\n  \"water_backup_sublimit\": null\n}",
+  "input_tokens": 754,
+  "output_tokens": 677,
+  "latency_ms": 4188
+}

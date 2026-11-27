@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-13203\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-18\",\"end_date\":\"2026-02-24\",\"cause_description\":\"The cause of loss was a slow leak that went undetected for weeks before it was discovered in the basement. Water began to seep into the surrounding building materials, requiring immediate professional mitigation and structural drying services.\",\"total_amount\":2697.96}",
+  "input_tokens": 724,
+  "output_tokens": 506,
+  "latency_ms": 3892
+}

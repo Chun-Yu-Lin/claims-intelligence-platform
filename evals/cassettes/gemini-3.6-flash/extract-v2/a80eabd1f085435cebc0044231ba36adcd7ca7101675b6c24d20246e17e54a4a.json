@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5718349\",\"insured_name\":\"Norman Schaefer\",\"property_address\":\"4855 Jones Prairie Apt. 359, North Bonniemouth, TX 76038\",\"term_start\":\"2025-11-23\",\"term_end\":\"2026-11-23\",\"coverage_a_limit\":525000,\"deductible\":2500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 770,
+  "latency_ms": 4784
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3232180\",\"insured_name\":\"Angela Armstrong\",\"property_address\":\"608 Stanton Greens Suite 881, Anthonyville, TX 76587\",\"term_start\":\"2025-10-06\",\"term_end\":\"2026-10-06\",\"coverage_a_limit\":285000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 975,
+  "latency_ms": 6356
+}

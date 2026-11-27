@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-4322944\",\n  \"insured_name\": \"Dylan Lopez\",\n  \"property_address\": \"977 Matthew Trail, Sandovalmouth, TX 78509\",\n  \"date_of_loss\": \"2026-02-16\",\n  \"reported_date\": \"2026-02-17\",\n  \"loss_description\": \"Water came into the laundry room from outside after the snow melted.\",\n  \"affected_rooms\": [\n    \"laundry room\",\n    \"basement\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 525,
+  "latency_ms": 3826
+}

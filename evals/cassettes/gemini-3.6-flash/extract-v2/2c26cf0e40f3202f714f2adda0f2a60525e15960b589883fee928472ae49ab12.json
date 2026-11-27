@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8312111\",\"insured_name\":\"Mario Lewis\",\"property_address\":\"260 Butler Extensions, Hobbschester, TX 77820\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"An old fitting gave way under the sink in the basement and water leaked out.\",\"affected_rooms\":[\"basement\",\"hallway\"]}",
+  "input_tokens": 724,
+  "output_tokens": 734,
+  "latency_ms": 5373
+}

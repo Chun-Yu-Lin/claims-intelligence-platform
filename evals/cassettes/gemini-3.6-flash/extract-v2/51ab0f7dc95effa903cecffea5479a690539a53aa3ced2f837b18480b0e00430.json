@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-24777\",\"vendor_name\":\"Pecan Street Restoration\",\"start_date\":\"2026-02-18\",\"end_date\":\"2026-02-24\",\"cause_description\":\"Untreated sewage backed up through a floor drain into the main bathroom after a blockage occurred in the municipal sewer line. This sewer backup caused Category 3 black water contamination across the affected flooring and lower wall assemblies. Emergency mitigation technicians extracted the standing wastewater, removed non-salvageable porous building materials, and completed thorough sanitization of the space.\",\"total_amount\":3294.78}",
+  "input_tokens": 724,
+  "output_tokens": 583,
+  "latency_ms": 4640
+}

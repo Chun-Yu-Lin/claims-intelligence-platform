@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9332606\",\"insured_name\":\"Craig Cooper\",\"property_address\":\"788 Traci Lights, Lake Michaelland, TX 76369\",\"term_start\":\"2025-03-25\",\"term_end\":\"2026-03-25\",\"coverage_a_limit\":440000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 632,
+  "latency_ms": 4233
+}

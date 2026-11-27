@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": null,\n  \"vendor_name\": \"Hill Country Drying Co.\",\n  \"start_date\": \"2026-02-17\",\n  \"end_date\": \"2026-02-21\",\n  \"cause_description\": \"Water damage occurred in the basement following a plumbing failure. Upon inspection, an old, corroded pipe fitting failed due to age and long-term wear. Mitigation services were performed to extract water and thoroughly dry the affected building materials.\",\n  \"total_amount\": 3364.13\n}",
+  "input_tokens": 724,
+  "output_tokens": 624,
+  "latency_ms": 5144
+}

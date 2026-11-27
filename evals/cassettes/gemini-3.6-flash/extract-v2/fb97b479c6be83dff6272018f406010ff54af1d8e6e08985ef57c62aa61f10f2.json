@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-10256\",\"vendor_name\":\"Capitol Rooter Co.\",\"service_date\":\"2026-02-16\",\"cause_category\":\"external_flood\",\"leak_duration_days\":null,\"total_amount\":505.99}",
+  "input_tokens": 824,
+  "output_tokens": 668,
+  "latency_ms": 5091
+}

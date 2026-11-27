@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-70187\",\"vendor_name\":\"Capitol Rooter Co.\",\"service_date\":\"2026-02-19\",\"cause_category\":\"sewer_backup\",\"leak_duration_days\":0,\"total_amount\":369.08}",
+  "input_tokens": 824,
+  "output_tokens": 431,
+  "latency_ms": 3818
+}

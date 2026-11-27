@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4923391\",\"insured_name\":\"Danielle Roberts\",\"property_address\":\"85561 Torres Island Apt. 935, Johnview, TX 78841\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the laundry room during the freeze and water spread fast.\",\"affected_rooms\":[\"laundry room\",\"hallway\"]}",
+  "input_tokens": 724,
+  "output_tokens": 904,
+  "latency_ms": 5746
+}

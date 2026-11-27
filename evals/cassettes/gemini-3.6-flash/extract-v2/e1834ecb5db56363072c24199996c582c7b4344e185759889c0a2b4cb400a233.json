@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7430940\",\"insured_name\":\"Charles Kim\",\"property_address\":\"020 Sanchez Land, North Mark, TX 76343\",\"term_start\":\"2025-12-26\",\"term_end\":\"2026-12-26\",\"coverage_a_limit\":315000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 521,
+  "latency_ms": 4859
+}

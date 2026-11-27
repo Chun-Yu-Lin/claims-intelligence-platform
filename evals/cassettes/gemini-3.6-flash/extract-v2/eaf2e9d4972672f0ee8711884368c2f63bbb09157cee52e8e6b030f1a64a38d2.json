@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"INV-43233\",\n  \"vendor_name\": \"Lone Oak Plumbing & Drain\",\n  \"service_date\": null,\n  \"cause_category\": \"sudden_discharge\",\n  \"leak_duration_days\": 0,\n  \"total_amount\": 676.99\n}",
+  "input_tokens": 824,
+  "output_tokens": 453,
+  "latency_ms": 3991
+}

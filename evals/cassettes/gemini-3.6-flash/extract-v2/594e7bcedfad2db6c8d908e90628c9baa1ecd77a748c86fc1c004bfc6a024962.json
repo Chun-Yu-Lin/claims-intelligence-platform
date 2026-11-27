@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6768411\",\"insured_name\":\"Laurie Butler\",\"property_address\":\"42624 Galloway Estate Apt. 373, North Zacharyburgh, TX 75759\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the laundry room during the freeze and water spread fast.\",\"affected_rooms\":[\"laundry room\",\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 1218,
+  "latency_ms": 6739
+}

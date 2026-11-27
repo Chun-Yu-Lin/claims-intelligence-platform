@@ -1,0 +1,6 @@
+{
+  "text": "{\"room\":\"basement\",\"damage_type\":\"sewage\",\"standing_water\":true}",
+  "input_tokens": 1199,
+  "output_tokens": 361,
+  "latency_ms": 4322
+}

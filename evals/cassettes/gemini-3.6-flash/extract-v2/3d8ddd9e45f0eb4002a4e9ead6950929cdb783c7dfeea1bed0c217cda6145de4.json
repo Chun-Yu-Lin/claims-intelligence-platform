@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-88129\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":null,\"end_date\":\"2026-02-20\",\"cause_description\":\"During the recent hard freeze, a water supply pipe froze and ruptured suddenly inside the laundry room. This burst pipe resulted in immediate water damage to the surrounding structure and flooring. Mitigation technicians extracted standing water and placed drying equipment to stabilize the affected area.\",\"total_amount\":3291.31}",
+  "input_tokens": 724,
+  "output_tokens": 957,
+  "latency_ms": 6581
+}

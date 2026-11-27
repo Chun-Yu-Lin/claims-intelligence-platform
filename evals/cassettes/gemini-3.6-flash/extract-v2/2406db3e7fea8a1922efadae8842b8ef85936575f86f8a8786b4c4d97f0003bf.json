@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2091781\",\"insured_name\":\"Diane Gomez\",\"property_address\":\"936 Kathy Wall, South Walterhaven, TX 76827\",\"term_start\":\"2026-01-11\",\"term_end\":\"2027-01-11\",\"coverage_a_limit\":330000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 541,
+  "latency_ms": 4343
+}

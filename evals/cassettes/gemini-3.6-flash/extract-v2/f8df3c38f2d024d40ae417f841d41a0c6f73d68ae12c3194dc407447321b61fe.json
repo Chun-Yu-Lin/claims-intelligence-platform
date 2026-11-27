@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-61892\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-19\",\"end_date\":\"2026-02-24\",\"cause_description\":\"On-site inspection confirmed that water intrusion into the laundry room was caused by exterior snowmelt runoff entering from outside. The water entered the residence as surface water, while all plumbing was inspected and found to be in good working order. Emergency mitigation services were completed to extract water and dry the affected structure.\",\"total_amount\":2321.10}",
+  "input_tokens": 724,
+  "output_tokens": 800,
+  "latency_ms": 5276
+}

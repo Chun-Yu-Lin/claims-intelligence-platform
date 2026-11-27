@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-9595728\",\n  \"insured_name\": \"Heather Martin\",\n  \"property_address\": \"577 May Lake Apt. 529, Davismouth, TX 78497\",\n  \"term_start\": \"2026-01-09\",\n  \"term_end\": \"2027-01-09\",\n  \"coverage_a_limit\": 555000,\n  \"deductible\": 500,\n  \"endorsements\": [],\n  \"water_backup_sublimit\": null\n}",
+  "input_tokens": 754,
+  "output_tokens": 681,
+  "latency_ms": 5316
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3158983\",\"insured_name\":\"Robert Chavez\",\"property_address\":\"0950 Graves Port Apt. 429, East Theresabury, TX 78060\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the kitchen during the freeze and water spread fast.\",\"affected_rooms\":[\"kitchen\"]}",
+  "input_tokens": 724,
+  "output_tokens": 788,
+  "latency_ms": 5113
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9332606\",\"insured_name\":\"Craig Cooper\",\"property_address\":\"788 Traci Lights, Lake Michaelland, TX 76369\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-20\",\"loss_description\":\"A pipe burst in the basement during the freeze and water spread fast.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 835,
+  "latency_ms": 5474
+}

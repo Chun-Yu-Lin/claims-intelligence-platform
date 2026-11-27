@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-92324\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-20\",\"cause_description\":\"Emergency water mitigation services were performed due to a sudden water supply line failure during the hard freeze. A water supply pipe burst in the primary bedroom after freezing, causing immediate physical damage to the surrounding structure and building materials. Mitigation technicians extracted standing water and installed drying equipment to stabilize the area.\",\"total_amount\":1923.21}",
+  "input_tokens": 724,
+  "output_tokens": 630,
+  "latency_ms": 4552
+}

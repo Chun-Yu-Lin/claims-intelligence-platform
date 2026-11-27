@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8189059\",\"insured_name\":\"William Marsh\",\"property_address\":\"001 Todd Trace, Bellland, TX 76519\",\"term_start\":\"2025-12-30\",\"term_end\":\"2026-12-30\",\"coverage_a_limit\":195000,\"deductible\":2500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 822,
+  "latency_ms": 6760
+}

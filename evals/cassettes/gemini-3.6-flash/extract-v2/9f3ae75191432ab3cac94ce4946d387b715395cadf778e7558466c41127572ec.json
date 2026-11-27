@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"INV-81359\",\n  \"vendor_name\": \"Lone Oak Plumbing & Drain\",\n  \"service_date\": \"2026-02-15\",\n  \"cause_category\": \"gradual_seepage\",\n  \"leak_duration_days\": 47,\n  \"total_amount\": 879.2\n}",
+  "input_tokens": 824,
+  "output_tokens": 598,
+  "latency_ms": 3960
+}

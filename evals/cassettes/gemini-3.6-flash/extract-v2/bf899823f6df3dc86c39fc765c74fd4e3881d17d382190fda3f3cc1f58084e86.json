@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4923391\",\"insured_name\":\"Danielle Roberts\",\"property_address\":\"85561 Torres Island Apt. 935, Johnview, TX 78841\",\"term_start\":\"2024-12-30\",\"term_end\":\"2025-12-30\",\"coverage_a_limit\":545000,\"deductible\":1000,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 754,
+  "output_tokens": 860,
+  "latency_ms": 5490
+}

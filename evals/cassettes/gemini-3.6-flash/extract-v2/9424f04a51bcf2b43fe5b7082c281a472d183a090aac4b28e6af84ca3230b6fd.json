@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-7516562\",\n  \"insured_name\": \"Dylan Young\",\n  \"property_address\": \"826 Carol Grove Apt. 412, Elizabethland, TX 79565\",\n  \"date_of_loss\": \"2026-02-16\",\n  \"reported_date\": null,\n  \"loss_description\": \"A pipe burst in the kitchen during the freeze and water spread fast.\",\n  \"affected_rooms\": [\n    \"kitchen\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 587,
+  "latency_ms": 4551
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8312111\",\"insured_name\":\"Mario Lewis\",\"property_address\":\"260 Butler Extensions, Hobbschester, TX 77820\",\"term_start\":\"2025-04-18\",\"term_end\":\"2026-04-18\",\"coverage_a_limit\":440000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 639,
+  "latency_ms": 4762
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-78998\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-18\",\"end_date\":\"2026-02-21\",\"cause_description\":\"Water damage was identified in the main hallway after a plumbing connection failed. An inspection determined that an old, corroded fitting had succumbed to age and gradual wear. Mitigation technicians stabilized the hallway area to prevent secondary damage to the home.\",\"total_amount\":2639.57}",
+  "input_tokens": 724,
+  "output_tokens": 745,
+  "latency_ms": 5420
+}

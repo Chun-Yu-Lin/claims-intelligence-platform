@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5753425\",\"insured_name\":\"Jeremy Rice\",\"property_address\":\"310 Blake Courts, New Steven, TX 76964\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-16\",\"loss_description\":\"Noticed a warped floor and musty smell in the main bathroom; water under cabinet.\",\"affected_rooms\":[\"main bathroom\",\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 1042,
+  "latency_ms": 7166
+}

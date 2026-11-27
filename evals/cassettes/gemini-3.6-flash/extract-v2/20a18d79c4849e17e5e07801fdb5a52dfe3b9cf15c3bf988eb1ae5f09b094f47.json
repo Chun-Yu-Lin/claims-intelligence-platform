@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"MIT-82946\",\n  \"vendor_name\": \"Pecan Street Restoration\",\n  \"start_date\": \"2026-02-19\",\n  \"end_date\": \"2026-02-23\",\n  \"cause_description\": \"Loss occurred when sewage backed up through the floor drain from the municipal sewer line into the residence. The black water discharge heavily impacted the main bathroom, requiring immediate emergency extraction and structural drying. All affected materials were sanitized and disposed of per industry protocols for Category 3 water contamination.\",\n  \"total_amount\": 2154.67\n}",
+  "input_tokens": 724,
+  "output_tokens": 868,
+  "latency_ms": 5872
+}

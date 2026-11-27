@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-24324\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-14\",\"end_date\":\"2026-02-18\",\"cause_description\":\"On-site inspection revealed that a water supply pipe burst suddenly when it froze during the hard freeze. The resulting discharge of clean water impacted the primary bedroom, causing standing water and elevated moisture levels throughout the space. Emergency mitigation protocols were implemented immediately to extract standing water and dry out affected building materials.\",\"total_amount\":2887.31}",
+  "input_tokens": 724,
+  "output_tokens": 574,
+  "latency_ms": 4329
+}

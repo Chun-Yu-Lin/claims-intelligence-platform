@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-8660154\",\n  \"insured_name\": \"Emily Smith\",\n  \"property_address\": \"534 Kelly Locks, South Karen, TX 77950\",\n  \"date_of_loss\": \"2026-02-14\",\n  \"reported_date\": \"2026-02-14\",\n  \"loss_description\": \"A pipe burst in the hallway during the freeze and water spread fast.\",\n  \"affected_rooms\": [\n    \"hallway\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 790,
+  "latency_ms": 5600
+}
