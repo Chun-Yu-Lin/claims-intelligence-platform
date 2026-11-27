@@ -6,7 +6,7 @@ requires-python = ">=3.13"
 dependencies = ["claims-core", "synthdata"]
 
 [project.scripts]
-eval-extraction = "claims_evals.extraction_accuracy:main"
+eval-extraction = "claims_evals.extraction:main"
 
 [tool.uv.sources]
 claims-core = { workspace = true }

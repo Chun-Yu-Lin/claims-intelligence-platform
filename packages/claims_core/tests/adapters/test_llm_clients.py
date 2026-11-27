@@ -82,3 +82,12 @@ def test_gemini_adapter_sends_text_only_when_document_is_empty():
     )
     assert GeminiLLMClient(client).generate_json(req).text == '{"text": "hi"}'
     assert captured["contents"] == ["write"]
+
+
+def test_record_mode_reuses_existing_recordings(tmp_path):
+    CassetteLLMClient(
+        tmp_path, mode="record", inner=FakeLLMClient(lambda req: '{"run": 1}')
+    ).generate_json(request(1))
+    second = FakeLLMClient(lambda req: '{"run": 2}')
+    resp = CassetteLLMClient(tmp_path, mode="record", inner=second).generate_json(request(1))
+    assert resp.text == '{"run": 1}' and second.requests == []

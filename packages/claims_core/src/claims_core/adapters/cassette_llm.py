@@ -37,10 +37,10 @@ class CassetteLLMClient:
 
     def generate_json(self, request: LLMRequest) -> LLMResponse:
         path = self._dir / f"{_key(request)}.json"
-        if self._mode == "replay":
-            if not path.exists():
-                raise CassetteMiss(path.name)
+        if path.exists():  # both modes reuse a recording; record mode pays only for new calls
             return LLMResponse(**json.loads(path.read_text()))
+        if self._mode == "replay":
+            raise CassetteMiss(path.name)
         response = self._inner.generate_json(request)
         self._dir.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(asdict(response), indent=2))
