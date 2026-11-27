@@ -1,0 +1,811 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "claims-gateway",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/healthz": {
+      "get": {
+        "summary": "Healthz",
+        "operationId": "healthz_healthz_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "boolean"
+                  },
+                  "type": "object",
+                  "title": "Response Healthz Healthz Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/review/queue": {
+      "get": {
+        "summary": "Review Queue",
+        "operationId": "review_queue_api_review_queue_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/QueueItem"
+                  },
+                  "type": "array",
+                  "title": "Response Review Queue Api Review Queue Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/claims/{claim_id}": {
+      "get": {
+        "summary": "Get Claim",
+        "operationId": "get_claim_api_claims__claim_id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "claim_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Claim Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClaimView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/policy-clauses": {
+      "get": {
+        "summary": "Policy Clauses",
+        "operationId": "policy_clauses_api_policy_clauses_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PolicyClause"
+                  },
+                  "type": "array",
+                  "title": "Response Policy Clauses Api Policy Clauses Get"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/claims/{claim_id}/decision": {
+      "post": {
+        "summary": "Record Decision",
+        "operationId": "record_decision_api_claims__claim_id__decision_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "claim_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Claim Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DecisionInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StatusOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/agent/lease": {
+      "post": {
+        "summary": "Lease",
+        "operationId": "lease_api_agent_lease_post",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LeaseOut"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/agent/claims/{claim_id}/escalate": {
+      "post": {
+        "summary": "Escalate",
+        "operationId": "escalate_api_agent_claims__claim_id__escalate_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "claim_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Claim Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalateInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StatusOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CheckView": {
+        "properties": {
+          "check_id": {
+            "type": "string",
+            "title": "Check Id"
+          },
+          "passed": {
+            "type": "boolean",
+            "title": "Passed"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason"
+          }
+        },
+        "type": "object",
+        "required": [
+          "check_id",
+          "passed",
+          "reason"
+        ],
+        "title": "CheckView"
+      },
+      "ClaimStatus": {
+        "type": "string",
+        "enum": [
+          "RECEIVED",
+          "EXTRACTED",
+          "CHECKED",
+          "AGENT_REVIEWED",
+          "STRAIGHT_THROUGH",
+          "QA_SAMPLED",
+          "IN_REVIEW",
+          "NEEDS_INFO",
+          "DECIDED",
+          "CLOSED_TRIAGE",
+          "FAILED"
+        ],
+        "title": "ClaimStatus"
+      },
+      "ClaimView": {
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "title": "Claim Id"
+          },
+          "policy_number": {
+            "type": "string",
+            "title": "Policy Number"
+          },
+          "reported_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Reported Date"
+          },
+          "cat_event_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cat Event Code"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ClaimStatus"
+          },
+          "policy": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Policy"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "fields": {
+            "items": {
+              "$ref": "#/components/schemas/FieldView"
+            },
+            "type": "array",
+            "title": "Fields"
+          },
+          "checks": {
+            "items": {
+              "$ref": "#/components/schemas/CheckView"
+            },
+            "type": "array",
+            "title": "Checks"
+          },
+          "recommendation": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RecommendationView"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "decision": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DecisionView"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "claim_id",
+          "policy_number",
+          "reported_date",
+          "cat_event_code",
+          "status",
+          "policy",
+          "fields",
+          "checks",
+          "recommendation",
+          "decision"
+        ],
+        "title": "ClaimView"
+      },
+      "CoveragePosition": {
+        "type": "string",
+        "enum": [
+          "COVERED",
+          "PARTIAL",
+          "NOT_COVERED",
+          "NEEDS_INFO"
+        ],
+        "title": "CoveragePosition"
+      },
+      "DecisionInput": {
+        "properties": {
+          "action": {
+            "$ref": "#/components/schemas/ReviewAction"
+          },
+          "final_route": {
+            "$ref": "#/components/schemas/Route"
+          },
+          "final_coverage": {
+            "$ref": "#/components/schemas/CoveragePosition"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 3,
+            "title": "Reason"
+          }
+        },
+        "type": "object",
+        "required": [
+          "action",
+          "final_route",
+          "final_coverage",
+          "reason"
+        ],
+        "title": "DecisionInput"
+      },
+      "DecisionView": {
+        "properties": {
+          "reviewer": {
+            "type": "string",
+            "title": "Reviewer"
+          },
+          "action": {
+            "$ref": "#/components/schemas/ReviewAction"
+          },
+          "final_route": {
+            "$ref": "#/components/schemas/Route"
+          },
+          "final_coverage": {
+            "$ref": "#/components/schemas/CoveragePosition"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason"
+          }
+        },
+        "type": "object",
+        "required": [
+          "reviewer",
+          "action",
+          "final_route",
+          "final_coverage",
+          "reason"
+        ],
+        "title": "DecisionView"
+      },
+      "EscalateInput": {
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Reason"
+          }
+        },
+        "type": "object",
+        "required": [
+          "reason"
+        ],
+        "title": "EscalateInput"
+      },
+      "FieldView": {
+        "properties": {
+          "field_name": {
+            "type": "string",
+            "title": "Field Name"
+          },
+          "value": {
+            "title": "Value"
+          },
+          "agreement": {
+            "type": "number",
+            "title": "Agreement"
+          },
+          "version": {
+            "type": "integer",
+            "title": "Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "field_name",
+          "value",
+          "agreement",
+          "version"
+        ],
+        "title": "FieldView"
+      },
+      "GateView": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "passed": {
+            "type": "boolean",
+            "title": "Passed"
+          },
+          "detail": {
+            "type": "string",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "passed",
+          "detail"
+        ],
+        "title": "GateView"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "LeaseOut": {
+        "properties": {
+          "claim_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Claim Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "claim_id"
+        ],
+        "title": "LeaseOut"
+      },
+      "Policy": {
+        "properties": {
+          "policy_number": {
+            "type": "string",
+            "title": "Policy Number"
+          },
+          "insured_name": {
+            "type": "string",
+            "title": "Insured Name"
+          },
+          "property_address": {
+            "type": "string",
+            "title": "Property Address"
+          },
+          "term_start": {
+            "type": "string",
+            "format": "date",
+            "title": "Term Start"
+          },
+          "term_end": {
+            "type": "string",
+            "format": "date",
+            "title": "Term End"
+          },
+          "form": {
+            "type": "string",
+            "title": "Form",
+            "default": "HO-3"
+          },
+          "coverage_a_limit": {
+            "type": "string",
+            "title": "Coverage A Limit"
+          },
+          "deductible": {
+            "type": "string",
+            "title": "Deductible"
+          },
+          "endorsements": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Endorsements",
+            "default": []
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "policy_number",
+          "insured_name",
+          "property_address",
+          "term_start",
+          "term_end",
+          "coverage_a_limit",
+          "deductible"
+        ],
+        "title": "Policy"
+      },
+      "PolicyClause": {
+        "properties": {
+          "clause_id": {
+            "type": "string",
+            "title": "Clause Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          }
+        },
+        "type": "object",
+        "required": [
+          "clause_id",
+          "title",
+          "text"
+        ],
+        "title": "PolicyClause"
+      },
+      "QueueItem": {
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "title": "Claim Id"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ClaimStatus"
+          },
+          "reported_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Reported Date"
+          },
+          "route": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Route"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "coverage_position": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CoveragePosition"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "claim_id",
+          "status",
+          "reported_date",
+          "route",
+          "coverage_position"
+        ],
+        "title": "QueueItem"
+      },
+      "RecommendationView": {
+        "properties": {
+          "route": {
+            "$ref": "#/components/schemas/Route"
+          },
+          "coverage_position": {
+            "$ref": "#/components/schemas/CoveragePosition"
+          },
+          "cited_clauses": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Cited Clauses"
+          },
+          "rationale": {
+            "type": "string",
+            "title": "Rationale"
+          },
+          "model": {
+            "type": "string",
+            "title": "Model"
+          },
+          "prompt_version": {
+            "type": "string",
+            "title": "Prompt Version"
+          },
+          "gate_results": {
+            "items": {
+              "$ref": "#/components/schemas/GateView"
+            },
+            "type": "array",
+            "title": "Gate Results"
+          }
+        },
+        "type": "object",
+        "required": [
+          "route",
+          "coverage_position",
+          "cited_clauses",
+          "rationale",
+          "model",
+          "prompt_version",
+          "gate_results"
+        ],
+        "title": "RecommendationView"
+      },
+      "ReviewAction": {
+        "type": "string",
+        "enum": [
+          "APPROVE",
+          "OVERRIDE"
+        ],
+        "title": "ReviewAction"
+      },
+      "Route": {
+        "type": "string",
+        "enum": [
+          "FAST_TRACK",
+          "DESK",
+          "FIELD",
+          "SIU"
+        ],
+        "title": "Route"
+      },
+      "StatusOut": {
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "title": "Claim Id"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ClaimStatus"
+          }
+        },
+        "type": "object",
+        "required": [
+          "claim_id",
+          "status"
+        ],
+        "title": "StatusOut"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    },
+    "securitySchemes": {
+      "HTTPBearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}

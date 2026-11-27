@@ -22,3 +22,5 @@ build/
 
 # Generated data and local object store
 data/
+node_modules/
+services/review_ui/dist/
