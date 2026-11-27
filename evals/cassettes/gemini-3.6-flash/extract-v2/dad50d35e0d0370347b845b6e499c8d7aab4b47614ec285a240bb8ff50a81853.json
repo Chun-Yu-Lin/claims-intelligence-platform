@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9503202\",\"insured_name\":\"Gary Mathis\",\"property_address\":\"3092 Roger Viaduct Suite 748, East Peter, TX 76081\",\"date_of_loss\":null,\"reported_date\":\"2026-02-20\",\"loss_description\":\"A pipe burst in the hallway during the freeze and water spread fast.\",\"affected_rooms\":[\"hallway\",\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 548,
+  "latency_ms": 4835
+}

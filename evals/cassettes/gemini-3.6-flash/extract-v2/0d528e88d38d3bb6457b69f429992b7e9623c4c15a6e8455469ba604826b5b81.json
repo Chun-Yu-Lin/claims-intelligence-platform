@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8955976\",\"insured_name\":\"Susan Mccall\",\"property_address\":\"3103 Wiley Ridges Apt. 165, Christopherbury, TX 77828\",\"term_start\":\"2025-09-17\",\"term_end\":\"2026-09-17\",\"coverage_a_limit\":580000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 746,
+  "latency_ms": 5412
+}

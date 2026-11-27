@@ -41,14 +41,21 @@ One-off generators, which need an API key and whose output is committed:
 
 ## Results
 
-| Measure | Target | Measured (Phase 1, 20 clean synthetic claims) |
+| Measure | Target | Measured (Phase 2a, 50 held-out synthetic claims) |
 |---|---|---|
-| Extraction accuracy (critical fields, clean) | ≥95% | 100.0% ([report](evals/reports/phase1-extraction.md)) |
-| Calibration (ECE) | ≤0.05 | Phase 2 |
-| Auto-route share | ≥50% | Phase 2 |
-| Wrong auto-routes | ≤2% | Phase 2 |
-| Cost per claim | ≤$1.50 | Phase 2 (per-run cost already recorded in `extraction_runs`) |
-| Consistency (5 runs) | ≥95% | Phase 2 |
+| Extraction accuracy (critical fields, clean) | ≥95% | 99.4% on the held-out test split ([report](evals/reports/phase2a-extraction-test.md)) |
+| Extraction accuracy (critical fields, messy) | ≥90% | 98.5% on the held-out test split |
+| Calibration (ECE) | ≤0.05 | Phase 2b |
+| Auto-route share | ≥50% | Phase 2b |
+| Wrong auto-routes | ≤2% | Phase 2b |
+| Cost per claim | ≤$1.50 | $0.07 extraction only (3 runs x 6 docs + photos); agent tokens in Phase 2b |
+| Consistency (5 runs) | ≥95% | Phase 2b |
+
+Every rule check matches its expected flags on the test split (0 false positives, 0 false negatives).
+All 10 test errors are one pattern: three generated photos labelled "water stain, no standing water"
+show a wet, glossy floor, and the model reads them as standing water, mostly with 3/3 agreement.
+That is label noise in the photo library, kept on purpose as a confidently-wrong case for Phase 2b's
+calibration work.
 
 ## Known limitations
 

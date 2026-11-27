@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-30995\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-15\",\"end_date\":\"2026-02-20\",\"cause_description\":\"Water intrusion occurred in the basement due to the failure of an aging plumbing component. A detailed inspection confirmed that the corroded fitting failed as a result of normal wear and tear over time. Mitigation crews extracted the water and dried the structure to prevent secondary damage.\",\"total_amount\":3515.81}",
+  "input_tokens": 724,
+  "output_tokens": 507,
+  "latency_ms": 4202
+}

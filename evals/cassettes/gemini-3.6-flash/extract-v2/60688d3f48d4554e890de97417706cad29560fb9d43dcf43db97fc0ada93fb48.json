@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9872790\",\"insured_name\":\"Jennifer White DDS\",\"property_address\":\"0189 Ariana Wall, Mccannberg, TX 79089\",\"term_start\":\"2025-06-25\",\"term_end\":\"2026-06-25\",\"coverage_a_limit\":220000,\"deductible\":1000,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 754,
+  "output_tokens": 890,
+  "latency_ms": 5727
+}

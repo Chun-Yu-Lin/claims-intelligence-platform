@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-5483241\",\n  \"insured_name\": \"Shane Wiley\",\n  \"property_address\": \"87816 William Trace Apt. 834, North Kurt, TX 75538\",\n  \"date_of_loss\": \"2026-02-18\",\n  \"reported_date\": \"2026-02-21\",\n  \"loss_description\": \"Dirty water came up through the floor drain in the basement.\",\n  \"affected_rooms\": [\n    \"basement\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 576,
+  "latency_ms": 4415
+}

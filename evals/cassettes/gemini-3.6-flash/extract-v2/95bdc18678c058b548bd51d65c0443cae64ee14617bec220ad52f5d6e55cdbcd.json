@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-54166\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-16\",\"end_date\":\"2026-02-21\",\"cause_description\":\"The cause of loss stems from a slow leak originating within the hallway structure. Water began to seep continuously for weeks prior to discovery by the homeowner. Mitigation technicians deployed drying equipment to remediate the resulting moisture damage.\",\"total_amount\":2270.99}",
+  "input_tokens": 724,
+  "output_tokens": 516,
+  "latency_ms": 4585
+}

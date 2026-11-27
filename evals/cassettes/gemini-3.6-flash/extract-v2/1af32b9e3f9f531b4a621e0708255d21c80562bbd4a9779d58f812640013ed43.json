@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3566827\",\"insured_name\":\"Christy Ramirez\",\"property_address\":\"913 Scott Ferry, Josephville, TX 76385\",\"term_start\":\"2025-08-10\",\"term_end\":\"2026-08-10\",\"coverage_a_limit\":485000.0,\"deductible\":1000.0,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 579,
+  "latency_ms": 4307
+}

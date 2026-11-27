@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"MIT-68431\",\n  \"vendor_name\": \"Dry Creek Restoration\",\n  \"start_date\": \"2026-02-16\",\n  \"end_date\": \"2026-02-20\",\n  \"cause_description\": \"During a recent hard freeze, a water supply pipe burst suddenly after freezing. The resulting discharge caused sudden and accidental water damage in the kitchen. Emergency mitigation services were dispatched to extract water and dry out structural components.\",\n  \"total_amount\": 3119.3\n}",
+  "input_tokens": 724,
+  "output_tokens": 596,
+  "latency_ms": 5010
+}

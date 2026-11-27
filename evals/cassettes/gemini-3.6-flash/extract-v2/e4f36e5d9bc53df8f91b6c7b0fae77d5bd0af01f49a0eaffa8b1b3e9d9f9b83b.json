@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-30754\",\"vendor_name\":\"Pecan Street Restoration\",\"start_date\":\"2026-02-15\",\"end_date\":\"2026-02-20\",\"cause_description\":\"Category 3 water damage occurred when sewage backed up through the floor drain from the municipal sewer line into the basement. This backup affected the floor and lower drywall structures throughout the basement level. Emergency mitigation and sanitization services were executed to restore clean and safe conditions.\",\"total_amount\":3433.18}",
+  "input_tokens": 724,
+  "output_tokens": 329,
+  "latency_ms": 4598
+}

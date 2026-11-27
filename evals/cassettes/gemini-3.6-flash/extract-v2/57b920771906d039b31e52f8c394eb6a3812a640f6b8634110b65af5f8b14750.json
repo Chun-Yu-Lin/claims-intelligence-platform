@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-84091\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-16\",\"end_date\":\"2026-02-19\",\"cause_description\":\"Water intrusion occurred in the basement due to snowmelt runoff entering from outside the dwelling. Inspection confirmed that all interior plumbing fixtures and lines were completely intact and functioning normally. The primary cause of loss is classified as exterior surface water entering the property.\",\"total_amount\":1862.78}",
+  "input_tokens": 724,
+  "output_tokens": 341,
+  "latency_ms": 3402
+}

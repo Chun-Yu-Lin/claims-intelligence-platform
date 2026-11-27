@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"MIT-93946\",\n  \"vendor_name\": \"Hill Country Drying Co.\",\n  \"start_date\": \"2026-02-17\",\n  \"end_date\": \"2026-02-23\",\n  \"cause_description\": \"A water supply pipe located in the basement froze and burst suddenly during the hard freeze event. This sudden and accidental discharge of clean water damaged surrounding drywall and flooring. Emergency mitigation services were performed immediately to extract water and dry out the structure.\",\n  \"total_amount\": 2565.63\n}",
+  "input_tokens": 724,
+  "output_tokens": 885,
+  "latency_ms": 6681
+}

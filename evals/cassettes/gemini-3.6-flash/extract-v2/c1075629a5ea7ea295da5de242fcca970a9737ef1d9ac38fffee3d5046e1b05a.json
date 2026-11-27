@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-3264545\",\n  \"insured_name\": \"Olivia Gomez\",\n  \"property_address\": \"91763 Nicole Road, Lake Williamburgh, TX 75616\",\n  \"date_of_loss\": \"2026-02-18\",\n  \"reported_date\": \"2026-02-18\",\n  \"loss_description\": \"A pipe burst in the laundry room during the freeze and water spread fast.\",\n  \"affected_rooms\": [\n    \"laundry room\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 530,
+  "latency_ms": 4525
+}

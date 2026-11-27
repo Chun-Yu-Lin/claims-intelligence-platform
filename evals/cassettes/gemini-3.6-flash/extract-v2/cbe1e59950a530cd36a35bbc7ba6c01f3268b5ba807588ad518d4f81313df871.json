@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-68580\",\"vendor_name\":\"Pecan Street Restoration\",\"start_date\":null,\"end_date\":\"2026-02-24\",\"cause_description\":\"The cause of loss stems from a slow leak originating within the plumbing assembly of the main bathroom. Water continued to seep into the surrounding flooring and framing for weeks before the moisture was detected. Mitigation technicians were deployed to extract standing water and execute structural drying procedures.\",\"total_amount\":3031.51}",
+  "input_tokens": 724,
+  "output_tokens": 742,
+  "latency_ms": 5310
+}

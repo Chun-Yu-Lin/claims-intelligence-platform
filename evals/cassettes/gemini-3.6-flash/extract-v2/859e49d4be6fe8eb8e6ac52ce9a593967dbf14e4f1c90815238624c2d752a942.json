@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-81150\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-18\",\"end_date\":\"2026-02-21\",\"cause_description\":\"The cause of loss was a slow leak that went undetected for weeks, causing moisture to seep into the surrounding building materials. The affected area was concentrated in the main hallway, damaging the subfloor and adjacent wall cavities. Water mitigation services were performed to extract moisture and dry the impacted structure.\",\"total_amount\":2788.96}",
+  "input_tokens": 724,
+  "output_tokens": 692,
+  "latency_ms": 5014
+}

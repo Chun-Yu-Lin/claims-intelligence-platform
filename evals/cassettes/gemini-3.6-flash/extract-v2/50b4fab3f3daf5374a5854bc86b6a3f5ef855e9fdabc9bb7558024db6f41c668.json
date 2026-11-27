@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"estimate_date\": \"2026-02-28\",\n  \"line_items\": [\n    {\n      \"description\": \"Remove and replace drywall (SF)\",\n      \"quantity\": 331,\n      \"unit_price\": 1.51,\n      \"amount\": 499.81\n    },\n    {\n      \"description\": \"Paint walls and ceiling (SF)\",\n      \"quantity\": 238,\n      \"unit_price\": 3.43,\n      \"amount\": 816.34\n    },\n    {\n      \"description\": \"Replace baseboard (LF)\",\n      \"quantity\": 348,\n      \"unit_price\": 2.27,\n      \"amount\": 789.96\n    },\n    {\n      \"description\": \"Replace flooring (SF)\",\n      \"quantity\": 68,\n      \"unit_price\": 6.38,\n      \"amount\": 433.84\n    },\n    {\n      \"description\": \"Debris removal and haul-off (EA)\",\n      \"quantity\": 1,\n      \"unit_price\": 739.86,\n      \"amount\": 739.86\n    }\n  ],\n  \"subtotal\": 3279.81,\n  \"tax\": 270.58,\n  \"total_amount\": 3550.39\n}",
+  "input_tokens": 725,
+  "output_tokens": 950,
+  "latency_ms": 6140
+}

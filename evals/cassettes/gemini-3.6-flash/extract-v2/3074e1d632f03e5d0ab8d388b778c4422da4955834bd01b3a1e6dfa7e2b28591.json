@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"MIT-51226\",\n  \"vendor_name\": \"Pecan Street Restoration\",\n  \"start_date\": \"2026-02-16\",\n  \"end_date\": \"2026-02-21\",\n  \"cause_description\": \"The property experienced water damage in the kitchen resulting from a slow leak. Moisture continued to seep into the surrounding area for weeks before anyone noticed. Standard mitigation procedures were executed to stabilize the structure.\",\n  \"total_amount\": 3561.95\n}",
+  "input_tokens": 724,
+  "output_tokens": 634,
+  "latency_ms": 4825
+}

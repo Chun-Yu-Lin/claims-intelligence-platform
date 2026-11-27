@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3793629\",\"insured_name\":\"Tamara David\",\"property_address\":\"811 Harris Island, Hallhaven, TX 78129\",\"term_start\":\"2025-08-21\",\"term_end\":\"2026-08-21\",\"coverage_a_limit\":505000.0,\"deductible\":null,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 626,
+  "latency_ms": 5542
+}

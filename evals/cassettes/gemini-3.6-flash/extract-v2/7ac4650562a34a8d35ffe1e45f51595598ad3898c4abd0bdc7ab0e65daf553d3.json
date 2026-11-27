@@ -1,0 +1,6 @@
+{
+  "text": "{\"inspection_date\":\"2026-02-22\",\"observed_cause_category\":\"gradual_seepage\",\"standing_water_observed\":false,\"affected_rooms\":[\"kitchen\",\"main bathroom\"]}",
+  "input_tokens": 841,
+  "output_tokens": 447,
+  "latency_ms": 4102
+}

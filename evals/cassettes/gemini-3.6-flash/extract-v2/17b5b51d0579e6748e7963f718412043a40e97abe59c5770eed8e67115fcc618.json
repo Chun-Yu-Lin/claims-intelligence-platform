@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-1721793\",\"insured_name\":\"Robert Brown\",\"property_address\":\"86250 Fuller Plaza, Allenborough, TX 78162\",\"term_start\":\"2025-11-15\",\"term_end\":\"2026-11-15\",\"coverage_a_limit\":220000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 923,
+  "latency_ms": 5417
+}

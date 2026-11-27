@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3375102\",\"insured_name\":\"Garrett Barrera\",\"property_address\":\"646 Bianca Lakes, Tuckerburgh, TX 79390\",\"term_start\":\"2025-04-16\",\"term_end\":\"2026-04-16\",\"coverage_a_limit\":205000.0,\"deductible\":2500.0,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 685,
+  "latency_ms": 5883
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"INV-73731\",\n  \"vendor_name\": \"Capitol Rooter Co.\",\n  \"service_date\": null,\n  \"cause_category\": \"gradual_seepage\",\n  \"leak_duration_days\": 68,\n  \"total_amount\": 617.45\n}",
+  "input_tokens": 824,
+  "output_tokens": 362,
+  "latency_ms": 4583
+}

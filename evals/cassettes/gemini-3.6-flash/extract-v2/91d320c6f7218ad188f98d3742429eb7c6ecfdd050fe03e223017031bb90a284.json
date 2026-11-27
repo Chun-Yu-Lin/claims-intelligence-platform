@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6331199\",\"insured_name\":\"Tristan Bell\",\"property_address\":\"7896 Katie Station, Brandonview, TX 79641\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"An old fitting gave way under the sink in the laundry room and water leaked out.\",\"affected_rooms\":[\"laundry room\",\"primary bedroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 714,
+  "latency_ms": 5447
+}

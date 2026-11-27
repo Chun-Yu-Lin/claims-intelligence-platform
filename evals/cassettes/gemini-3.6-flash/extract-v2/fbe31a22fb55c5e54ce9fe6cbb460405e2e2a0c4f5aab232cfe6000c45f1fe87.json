@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"MIT-32847\",\n  \"vendor_name\": \"Pecan Street Restoration\",\n  \"start_date\": \"2026-02-19\",\n  \"end_date\": \"2026-02-25\",\n  \"cause_description\": \"Water damage occurred in the kitchen area after an old plumbing fitting failed due to age and wear. The original metal component had become severely corroded over time, resulting in an active leak that impacted the surrounding materials. Mitigation technicians extracted standing water and set up drying equipment to stabilize the affected structure.\",\n  \"total_amount\": 2865.44\n}",
+  "input_tokens": 724,
+  "output_tokens": 573,
+  "latency_ms": 5052
+}

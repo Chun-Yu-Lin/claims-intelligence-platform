@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2790874\",\"insured_name\":\"Erika Acosta\",\"property_address\":\"604 Michael Plains, Stephanieton, TX 79486\",\"term_start\":\"2026-03-05\",\"term_end\":\"2027-03-05\",\"coverage_a_limit\":570000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 524,
+  "latency_ms": 5006
+}

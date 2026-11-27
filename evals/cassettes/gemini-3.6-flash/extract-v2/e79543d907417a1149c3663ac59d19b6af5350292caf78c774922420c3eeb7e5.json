@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-61843\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-23\",\"cause_description\":\"Water intrusion occurred in the basement due to surface water entering the property from outside as a result of snowmelt runoff. Comprehensive inspection confirmed that all plumbing lines were intact, fully functional, and not the source of the water. Mitigation services were executed to extract the exterior water and thoroughly dry the impacted area.\",\"total_amount\":3695.95}",
+  "input_tokens": 724,
+  "output_tokens": 818,
+  "latency_ms": 5569
+}

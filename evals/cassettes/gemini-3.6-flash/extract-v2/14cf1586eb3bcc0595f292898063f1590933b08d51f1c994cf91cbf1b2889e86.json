@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9866490\",\"insured_name\":\"Elizabeth Sloan\",\"property_address\":\"145 Christopher Mountains, Whiteburgh, TX 79307\",\"term_start\":\"2025-08-30\",\"term_end\":\"2026-08-30\",\"coverage_a_limit\":595000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 860,
+  "latency_ms": 6523
+}

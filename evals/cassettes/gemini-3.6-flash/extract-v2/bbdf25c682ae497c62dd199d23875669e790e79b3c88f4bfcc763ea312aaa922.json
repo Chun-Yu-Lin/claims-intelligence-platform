@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"MIT-69154\",\n  \"vendor_name\": \"Pecan Street Restoration\",\n  \"start_date\": \"2026-02-19\",\n  \"end_date\": \"2026-02-25\",\n  \"cause_description\": \"During the recent hard freeze, a water supply pipe froze and burst suddenly in the laundry room. The sudden discharge of clean water caused immediate emergency water damage to the surrounding flooring and walls. Mitigation services were performed promptly to extract standing water and dry the affected structure.\",\n  \"total_amount\": 3709.21\n}",
+  "input_tokens": 724,
+  "output_tokens": 459,
+  "latency_ms": 3421
+}

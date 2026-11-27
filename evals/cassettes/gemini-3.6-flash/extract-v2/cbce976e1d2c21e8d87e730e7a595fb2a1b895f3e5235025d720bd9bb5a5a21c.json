@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": null, \"vendor_name\": \"Hill Country Drying Co.\", \"start_date\": \"2026-02-15\", \"end_date\": \"2026-02-20\", \"cause_description\": \"On-site inspection revealed that an aged pipe fitting in the laundry room failed due to normal wear and long-term use. The corroded fitting allowed water to escape, causing moisture damage to the surrounding floor and drywall. Emergency water mitigation services were rendered to extract water and dry the impacted area.\", \"total_amount\": 2981.94}",
+  "input_tokens": 724,
+  "output_tokens": 634,
+  "latency_ms": 4810
+}

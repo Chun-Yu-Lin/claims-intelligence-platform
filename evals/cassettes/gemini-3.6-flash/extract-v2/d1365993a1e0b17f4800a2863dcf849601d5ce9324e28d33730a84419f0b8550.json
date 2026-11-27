@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5137261\",\"insured_name\":\"David Howard\",\"property_address\":\"8610 Park Throughway, New Juliabury, TX 79678\",\"term_start\":\"2025-12-22\",\"term_end\":\"2026-12-22\",\"coverage_a_limit\":305000,\"deductible\":null,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 488,
+  "latency_ms": 4214
+}

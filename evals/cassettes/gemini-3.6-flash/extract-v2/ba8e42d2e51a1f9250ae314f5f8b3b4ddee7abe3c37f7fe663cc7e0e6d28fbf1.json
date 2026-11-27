@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-6601960\",\n  \"insured_name\": \"Kevin Walker\",\n  \"property_address\": \"3120 Nathan Lane, Lake Dianabury, TX 76089\",\n  \"date_of_loss\": \"2026-02-18\",\n  \"reported_date\": \"2026-02-18\",\n  \"loss_description\": \"An old fitting gave way under the sink in the main bathroom and water leaked out.\",\n  \"affected_rooms\": [\n    \"main bathroom\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 839,
+  "latency_ms": 5762
+}

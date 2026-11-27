@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5547205\",\"insured_name\":\"Michael Brooks\",\"property_address\":\"89514 Fox Manors, Stacyshire, TX 78700\",\"term_start\":\"2025-10-28\",\"term_end\":\"2026-10-28\",\"coverage_a_limit\":335000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 540,
+  "latency_ms": 4925
+}

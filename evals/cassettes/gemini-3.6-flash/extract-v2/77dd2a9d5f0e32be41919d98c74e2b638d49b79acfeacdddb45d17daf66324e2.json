@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3264545\",\"insured_name\":\"Olivia Gomez\",\"property_address\":\"91763 Nicole Road, Lake Williamburgh, TX 75616\",\"term_start\":\"2025-09-04\",\"term_end\":\"2026-09-04\",\"coverage_a_limit\":null,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 639,
+  "latency_ms": 4974
+}

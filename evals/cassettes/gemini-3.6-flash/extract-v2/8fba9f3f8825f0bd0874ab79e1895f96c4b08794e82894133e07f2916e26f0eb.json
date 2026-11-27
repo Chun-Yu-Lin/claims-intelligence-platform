@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7718983\",\"insured_name\":\"Andrew Jordan\",\"property_address\":\"5726 Sherry Stravenue, Lake Gregory, TX 79438\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the hallway during the freeze and water spread fast.\",\"affected_rooms\":[\"hallway\",\"kitchen\"]}",
+  "input_tokens": 724,
+  "output_tokens": 642,
+  "latency_ms": 4217
+}

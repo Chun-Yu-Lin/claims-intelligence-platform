@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-85838\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-18\",\"end_date\":\"2026-02-23\",\"cause_description\":\"Category 3 black water sewage backed up through the main floor drain in the basement due to a blockage in the municipal sewer line. Mitigation technicians performed emergency extraction of the standing wastewater and thoroughly sanitized all affected structural elements. This sewer backup resulted in severe contamination requiring immediate emergency response and structural drying.\",\"total_amount\":3595.32}",
+  "input_tokens": 724,
+  "output_tokens": 694,
+  "latency_ms": 4628
+}

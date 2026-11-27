@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3211882\",\"insured_name\":\"Barbara Castro\",\"property_address\":\"1995 Christian Radial, West Codystad, TX 79612\",\"term_start\":\"2025-08-08\",\"term_end\":\"2026-08-08\",\"coverage_a_limit\":null,\"deductible\":2500.0,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000.0}",
+  "input_tokens": 754,
+  "output_tokens": 831,
+  "latency_ms": 5781
+}

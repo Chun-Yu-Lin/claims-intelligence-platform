@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"MIT-17820\",\n  \"vendor_name\": \"Dry Creek Restoration\",\n  \"start_date\": \"2026-02-16\",\n  \"end_date\": \"2026-02-19\",\n  \"cause_description\": \"The property sustained category 3 black water damage when sewage backed up through a floor drain in the laundry room due to an issue with the municipal sewer line. Emergency mitigation crews performed Category 3 biohazard extraction, cleaning, and decontamination of the affected space. Structural drying and sanitization protocols were executed to prevent secondary damage.\",\n  \"total_amount\": 3005.76\n}",
+  "input_tokens": 724,
+  "output_tokens": 571,
+  "latency_ms": 4363
+}

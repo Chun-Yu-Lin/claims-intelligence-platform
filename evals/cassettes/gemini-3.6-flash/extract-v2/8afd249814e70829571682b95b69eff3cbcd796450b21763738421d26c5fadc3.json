@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9721280\",\"insured_name\":\"Ryan Little\",\"property_address\":\"0615 Garrison Club, Davidton, TX 76107\",\"term_start\":\"2025-06-21\",\"term_end\":\"2026-06-21\",\"coverage_a_limit\":450000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 509,
+  "latency_ms": 4243
+}
