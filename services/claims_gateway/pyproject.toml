@@ -1,0 +1,22 @@
+[project]
+name = "claims-gateway"
+version = "0.1.0"
+description = "The only path to live claims data: MCP for agents, REST for the review UI"
+requires-python = ">=3.13"
+dependencies = [
+    "claims-core",
+    "fastapi>=0.165",
+    "fastmcp>=4.2",
+    "uvicorn>=0.54",
+    "httpx>=0.28",
+]
+
+[project.scripts]
+claims-gateway = "claims_gateway.main:main"
+
+[tool.uv.sources]
+claims-core = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
