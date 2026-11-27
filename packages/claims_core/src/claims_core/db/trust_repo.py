@@ -37,7 +37,7 @@ class TrustRepository:
         with self._pool.connection() as conn:
             rows = conn.execute(
                 "SELECT document_id, claim_id, doc_type, uri, sha256, page_count"
-                " FROM documents WHERE claim_id = %s ORDER BY doc_type",
+                " FROM documents WHERE claim_id = %s ORDER BY doc_type, uri",
                 (claim_id,),
             ).fetchall()
         return [Document(**r) for r in rows]

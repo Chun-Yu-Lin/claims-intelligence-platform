@@ -40,6 +40,7 @@ class Policy(DomainModel):
     coverage_a_limit: Decimal = Field(gt=0)
     deductible: Decimal = Field(ge=0)
     endorsements: tuple[str, ...] = ()
+    water_backup_sublimit: Decimal | None = Field(default=None, gt=0)
 
     @model_validator(mode="after")
     def _term_order(self) -> Self:
@@ -88,7 +89,8 @@ class ExtractionRun(DomainModel):
 
 class ExtractedField(DomainModel):
     claim_id: str
-    field_name: str = Field(pattern=r"^[a-z_]+\.[a-z_]+$")  # "<doc_type>.<field>"
+    # "<doc_key>.<field>"; doc_key is the doc type, or photo_<n> for photos
+    field_name: str = Field(pattern=r"^[a-z_]+[0-9]*\.[a-z_]+$")
     value: Any
     agreement: float = Field(ge=0.0, le=1.0)
     run_ids: tuple[UUID, ...] = ()

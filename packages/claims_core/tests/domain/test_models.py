@@ -148,3 +148,29 @@ def test_review_decision_requires_a_reason():
 
 def test_doc_type_values_are_snake_case():
     assert DocType.PLUMBER_INVOICE.value == "plumber_invoice"
+
+
+def test_photo_field_keys_are_allowed():
+    ExtractedField(
+        claim_id="CLM-0001",
+        field_name="photo_2.standing_water",
+        value=True,
+        agreement=1.0,
+        created_by="system:trust-worker",
+    )
+
+
+def test_policy_water_backup_sublimit_is_optional_and_positive():
+    base = dict(
+        policy_number="HO3-1",
+        insured_name="A",
+        property_address="B",
+        term_start=date(2025, 6, 1),
+        term_end=date(2026, 6, 1),
+        coverage_a_limit=Decimal("300000"),
+        deductible=Decimal("1000"),
+    )
+    assert Policy(**base).water_backup_sublimit is None
+    assert Policy(**base, water_backup_sublimit=Decimal("10000")).water_backup_sublimit == 10000
+    with pytest.raises(ValidationError):
+        Policy(**base, water_backup_sublimit=Decimal("0"))
