@@ -1,3 +1,18 @@
+x-python: &python
+  build:
+    context: .
+    dockerfile: Dockerfile.python
+  image: claims-python:dev
+  env_file:
+    - path: .env
+      required: false  # db-up/db-down work without it; the worker and agent need GOOGLE_API_KEY
+  volumes:
+    - ./data:/data
+
+x-python-env: &python-env
+  DATABASE_URL: postgresql://claims:claims@postgres:5432/claims
+  OBJECT_STORE_ROOT: /data/object_store
+
 services:
   postgres:
     image: postgres:17
@@ -14,6 +29,63 @@ services:
       interval: 2s
       timeout: 3s
       retries: 30
+
+  migrate:
+    <<: *python
+    environment: *python-env
+    command: ["claims-migrate"]
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  seed:
+    <<: *python
+    environment: *python-env
+    command:
+      - sh
+      - -c
+      - >-
+        test -f /data/synth/v1/manifest.jsonl || synth-generate --out /data/synth/v1 --n 20 --seed 7;
+        claims-ingest --data-dir /data/synth/v1
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  gateway:
+    <<: *python
+    environment: *python-env
+    command: ["claims-gateway"]
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/healthz')"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  trust-worker:
+    <<: *python
+    environment: *python-env
+    command: ["trust-worker"]
+    depends_on:
+      seed: { condition: service_completed_successfully }
+
+  agent-service:
+    <<: *python
+    environment:
+      GATEWAY_URL: http://gateway:8000
+      GATEWAY_MCP_URL: http://gateway:8000/agent/mcp
+    command: ["agent-service"]
+    depends_on:
+      gateway: { condition: service_healthy }
+
+  review-ui:
+    build:
+      context: services/review_ui
+    ports:
+      - "5173:5173"
+    depends_on:
+      gateway: { condition: service_healthy }
 
 volumes:
   pgdata: {}

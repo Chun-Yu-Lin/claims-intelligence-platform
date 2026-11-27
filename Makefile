@@ -1,7 +1,7 @@
 # WeasyPrint on macOS finds Homebrew's pango through this path (harmless elsewhere).
 export DYLD_FALLBACK_LIBRARY_PATH := /opt/homebrew/lib
 
-.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test
+.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset
 
 sync:
 	uv sync --all-packages
@@ -41,3 +41,13 @@ ui-dev:
 
 ui-test:
 	cd services/review_ui && npm run typecheck && npm test
+
+up:
+	docker compose up --build
+
+down:
+	docker compose down
+
+reset:
+	docker compose down -v
+	rm -rf data
