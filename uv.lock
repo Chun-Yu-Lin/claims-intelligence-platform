@@ -11,6 +11,7 @@ members = [
     "claims-core",
     "claims-platform",
     "synthdata",
+    "trust-worker",
 ]
 
 [[package]]
@@ -1232,6 +1233,17 @@ sdist = { url = "https://files.pythonhosted.org/packages/b1/1f/cfe2f6b30557c92b3
 wheels = [
     { url = "https://files.pythonhosted.org/packages/52/48/01695a036b695f83fea7aef6955d735db0f517b1c8e25ddb399ac0bdbcbf/tinyhtml5-2.1.0-py3-none-any.whl", hash = "sha256:6e11cfff38515834268daf89d5f85bbde0b6dd02e8d9e212d1385c2289b89f0a", size = 39686, upload-time = "2026-03-05T17:06:28.498Z" },
 ]
+
+[[package]]
+name = "trust-worker"
+version = "0.1.0"
+source = { editable = "services/trust_worker" }
+dependencies = [
+    { name = "claims-core" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "claims-core", editable = "packages/claims_core" }]
 
 [[package]]
 name = "truststore"

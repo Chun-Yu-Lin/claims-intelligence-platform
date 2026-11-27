@@ -1,0 +1,16 @@
+[project]
+name = "trust-worker"
+version = "0.1.0"
+description = "Extracts and checks claim documents from the Postgres work queue"
+requires-python = ">=3.13"
+dependencies = ["claims-core"]
+
+[project.scripts]
+trust-worker = "trust_worker.main:main"
+
+[tool.uv.sources]
+claims-core = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
