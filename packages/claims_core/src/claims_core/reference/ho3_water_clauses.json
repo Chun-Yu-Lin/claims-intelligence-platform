@@ -1,0 +1,32 @@
+[
+  {
+    "clause_id": "SEC1-COV-A",
+    "title": "Coverage A - Dwelling",
+    "text": "We cover the dwelling on the residence premises shown in the Declarations, including structures attached to the dwelling, against direct physical loss unless the loss is excluded in Section I - Exclusions or limited in Section I - Perils Insured Against."
+  },
+  {
+    "clause_id": "SEC1-PERIL-ACCIDENTAL-DISCHARGE",
+    "title": "Accidental discharge or overflow of water",
+    "text": "We insure against sudden and accidental discharge or overflow of water or steam from within a plumbing, heating, air conditioning or automatic fire protective sprinkler system, or from a household appliance, including loss caused by the freezing of such a system. This includes the cost to tear out and replace any part of the dwelling necessary to repair the system from which the water escaped."
+  },
+  {
+    "clause_id": "SEC1-FREEZING-CONDITION",
+    "title": "Freezing condition",
+    "text": "Loss caused by freezing of a plumbing, heating or air conditioning system is covered only if you used reasonable care to maintain heat in the building or to shut off the water supply and drain all systems and appliances of water."
+  },
+  {
+    "clause_id": "SEC1-EXCL-SEEPAGE",
+    "title": "Constant or repeated seepage or leakage",
+    "text": "We do not insure loss caused by constant or repeated seepage or leakage of water or steam, over a period of 14 or more days, from within a plumbing, heating, air conditioning or automatic fire protective sprinkler system or from within a household appliance, including resulting rot, deterioration or mold."
+  },
+  {
+    "clause_id": "SEC1-EXCL-WATER",
+    "title": "Water exclusion",
+    "text": "We do not insure loss caused by flood, surface water, waves, tidal water, overflow of a body of water, or spray from any of these, whether or not driven by wind; or water below the surface of the ground that seeps through a foundation, wall, floor or other part of the building."
+  },
+  {
+    "clause_id": "SEC1-EXCL-WEAR",
+    "title": "Wear and tear",
+    "text": "We do not insure loss caused by wear and tear, marring, deterioration, mechanical breakdown, latent defect, rust, corrosion or other gradual deterioration."
+  }
+]
