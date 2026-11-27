@@ -1,4 +1,5 @@
 import logging
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 
 from psycopg_pool import ConnectionPool
@@ -6,16 +7,17 @@ from psycopg_pool import ConnectionPool
 from claims_core.db.claims_repo import ClaimRepository
 from claims_core.db.trust_repo import TrustRepository
 from claims_core.domain.enums import ClaimStatus, DocType
-from claims_core.domain.models import Claim, ExtractedField
+from claims_core.domain.models import Claim, Document, ExtractedField, ExtractionRun
 from claims_core.ports import LLMClient, ObjectStore
 from claims_core.trust.agreement import aggregate_document_runs
 from claims_core.trust.checks import run_rule_checks
 from claims_core.trust.extractor import ExtractionConfig, extract_document
 from claims_core.trust.prompts import PROMPT_VERSION
+from claims_core.trust.schemas import doc_key
 
 log = logging.getLogger(__name__)
 ACTOR = "system:trust-worker"
-EXTRACTABLE = frozenset({DocType.FNOL, DocType.DECLARATIONS, DocType.PLUMBER_INVOICE})
+EXTRACTABLE = frozenset(DocType)
 
 
 @dataclass
@@ -29,22 +31,45 @@ class WorkerDeps:
     runs_per_doc: int
     owner: str
     max_attempts: int = 3
+    concurrency: int = 1
+
+
+def _keyed_documents(claim_id: str, deps: WorkerDeps) -> list[tuple[Document, str]]:
+    keyed, photos = [], 0
+    for doc in deps.trust.documents_for_claim(claim_id):  # photos arrive in uri order
+        if doc.doc_type not in EXTRACTABLE:
+            continue
+        if doc.doc_type == DocType.PHOTO:
+            photos += 1
+            keyed.append((doc, doc_key(DocType.PHOTO, photos)))
+        else:
+            keyed.append((doc, doc_key(doc.doc_type)))
+    return keyed
+
+
+def _run(doc: Document, data: bytes, index: int, deps: WorkerDeps) -> ExtractionRun:
+    run = deps.trust.find_run(doc.document_id, deps.config.model, PROMPT_VERSION, index)
+    if run is None:  # cached runs are reused, so a retry never pays twice
+        run = extract_document(deps.llm, doc, data, run_index=index, config=deps.config)
+        deps.trust.save_run(run)
+    return run
 
 
 def _extract_claim(claim_id: str, deps: WorkerDeps) -> list[ExtractedField]:
-    fields: list[ExtractedField] = []
-    for doc in deps.trust.documents_for_claim(claim_id):
-        if doc.doc_type not in EXTRACTABLE:
-            continue
-        data = deps.store.get(doc.uri)
-        runs = []
-        for index in range(1, deps.runs_per_doc + 1):
-            run = deps.trust.find_run(doc.document_id, deps.config.model, PROMPT_VERSION, index)
-            if run is None:
-                run = extract_document(deps.llm, doc, data, run_index=index, config=deps.config)
-                deps.trust.save_run(run)
-            runs.append(run)
-        fields += aggregate_document_runs(claim_id, doc.doc_type, runs, created_by=ACTOR)
+    keyed = _keyed_documents(claim_id, deps)
+    indices = range(1, deps.runs_per_doc + 1)
+    with ThreadPoolExecutor(max_workers=max(1, deps.concurrency)) as pool:
+        futures = {
+            (doc.document_id, i): pool.submit(_run, doc, data, i, deps)
+            for doc, data in ((d, deps.store.get(d.uri)) for d, _ in keyed)
+            for i in indices
+        }
+        fields: list[ExtractedField] = []
+        for doc, key in keyed:
+            runs = [futures[(doc.document_id, i)].result() for i in indices]
+            fields += aggregate_document_runs(
+                claim_id, doc.doc_type, runs, created_by=ACTOR, key=key
+            )
     return fields
 
 

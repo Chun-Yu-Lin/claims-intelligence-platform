@@ -84,3 +84,20 @@ def test_llm_exceptions_exhausting_attempts_raise():
     with pytest.raises(LLMCallFailed, match="3 attempts"):
         extract_document(llm, DOC, b"%PDF", run_index=1, config=CONFIG, sleep=sleeps.append)
     assert sleeps == [1.0, 2.0]
+
+
+def test_photos_are_sent_as_jpeg_and_schemas_are_inlined():
+    from claims_core.trust.extractor import mime_type_for
+
+    assert mime_type_for("file:///data/claims/CLM-1/photo_2.jpg") == "image/jpeg"
+    assert mime_type_for("file:///data/claims/CLM-1/fnol.pdf") == "application/pdf"
+    photo = DOC.model_copy(update={"doc_type": DocType.PHOTO, "uri": "file:///x/photo_1.jpg"})
+    good = json.dumps({"room": "kitchen", "damage_type": "water_stain", "standing_water": False})
+    llm = FakeLLMClient(seq(good))
+    run = extract_document(llm, photo, b"\xff\xd8", run_index=1, config=CONFIG)
+    assert run.output["room"] == "kitchen"
+    assert llm.requests[0].mime_type == "image/jpeg"
+    estimate = DOC.model_copy(update={"doc_type": DocType.REPAIR_ESTIMATE})
+    llm = FakeLLMClient(seq(json.dumps({"total_amount": 10.0})))
+    extract_document(llm, estimate, b"%PDF", run_index=1, config=CONFIG)
+    assert "$defs" not in json.dumps(llm.requests[0].json_schema)

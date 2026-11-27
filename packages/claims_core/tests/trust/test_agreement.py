@@ -48,3 +48,15 @@ def test_aggregate_votes_per_field_and_failed_runs_vote_none():
     assert by_name["plumber_invoice.invoice_number"].value is None
     assert len(by_name["plumber_invoice.total_amount"].run_ids) == 3
     assert len(fields) == 6  # one per PlumberInvoiceExtraction field
+
+
+def test_aggregate_uses_the_doc_key_for_photos():
+    runs = [run({"room": "kitchen", "damage_type": "mold", "standing_water": False})] * 3
+    fields = aggregate_document_runs(
+        "CLM-1", DocType.PHOTO, runs, created_by="system:test", key="photo_2"
+    )
+    assert {f.field_name for f in fields} == {
+        "photo_2.room",
+        "photo_2.damage_type",
+        "photo_2.standing_water",
+    }
