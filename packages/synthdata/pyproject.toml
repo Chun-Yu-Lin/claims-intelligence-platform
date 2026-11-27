@@ -13,6 +13,7 @@ dependencies = [
 
 [project.scripts]
 synth-generate = "synthdata.cli:main"
+synth-narratives = "synthdata.narratives:main"
 
 [tool.uv.sources]
 claims-core = { workspace = true }
