@@ -27,10 +27,10 @@ migrate:
 	uv run claims-migrate
 
 synth:
-	uv run synth-generate --out data/synth/v1 --n 20 --seed 7
+	uv run synth-generate --out data/synth/v2 --n 100 --seed 7
 
 ingest:
-	uv run claims-ingest --data-dir data/synth/v1
+	uv run claims-ingest --data-dir data/synth/v2 --split dev --limit 20
 
 openapi:
 	uv run python -m claims_gateway.export_openapi > services/review_ui/openapi.json
