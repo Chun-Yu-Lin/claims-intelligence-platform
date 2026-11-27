@@ -11,6 +11,7 @@ resolution-markers = [
 members = [
     "agent-service",
     "claims-core",
+    "claims-evals",
     "claims-gateway",
     "claims-platform",
     "synthdata",
@@ -443,6 +444,21 @@ requires-dist = [
     { name = "psycopg", extras = ["binary", "pool"], specifier = ">=3.3" },
     { name = "pydantic", specifier = ">=2.14" },
     { name = "pydantic-settings", specifier = ">=2.6" },
+]
+
+[[package]]
+name = "claims-evals"
+version = "0.1.0"
+source = { editable = "evals" }
+dependencies = [
+    { name = "claims-core" },
+    { name = "synthdata" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "claims-core", editable = "packages/claims_core" },
+    { name = "synthdata", editable = "packages/synthdata" },
 ]
 
 [[package]]

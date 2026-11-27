@@ -1,0 +1,18 @@
+{
+  "n_claims": 20,
+  "overall": 1.0,
+  "per_field": {
+    "fnol.policy_number": 1.0,
+    "fnol.date_of_loss": 1.0,
+    "fnol.reported_date": 1.0,
+    "declarations.policy_number": 1.0,
+    "declarations.term_start": 1.0,
+    "declarations.term_end": 1.0,
+    "declarations.coverage_a_limit": 1.0,
+    "declarations.deductible": 1.0,
+    "plumber_invoice.service_date": 1.0,
+    "plumber_invoice.cause_category": 1.0,
+    "plumber_invoice.leak_duration_days": 1.0,
+    "plumber_invoice.total_amount": 1.0
+  }
+}
