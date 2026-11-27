@@ -1,10 +1,10 @@
-from collections.abc import Iterator, Sequence
-from contextlib import contextmanager
+from collections.abc import Sequence
 from datetime import date
 
 import psycopg
 from psycopg_pool import ConnectionPool
 
+from claims_core.db.tx import transaction
 from claims_core.domain.enums import ClaimStatus
 from claims_core.domain.lifecycle import assert_transition
 from claims_core.domain.models import Claim, ClaimStatusEvent
@@ -26,15 +26,6 @@ class ClaimRepository:
     def __init__(self, pool: ConnectionPool):
         self._pool = pool
 
-    @contextmanager
-    def _tx(self, conn: psycopg.Connection | None) -> Iterator[psycopg.Connection]:
-        """Use the caller's connection/transaction, or open our own."""
-        if conn is not None:
-            yield conn
-            return
-        with self._pool.connection() as own, own.transaction():
-            yield own
-
     def create_claim(
         self,
         *,
@@ -45,7 +36,7 @@ class ClaimRepository:
         actor: str,
         conn: psycopg.Connection | None = None,
     ) -> Claim:
-        with self._tx(conn) as conn:
+        with transaction(self._pool, conn) as conn:
             row = conn.execute(
                 "INSERT INTO claims"
                 " (claim_id, policy_number, reported_date, cat_event_code, status)"
@@ -84,7 +75,7 @@ class ClaimRepository:
         reason: str = "",
         conn: psycopg.Connection | None = None,
     ) -> Claim:
-        with self._tx(conn) as c:
+        with transaction(self._pool, conn) as c:
             row = c.execute(
                 "SELECT status FROM claims WHERE claim_id = %s FOR UPDATE", (claim_id,)
             ).fetchone()
@@ -117,7 +108,7 @@ class ClaimRepository:
     def lease_next(
         self, statuses: Sequence[ClaimStatus], *, owner: str, lease_seconds: int = 600
     ) -> Claim | None:
-        with self._tx(None) as conn:
+        with transaction(self._pool) as conn:
             row = conn.execute(
                 "UPDATE claims SET lease_owner = %(owner)s,"
                 " lease_expires_at = now() + make_interval(secs => %(secs)s),"
@@ -145,7 +136,7 @@ class ClaimRepository:
             ]
         requeued = []
         for claim_id in ids:
-            with self._tx(None) as conn:
+            with transaction(self._pool) as conn:
                 last = conn.execute(
                     "SELECT from_status FROM claim_status_events"
                     " WHERE claim_id = %s AND to_status = %s ORDER BY event_id DESC LIMIT 1",
