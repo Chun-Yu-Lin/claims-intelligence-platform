@@ -29,8 +29,7 @@ Repeat runs of one model share its blind spots. Phase 2b replaces them with **on
 - an LLM narrative sense check;
 - a dataset of conflicting values across documents;
 - showing per-model votes in the UI;
-- cassettes that replay across platforms (Phase 7, ADR 0004);
-- the fraud model and the risk gate (Phase 5).
+- cassettes that replay across platforms (Phase 4, ADR 0004).
 
 ## 2. Cross-model extraction
 

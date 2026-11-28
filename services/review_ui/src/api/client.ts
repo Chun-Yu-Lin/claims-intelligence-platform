@@ -10,7 +10,7 @@ export const ROUTES: Route[] = ["FAST_TRACK", "DESK", "FIELD", "SIU"];
 export const COVERAGES: CoveragePosition[] = ["COVERED", "PARTIAL", "NOT_COVERED", "NEEDS_INFO"];
 
 const BASE = import.meta.env.VITE_GATEWAY_URL ?? "http://localhost:8000";
-// Dev-only static token; real sign-in arrives with the GCP identity work in Phase 7.
+// Dev-only static token; real sign-in arrives with the GCP identity work in Phase 4.
 const TOKEN = import.meta.env.VITE_REVIEWER_TOKEN ?? "dev-reviewer-token";
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {

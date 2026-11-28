@@ -7,7 +7,7 @@ from claims_core.ports import LLMRequest, LLMResponse
 
 
 class GeminiLLMClient:
-    """LLMClient on the Gemini API. The same SDK targets Vertex AI in Phase 7."""
+    """LLMClient on the Gemini API. The same SDK targets Vertex AI in Phase 4."""
 
     def __init__(self, client: genai.Client):
         self._client = client

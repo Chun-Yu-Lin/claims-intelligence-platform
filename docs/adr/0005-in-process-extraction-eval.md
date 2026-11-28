@@ -1,7 +1,7 @@
 # ADR 0005: Run the extraction eval in-process over committed cassettes
 
 - **Status:** Accepted
-- **Spec decision:** Phase 2a spec §8 (supports Module 7 and the Phase 7 CI gate)
+- **Spec decision:** Phase 2a spec §8 (supports Module 5 and the Phase 4 CI gate)
 
 ## Context
 Phase 1 scored extraction from Postgres after the whole stack processed the claims. With 100

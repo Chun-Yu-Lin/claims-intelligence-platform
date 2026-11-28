@@ -106,12 +106,11 @@ forms do cover such ensuing water damage; this dataset's gold labels simplify it
 
 ## Known limitations
 
-- Static dev bearer tokens; real identity (OIDC / Workload Identity) arrives in Phase 7.
+- Static dev bearer tokens; real identity (OIDC / Workload Identity) arrives in Phase 4.
 - The policy corpus is small (40 clauses) and hand-written; search is vector-only, and there is no
   groundedness check of the rationale against the cited wording.
 - The gold labels treat wear-and-tear water damage as fully excluded, unlike real HO-3 ensuing-loss
   wording, so a correct PARTIAL reading counts as a miss.
-- No fraud model: the risk gate is disabled and says so in every recommendation's gate results (Phase 5).
 - No OpenTelemetry tracing yet; logs are structured JSON per service.
 - The synthetic mix is stratified by scenario, not sampled like a freeze surge, so the auto-route
   share cannot reach the 50% target on this dataset (ceiling 34% on test).
