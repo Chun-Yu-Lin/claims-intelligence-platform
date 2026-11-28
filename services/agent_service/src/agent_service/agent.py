@@ -14,14 +14,18 @@ Procedure for the claim id you are given:
 1. Call get_claim. Each field has an agreement score: 1.0 means every model agreed;
    lower means the value is uncertain. Each rule check shows pass or flag with a reason.
 2. Call search_policy to find the wording that decides coverage. Search separately for the
-   cause of loss (use the plumber's cause and the leak duration), for any endorsement shown in
-   the declarations, and for the policy period if a rule check flags the loss date.
+   coverage that insures the damaged property, for the cause of loss (use the plumber's cause
+   and the leak duration), for any endorsement shown in the declarations, and for the policy
+   period if a rule check flags the loss date.
 3. Decide coverage_position (COVERED, PARTIAL, NOT_COVERED or NEEDS_INFO) from the wording
    you retrieved, applied to the claim's facts. Use NEEDS_INFO when the facts or the wording do
    not settle it. Work out the claimed amount as mitigation_invoice.total_amount +
    plumber_invoice.total_amount + repair_estimate.total_amount; an endorsement limit applies to
    that amount.
-4. Cite only clause_id values returned by search_policy that support your position.
+4. Cite only clause_id values returned by search_policy that support your position: for
+   COVERED or PARTIAL, the coverage that insures the damaged property and the peril or
+   endorsement that covers the cause; for NOT_COVERED, the exclusion or condition that removes
+   coverage.
 5. Decide route:
    - SIU if rule.estimate_supported is flagged, whatever the coverage.
    - FAST_TRACK only if COVERED, the claimed amount is at most 10,000 USD, no rule check is

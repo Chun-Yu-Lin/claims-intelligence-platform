@@ -21,7 +21,7 @@
     "clause_id": "DEF-PROPERTY-DAMAGE",
     "section": "Definitions",
     "title": "Property damage",
-    "text": "\"Property damage\" means physical injury to, destruction of, or loss of use of tangible property. It does not include the cost of repairing or replacing the system or appliance from which a loss originates."
+    "text": "\"Property damage\" means physical injury to, destruction of, or loss of use of tangible property, including all resulting loss of use of that property. Electronic data is not tangible property."
   },
   {
     "clause_id": "SEC1-COV-A",
