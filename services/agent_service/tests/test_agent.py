@@ -11,6 +11,8 @@ def test_agent_model_retries_and_times_out():
     assert agent.generate_content_config.http_options.timeout == 45_000
 
 
-def test_instruction_describes_cross_model_agreement():
-    assert AGENT_PROMPT_VERSION == "agent-v3"
+def test_agent_v4_sees_exactly_three_tools():
+    assert AGENT_PROMPT_VERSION == "agent-v4"
     assert "every model agreed" in INSTRUCTION
+    _, toolset = build_agent("gemini-3.6-flash", "http://x/mcp", "t")
+    assert toolset.tool_filter == ["get_claim", "search_policy", "record_recommendation"]
