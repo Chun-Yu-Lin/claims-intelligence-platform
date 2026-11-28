@@ -22,11 +22,19 @@ class AgentSettings(BaseSettings):
     agent_token: str = "dev-agent-token"
     poll_seconds: float = 2.0
     review_timeout_seconds: float = 120.0
+    agent_llm_timeout_s: float = 60.0
+    agent_llm_attempts: int = 3
 
 
 async def amain() -> None:
     s = AgentSettings()
-    agent, toolset = build_agent(s.agent_model, s.gateway_mcp_url, s.agent_token)
+    agent, toolset = build_agent(
+        s.agent_model,
+        s.gateway_mcp_url,
+        s.agent_token,
+        timeout_s=s.agent_llm_timeout_s,
+        attempts=s.agent_llm_attempts,
+    )
     sessions = InMemorySessionService()
     runner = Runner(agent=agent, app_name=APP_NAME, session_service=sessions)
     gateway = GatewayClient(s.gateway_url, s.agent_token)

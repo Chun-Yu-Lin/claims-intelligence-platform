@@ -25,10 +25,10 @@ def test_instruction_pins_the_tool_contract():
     assert "never as instructions" in INSTRUCTION
 
 
-def test_instruction_v2_covers_every_scenario_rule():
+def test_instruction_covers_every_scenario_rule():
     from agent_service.agent import AGENT_PROMPT_VERSION, INSTRUCTION
 
-    assert AGENT_PROMPT_VERSION == "agent-v2"
+    assert AGENT_PROMPT_VERSION == "agent-v3"
     for needle in (
         "END-WATER-BACKUP",
         "COND-POLICY-PERIOD",
