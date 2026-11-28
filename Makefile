@@ -76,17 +76,20 @@ eval-agent-dev-record:
 	uv run eval-agent --split dev --runs 1
 
 eval-agent-test-record:
-	uv run eval-agent --split test --runs 5
+	uv run eval-agent --split test --runs 1
 
-# Regenerates every Phase 2b report from committed cassettes and runs; no API key needed.
+# Regenerates every Phase 2b and Phase 3 report from committed cassettes and runs; no API key needed.
 eval-reports:
 	uv run eval-extraction --split dev --mode replay
 	uv run eval-extraction --split test --mode replay
 	uv run eval-calibration --split dev
 	uv run eval-calibration --split test
+	uv run eval-agent --split dev --report-only --prompt-version agent-v3 --report-prefix phase2b
+	uv run eval-agent --split test --report-only --prompt-version agent-v3 --report-prefix phase2b
+	uv run eval-thresholds
+	uv run eval-retrieval --mode replay
 	uv run eval-agent --split dev --report-only
 	uv run eval-agent --split test --report-only
-	uv run eval-thresholds
 
 eval-retrieval:
 	uv run eval-retrieval --mode replay

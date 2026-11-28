@@ -18,6 +18,7 @@ from claims_core.domain.models import AgentRecommendation, CheckResult, Extracte
 from claims_gateway.gates import GateConfig, evaluate_gates, is_straight_through
 
 WRONG_AUTO_ROUTE_TARGET = 0.02  # domain spec §1.4
+SWEEP_AGENT_VERSION = "agent-v3"  # the dev agent run the Phase 2b sweep chose the gate from
 ESTIMATE_KEY = "repair_estimate.total_amount"
 EVIDENCE_KEYS = ("mitigation_invoice.total_amount", "plumber_invoice.total_amount")
 
@@ -190,14 +191,13 @@ def to_markdown(table: Sequence[dict], chosen: dict | None, ratio: dict) -> str:
 
 
 def main() -> None:
-    from agent_service.agent import AGENT_PROMPT_VERSION
     from claims_core.trust.prompts import PROMPT_VERSION
 
     parser = argparse.ArgumentParser(description="Dev-only threshold sweep")
     parser.add_argument("--results-root", type=Path, default=Path("evals/results"))
     parser.add_argument("--reports-root", type=Path, default=Path("evals/reports"))
     args = parser.parse_args()
-    claims = load_dev_inputs(args.results_root, PROMPT_VERSION, AGENT_PROMPT_VERSION)
+    claims = load_dev_inputs(args.results_root, PROMPT_VERSION, SWEEP_AGENT_VERSION)
     table = sweep_agreement(claims, [1.0, 2 / 3])
     chosen = choose_agreement(table)
     ratio = sweep_ratio(claims)

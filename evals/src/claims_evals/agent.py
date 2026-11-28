@@ -1,4 +1,4 @@
-"""Agent route-and-coverage eval and 5-run consistency (Phase 2b spec §4.3).
+"""Agent route, coverage and citation eval, with N-run consistency (Phase 2b §4.3, Phase 3 §5.2).
 
 Each run rebuilds the slice from scratch in a testcontainer Postgres:
 1. ingest the split;
@@ -19,7 +19,7 @@ import threading
 import time
 from collections import Counter, defaultdict
 from collections.abc import Callable, Sequence
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -28,6 +28,7 @@ TARGETS = {
     "wrong_auto_routes": 0.02,
     "consistency": 0.95,
     "majority_agreement": 0.90,
+    "citation_accuracy": 0.90,  # Phase 3 spec §5.2
 }  # domain spec §1.4
 ESCALATED = ("ESCALATED", "ESCALATED")
 STRAIGHT_THROUGH_STATUSES = ("CLOSED_TRIAGE", "QA_SAMPLED")
@@ -51,6 +52,7 @@ class AgentRow:
     accepted_coverages: list[str]
     input_tokens: int
     output_tokens: int
+    gold_clauses: list[str] = field(default_factory=list)  # empty in agent-v3 rows
 
 
 def _decision(r: AgentRow) -> tuple[str, str]:
@@ -71,6 +73,7 @@ def score(
     straight = [r for r in rows if r.straight_through]
     wrong = [r for r in straight if r.gold_route != "FAST_TRACK" or r.gold_coverage != "COVERED"]
     gold_fast = [r for r in rows if r.gold_route == "FAST_TRACK"]
+    cited_rows = [r for r in rows if r.gold_clauses]
     consistent = majority_ok = 0
     for runs in by_claim.values():
         decisions = [_decision(r) for r in runs]
@@ -80,7 +83,21 @@ def score(
     by_scenario: dict[str, list[AgentRow]] = defaultdict(list)
     for r in rows:
         by_scenario[r.scenario].append(r)
-    return {
+    citations = (  # agent-v3 rows carry no gold clauses, so their reports stay unchanged
+        {
+            "citation_accuracy": sum(
+                r.recorded and set(r.gold_clauses) <= set(r.cited_clauses) for r in cited_rows
+            )
+            / len(cited_rows),
+            "extra_citations": sum(
+                bool(set(r.cited_clauses) - set(r.gold_clauses)) for r in cited_rows
+            )
+            / len(cited_rows),
+        }
+        if cited_rows
+        else {}
+    )
+    return citations | {
         "n_claims": len(by_claim),
         "runs": max(r.run for r in rows) - min(r.run for r in rows) + 1 if rows else 0,
         "route_accuracy": sum(r.recorded and r.route in r.accepted_routes for r in rows) / n,
@@ -115,12 +132,19 @@ def _pct(x: float | None) -> str:
     return "n/a" if x is None else f"{x:.1%}"
 
 
-def to_markdown(report: dict[str, Any], *, split: str, gate: dict[str, Any]) -> str:
+def to_markdown(
+    report: dict[str, Any],
+    *,
+    split: str,
+    gate: dict[str, Any],
+    title: str,
+    prompt_version: str,
+) -> str:
     t = TARGETS
     lines = [
-        f"# Phase 2b agent eval ({split} split)",
+        f"# {title} agent eval ({split} split)",
         "",
-        f"- {report['n_claims']} claims × {report['runs']} run(s); prompt `agent-v3`; gate "
+        f"- {report['n_claims']} claims × {report['runs']} run(s); prompt `{prompt_version}`; gate "
         f"min_agreement {gate['min_agreement']:.4g}, max_amount {gate['max_amount']:,.0f} USD",
         f"- Agent cost per claim review: ${report['agent_cost_per_claim_usd']:.4f}",
         "- Accepted set: the gold route and coverage, plus DESK / NEEDS_INFO when the mess "
@@ -130,6 +154,14 @@ def to_markdown(report: dict[str, Any], *, split: str, gate: dict[str, Any]) -> 
         "|---|---|---|",
         f"| Route accuracy (accepted set) | {_pct(report['route_accuracy'])} | |",
         f"| Coverage accuracy (accepted set) | {_pct(report['coverage_accuracy'])} | |",
+    ]
+    if report.get("citation_accuracy") is not None:
+        lines += [
+            f"| Citation accuracy (all gold clauses cited) | "
+            f"{_pct(report['citation_accuracy'])} | ≥{t['citation_accuracy']:.0%} |",
+            f"| Extra citations (outside the gold set) | {_pct(report['extra_citations'])} | |",
+        ]
+    lines += [
         f"| Auto-route share | {_pct(report['auto_route_share'])} | ≥{t['auto_route_share']:.0%} |",
         f"| Dataset ceiling (gold FAST_TRACK share) | {_pct(report['auto_route_ceiling'])} | |",
         f"| Auto-route recall (of gold FAST_TRACK) | {_pct(report['auto_route_recall'])} | |",
@@ -272,11 +304,13 @@ def run_split(
     from testcontainers.community.postgres import PostgresContainer
 
     from agent_service.main import AgentSettings
+    from claims_core.adapters.embedders import GeminiEmbedder
     from claims_core.adapters.local_object_store import LocalObjectStore
     from claims_core.db.claims_repo import ClaimRepository
     from claims_core.db.connection import create_pool
     from claims_core.db.decision_repo import DecisionRepository
     from claims_core.db.migrate import migrate
+    from claims_core.retrieval import PolicyIndex
     from claims_core.settings import CoreSettings
     from claims_evals.extraction import load_split
     from claims_gateway.app import create_app
@@ -309,6 +343,7 @@ def run_split(
             gate_config=GateConfig(min_agreement=gate_min_agreement, max_amount=gate_max_amount),
             qa_sample_rate=0.0,
             rng=lambda: 0.99,
+            policy_index=PolicyIndex.load(GeminiEmbedder.from_api_key(settings.google_api_key)),
         )
         app = create_app(service, parse_tokens(f"core_agent:{token}"))
         port = _free_port()
@@ -349,6 +384,7 @@ def run_split(
                             accepted_coverages=sorted(c.value for c in truth.accepted_coverages()),
                             input_tokens=u.input_tokens if u else 0,
                             output_tokens=u.output_tokens if u else 0,
+                            gold_clauses=list(truth.gold_clauses),
                         )
                     )
                 progress(f"run {run} done: {len(truths)} claims")
@@ -371,12 +407,16 @@ def main() -> None:
     parser.add_argument("--concurrency", type=int, default=4)
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--report-only", action="store_true", help="re-score runs.jsonl offline")
+    parser.add_argument("--prompt-version", default=AGENT_PROMPT_VERSION)
+    parser.add_argument("--report-prefix", default="phase3")
     parser.add_argument("--results-root", type=Path, default=Path("evals/results"))
     parser.add_argument("--reports-root", type=Path, default=Path("evals/reports"))
     args = parser.parse_args()
 
     gate = GatewaySettings()
-    path = args.results_root / "agent" / args.split / AGENT_PROMPT_VERSION / "runs.jsonl"
+    if not args.report_only and args.prompt_version != AGENT_PROMPT_VERSION:
+        raise SystemExit("live runs use the current agent prompt; use --report-only for others")
+    path = args.results_root / "agent" / args.split / args.prompt_version / "runs.jsonl"
     existing = (
         [AgentRow(**json.loads(x)) for x in path.read_text().splitlines()] if path.exists() else []
     )
@@ -402,7 +442,11 @@ def main() -> None:
     )
     gate_info = {"min_agreement": gate.gate_min_agreement, "max_amount": gate.gate_max_amount}
     args.reports_root.mkdir(parents=True, exist_ok=True)
-    stem = args.reports_root / f"phase2b-agent-{args.split}"
+    stem = args.reports_root / f"{args.report_prefix}-agent-{args.split}"
+    title = args.report_prefix.replace("phase", "Phase ")
+    md = to_markdown(
+        report, split=args.split, gate=gate_info, title=title, prompt_version=args.prompt_version
+    )
     stem.with_suffix(".json").write_text(json.dumps({**report, "gate": gate_info}, indent=2))
-    stem.with_suffix(".md").write_text(to_markdown(report, split=args.split, gate=gate_info))
-    print(to_markdown(report, split=args.split, gate=gate_info))
+    stem.with_suffix(".md").write_text(md)
+    print(md)
