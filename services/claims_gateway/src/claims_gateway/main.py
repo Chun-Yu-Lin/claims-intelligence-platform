@@ -15,7 +15,6 @@ class GatewaySettings(CoreSettings):
     gateway_tokens: str = "core_agent:dev-agent-token,reviewer:dev-reviewer-token"
     gate_min_agreement: float = 1.0  # chosen on dev: evals/reports/phase2b-thresholds-dev.md
     gate_max_amount: float = 10_000.0
-    gate_risk_enabled: bool = False
     qa_sample_rate: float = 0.1
     cors_origins: str = "http://localhost:5173"
     host: str = "0.0.0.0"
@@ -32,7 +31,6 @@ def build_app():
         gate_config=GateConfig(
             min_agreement=s.gate_min_agreement,
             max_amount=s.gate_max_amount,
-            risk_gate_enabled=s.gate_risk_enabled,
         ),
         qa_sample_rate=s.qa_sample_rate,
         policy_index=index,

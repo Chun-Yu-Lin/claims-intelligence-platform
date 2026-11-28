@@ -44,8 +44,13 @@ def names_failed(results):
 def test_clean_covered_fast_track_claim_goes_straight_through():
     results = evaluate_gates(rec(), fields(), CHECKS_OK, GateConfig())
     assert names_failed(results) == [] and is_straight_through(results)
-    risk = next(r for r in results if r.name == "risk_score_below_threshold")
-    assert "disabled" in risk.detail
+    assert [r.name for r in results] == [
+        "critical_fields_confident",
+        "no_check_flags",
+        "coverage_covered",
+        "route_fast_track",
+        "amount_under_threshold",
+    ]
 
 
 def test_each_gate_can_block():
@@ -94,11 +99,6 @@ def test_missing_critical_field_or_amount_component_blocks():
 def test_null_water_backup_sublimit_does_not_block():
     f = fields(**{"declarations.water_backup_sublimit": None})
     assert is_straight_through(evaluate_gates(rec(), f, CHECKS_OK, GateConfig()))
-
-
-def test_risk_gate_enabled_without_a_score_blocks():
-    results = evaluate_gates(rec(), fields(), CHECKS_OK, GateConfig(risk_gate_enabled=True))
-    assert names_failed(results) == ["risk_score_below_threshold"]
 
 
 def test_confident_null_on_a_nullable_key_passes():

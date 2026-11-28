@@ -1,4 +1,4 @@
--- Reference data (Phase 4 replaces the source with the curated lakehouse via reverse ETL).
+-- Reference data.
 CREATE TABLE policies (
     policy_number     TEXT PRIMARY KEY,
     insured_name      TEXT NOT NULL,
