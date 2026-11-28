@@ -1,7 +1,7 @@
 # WeasyPrint on macOS finds Homebrew's pango through this path (harmless elsewhere).
 export DYLD_FALLBACK_LIBRARY_PATH := /opt/homebrew/lib
 
-.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset eval-dev eval-dev-record eval-test eval-test-record
+.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset eval-dev eval-dev-record eval-test eval-test-record eval-calibration eval-thresholds
 
 sync:
 	uv sync --all-packages
@@ -48,9 +48,11 @@ up:
 down:
 	docker compose down
 
+# Keeps data/synth: the Compose seed would otherwise rebuild it inside Linux, where fonts render
+# differently and the macOS-recorded eval cassettes no longer match the PDFs.
 reset:
 	docker compose down -v
-	rm -rf data
+	rm -rf data/object_store
 
 eval-dev:
 	uv run eval-extraction --split dev --mode replay
@@ -63,3 +65,9 @@ eval-test:
 
 eval-test-record:
 	uv run eval-extraction --split test --mode record
+
+eval-calibration:
+	uv run eval-calibration --split dev
+
+eval-thresholds:
+	uv run eval-thresholds
