@@ -27,5 +27,8 @@ narratives and photos are read from committed files. A test rebuilds packets and
   side). Fonts and libjpeg differ between macOS and Linux, so a dataset built in CI will not match
   cassettes recorded on a laptop. Phase 7's CI eval gate must build the dataset and record on
   the same platform, or publish the dataset as an artifact.
+- Deterministic PDFs need WeasyPrint to subset fonts with HarfBuzz (`libharfbuzz-subset0` on
+  Debian/Ubuntu; included with Homebrew's pango). Without it WeasyPrint falls back to fontTools,
+  which stamps the current time into every embedded font, so no two renders match.
 - Narratives are tied to the truth by a spec hash: changing the sampler makes the committed
   narratives stale, and generation fails loudly until `synth-narratives` is rerun.

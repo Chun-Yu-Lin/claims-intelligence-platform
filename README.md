@@ -22,7 +22,8 @@ make up                 # Postgres, seed 20 dev claims (SEED_LIMIT), gateway, tr
 
 ## Development
 
-Prerequisites: uv ≥ 0.12, Docker, Node 24, and on macOS `brew install pango`.
+Prerequisites: uv ≥ 0.12, Docker, Node 24, and pango with HarfBuzz-subset (macOS: `brew install pango`;
+Debian/Ubuntu: `libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0`).
 
 ```bash
 make sync && make test && make ui-test
