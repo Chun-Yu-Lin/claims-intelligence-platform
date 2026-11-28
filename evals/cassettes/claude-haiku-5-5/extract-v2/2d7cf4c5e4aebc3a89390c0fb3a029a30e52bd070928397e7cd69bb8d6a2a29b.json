@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-23681\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-20\",\"cause_description\":\"During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging pressurized water into the residence. The clean water spread directly into the primary bedroom, causing damage to structural materials and building contents. Mitigation technicians performed emergency water extraction and set up drying equipment to stabilize the affected area.\",\"total_amount\":1875.62}",
+  "input_tokens": 2774,
+  "output_tokens": 183,
+  "latency_ms": 1430
+}

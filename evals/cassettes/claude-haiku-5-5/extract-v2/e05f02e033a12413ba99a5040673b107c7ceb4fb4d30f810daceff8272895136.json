@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-95820\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-16\",\"end_date\":\"2026-02-19\",\"cause_description\":\"This water mitigation claim results from a slow leak originating from the plumbing inside the main bathroom. Moisture continued to seep undetected behind the wall for weeks before the homeowner identified the issue. Emergency extraction and drying services were executed to stabilize the property and mitigate further structural damage.\",\"total_amount\":2095.55}",
+  "input_tokens": 2758,
+  "output_tokens": 174,
+  "latency_ms": 2215
+}

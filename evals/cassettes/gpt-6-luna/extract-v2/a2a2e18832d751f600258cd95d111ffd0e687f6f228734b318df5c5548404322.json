@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-93864\",\"vendor_name\":\"Capitol Rooter Co.\",\"service_date\":\"2026-02-17\",\"cause_category\":\"wear_and_tear\",\"leak_duration_days\":9,\"total_amount\":800.49}",
+  "input_tokens": 1704,
+  "output_tokens": 82,
+  "latency_ms": 2208
+}

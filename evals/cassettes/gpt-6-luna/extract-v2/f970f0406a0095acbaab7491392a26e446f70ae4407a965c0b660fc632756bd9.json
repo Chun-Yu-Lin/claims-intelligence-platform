@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5211151\",\"insured_name\":\"Mr. Christopher Henson MD\",\"property_address\":\"26357 Lopez Ramp Suite 348, North Jack, TX 78595\",\"term_start\":\"2025-06-21\",\"term_end\":\"2026-06-21\",\"coverage_a_limit\":605000,\"deductible\":1000,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":5000}",
+  "input_tokens": 3368,
+  "output_tokens": 209,
+  "latency_ms": 3294
+}

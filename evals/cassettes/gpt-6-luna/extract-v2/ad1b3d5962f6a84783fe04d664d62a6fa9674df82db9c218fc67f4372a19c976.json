@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3232180\",\"insured_name\":\"Angela Armstrong\",\"property_address\":\"608 Stanton Greens Suite 881, Anthonyville, TX 76587\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Noticed a warped floor and musty smell in the main bathroom; water under cabinet.\",\"affected_rooms\":[\"main bathroom\",\"hallway\"]}",
+  "input_tokens": 1284,
+  "output_tokens": 127,
+  "latency_ms": 2234
+}

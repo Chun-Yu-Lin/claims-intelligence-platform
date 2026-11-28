@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-56867\",\"vendor_name\":\"Hill Country Plumbing\",\"service_date\":\"2026-02-15\",\"cause_category\":\"gradual_seepage\",\"leak_duration_days\":67,\"total_amount\":688.55}",
+  "input_tokens": 2954,
+  "output_tokens": 81,
+  "latency_ms": 1181
+}

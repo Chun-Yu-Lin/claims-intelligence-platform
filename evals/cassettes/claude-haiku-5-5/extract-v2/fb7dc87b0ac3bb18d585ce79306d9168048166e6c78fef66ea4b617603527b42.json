@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"MIT-59432\", \"vendor_name\": \"Hill Country Drying Co.\", \"start_date\": \"2026-02-15\", \"end_date\": \"2026-02-19\", \"cause_description\": \"Water intrusion occurred when surface water from outdoor snowmelt runoff accumulated around the exterior foundation and entered the structure. The resulting water damage was located entirely in the basement. A thorough inspection confirmed that all interior plumbing was intact and in good working order.\", \"total_amount\": 2651.81}",
+  "input_tokens": 2764,
+  "output_tokens": 174,
+  "latency_ms": 1716
+}

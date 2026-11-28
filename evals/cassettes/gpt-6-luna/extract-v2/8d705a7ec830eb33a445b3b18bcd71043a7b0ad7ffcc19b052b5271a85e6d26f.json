@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4221032\",\"insured_name\":\"Victoria Kelly\",\"property_address\":\"66721 Emily Light Apt. 263, Carlsontown, TX 79715\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-20\",\"loss_description\":\"Dirty water came up through the floor drain in the basement.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 1279,
+  "output_tokens": 120,
+  "latency_ms": 3226
+}

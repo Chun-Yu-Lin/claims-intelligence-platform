@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-41781\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-23\",\"cause_description\":\"Mitigation services were required due to a slow leak that went undetected for weeks before anyone noticed. Moisture continued to seep into the floorboards and surrounding structural materials over this extended timeframe. The damage was concentrated in the main hallway, requiring emergency drying and extraction procedures.\",\"total_amount\":3612.21}",
+  "input_tokens": 2764,
+  "output_tokens": 173,
+  "latency_ms": 1659
+}

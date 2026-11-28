@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2496224\",\"insured_name\":\"Christine Johnson\",\"property_address\":\"592 Megan Mountain Apt. 154, New Lauren, TX 77293\",\"term_start\":\"2025-11-04\",\"term_end\":\"2026-11-04\",\"coverage_a_limit\":295000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2976,
+  "output_tokens": 130,
+  "latency_ms": 1277
+}

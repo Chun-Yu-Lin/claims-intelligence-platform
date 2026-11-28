@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6043814\",\"insured_name\":\"Corey Wallace\",\"property_address\":\"12018 Graham Ridge Suite 568, South Larryville, TX 77224\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":null,\"loss_description\":\"A pipe burst in the primary bedroom during the freeze and water spread fast.\",\"affected_rooms\":[\"primary bedroom\",\"basement\"]}",
+  "input_tokens": 1229,
+  "output_tokens": 122,
+  "latency_ms": 3076
+}

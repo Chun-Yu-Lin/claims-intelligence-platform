@@ -1,0 +1,6 @@
+{
+  "text": "{\"room\": \"primary bedroom\", \"damage_type\": \"water_stain\", \"standing_water\": false}",
+  "input_tokens": 1079,
+  "output_tokens": 146,
+  "latency_ms": 1640
+}

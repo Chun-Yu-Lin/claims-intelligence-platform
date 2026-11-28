@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-23448\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-19\",\"end_date\":\"2026-02-23\",\"cause_description\":\"Water damage occurred in the kitchen due to an old plumbing supply line fitting that failed. Inspection revealed that the fitting had become severely corroded over time and succumbed to normal age and wear. Mitigation services were performed to extract moisture and dry out the affected structural materials.\",\"total_amount\":2780.12}",
+  "input_tokens": 1692,
+  "output_tokens": 151,
+  "latency_ms": 3688
+}

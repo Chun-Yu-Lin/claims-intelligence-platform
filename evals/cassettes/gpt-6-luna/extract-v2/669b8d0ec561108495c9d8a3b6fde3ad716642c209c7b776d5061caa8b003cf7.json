@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-1684771\",\"insured_name\":\"Lauren Shelton\",\"property_address\":\"902 Barnett Isle, New Stephanie, TX 79859\",\"term_start\":\"2025-01-30\",\"term_end\":\"2026-01-30\",\"coverage_a_limit\":null,\"deductible\":2500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":25000}",
+  "input_tokens": 1293,
+  "output_tokens": 140,
+  "latency_ms": 2402
+}

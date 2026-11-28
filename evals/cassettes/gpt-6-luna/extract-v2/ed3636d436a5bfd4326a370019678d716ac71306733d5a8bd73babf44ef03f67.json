@@ -1,0 +1,6 @@
+{
+  "text": "{\"inspection_date\":\"2026-02-20\",\"observed_cause_category\":\"sudden_discharge\",\"standing_water_observed\":true,\"affected_rooms\":[\"laundry room\",\"primary bedroom\"]}",
+  "input_tokens": 1266,
+  "output_tokens": 81,
+  "latency_ms": 2659
+}

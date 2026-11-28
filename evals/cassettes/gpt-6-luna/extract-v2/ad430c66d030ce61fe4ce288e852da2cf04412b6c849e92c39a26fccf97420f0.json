@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9866490\",\"insured_name\":\"Elizabeth Sloan\",\"property_address\":\"145 Christopher Mountains, Whiteburgh, TX 79307\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"Water came into the basement from outside after the snow melted.\",\"affected_rooms\":[\"basement\",\"hallway\"]}",
+  "input_tokens": 1274,
+  "output_tokens": 106,
+  "latency_ms": 2991
+}

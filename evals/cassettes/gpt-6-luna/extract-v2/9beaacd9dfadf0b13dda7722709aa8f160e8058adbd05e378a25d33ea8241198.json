@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-16578\",\"vendor_name\":\"Bluebonnet Pipe Works\",\"service_date\":\"2026-02-17\",\"cause_category\":\"sudden_discharge\",\"leak_duration_days\":0,\"total_amount\":452.18}",
+  "input_tokens": 3392,
+  "output_tokens": 115,
+  "latency_ms": 4298
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3566827\",\"insured_name\":\"Christy Ramirez\",\"property_address\":\"913 Scott Ferry, Josephville, TX 76385\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-14\",\"loss_description\":\"A pipe burst in the laundry room during the freeze and water spread fast.\",\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 2701,
+  "output_tokens": 133,
+  "latency_ms": 2262
+}

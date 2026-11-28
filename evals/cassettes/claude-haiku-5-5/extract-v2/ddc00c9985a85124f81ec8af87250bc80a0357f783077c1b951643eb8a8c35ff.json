@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-26623\",\"vendor_name\":\"Pecan Street Restoration\",\"start_date\":\"2026-02-19\",\"end_date\":\"2026-02-25\",\"cause_description\":\"The cause of loss was identified as a slow leak underneath the supply line in the kitchen area. Water continued to seep into the subfloor and adjacent cabinetry for weeks before the homeowner noticed the damage. Mitigation technicians deployed drying equipment to stabilize the affected structural materials.\",\"total_amount\":4148.56}",
+  "input_tokens": 2771,
+  "output_tokens": 176,
+  "latency_ms": 1722
+}

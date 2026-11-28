@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5919767\",\"insured_name\":\"Maria Roberts\",\"property_address\":\"3700 Hall Creek Suite 238, East Christina, TX 78591\",\"term_start\":\"2025-11-05\",\"term_end\":\"2026-11-05\",\"coverage_a_limit\":335000,\"deductible\":1000,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":5000}",
+  "input_tokens": 1701,
+  "output_tokens": 173,
+  "latency_ms": 3791
+}

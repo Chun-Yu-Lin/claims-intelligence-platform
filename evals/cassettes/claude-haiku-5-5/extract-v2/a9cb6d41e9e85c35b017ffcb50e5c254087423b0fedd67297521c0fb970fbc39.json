@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6318713\",\"insured_name\":\"Christopher Martin\",\"property_address\":\"76267 Kennedy Stravenue Suite 431, Davisburgh, TX 77979\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Dirty water came up through the floor drain in the main bathroom.\",\"affected_rooms\":[\"main bathroom\",\"laundry room\"]}",
+  "input_tokens": 2714,
+  "output_tokens": 146,
+  "latency_ms": 1573
+}

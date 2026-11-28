@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7332596\",\"insured_name\":\"Ashley Williams\",\"property_address\":\"3286 Marsh Key Apt. 051, Brianport, TX 78788\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-16\",\"loss_description\":\"A pipe burst in the basement during the freeze and water spread fast.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 1279,
+  "output_tokens": 113,
+  "latency_ms": 2726
+}

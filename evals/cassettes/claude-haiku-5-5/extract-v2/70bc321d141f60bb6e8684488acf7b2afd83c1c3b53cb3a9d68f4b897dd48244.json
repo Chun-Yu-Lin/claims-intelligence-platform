@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\": \"HO3-4548283\", \"insured_name\": \"Chelsea Figueroa\", \"property_address\": \"9413 Crystal Fords Apt. 969, Murrayport, TX 79961\", \"term_start\": \"2025-09-15\", \"term_end\": \"2026-09-15\", \"coverage_a_limit\": 460000.00, \"deductible\": 500.00, \"endorsements\": [\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"], \"water_backup_sublimit\": 25000.00}",
+  "input_tokens": 3027,
+  "output_tokens": 176,
+  "latency_ms": 2945
+}

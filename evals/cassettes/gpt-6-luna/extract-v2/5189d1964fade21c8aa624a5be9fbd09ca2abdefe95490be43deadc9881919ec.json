@@ -1,0 +1,6 @@
+{
+  "text": "{\"inspection_date\":\"2026-02-21\",\"observed_cause_category\":\"sewer_backup\",\"standing_water_observed\":true,\"affected_rooms\":[\"main bathroom\"]}",
+  "input_tokens": 3361,
+  "output_tokens": 75,
+  "latency_ms": 3276
+}

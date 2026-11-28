@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6331199\",\"insured_name\":\"Tristan Bell\",\"property_address\":\"7896 Katie Station, Brandonview, TX 79641\",\"term_start\":\"2025-07-06\",\"term_end\":\"2026-07-06\",\"coverage_a_limit\":640000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2957,
+  "output_tokens": 122,
+  "latency_ms": 1189
+}

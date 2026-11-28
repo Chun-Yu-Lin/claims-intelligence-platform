@@ -1,0 +1,6 @@
+{
+  "text": "{\"inspection_date\": \"2026-02-20\", \"observed_cause_category\": \"external_flood\", \"standing_water_observed\": true, \"affected_rooms\": [\"hallway\"]}",
+  "input_tokens": 2737,
+  "output_tokens": 60,
+  "latency_ms": 1244
+}

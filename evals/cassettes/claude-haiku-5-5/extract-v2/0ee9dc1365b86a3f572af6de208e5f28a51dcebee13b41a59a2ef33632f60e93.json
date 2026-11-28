@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4124007\",\"insured_name\":\"Steven Perez\",\"property_address\":\"45433 Rivas Flat, Michaelbury, TX 77939\",\"term_start\":\"2025-01-24\",\"term_end\":\"2026-01-24\",\"coverage_a_limit\":195000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2961,
+  "output_tokens": 125,
+  "latency_ms": 2397
+}

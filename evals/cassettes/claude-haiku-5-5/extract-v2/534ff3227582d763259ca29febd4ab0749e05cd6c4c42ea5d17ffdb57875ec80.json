@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2091781\",\"insured_name\":\"Diane Gomez\",\"property_address\":\"936 Kathy Wall, South Walterhaven, TX 76827\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"Water came into the hallway from outside after the snow melted.\",\"affected_rooms\":[\"hallway\"]}",
+  "input_tokens": 2696,
+  "output_tokens": 128,
+  "latency_ms": 1338
+}

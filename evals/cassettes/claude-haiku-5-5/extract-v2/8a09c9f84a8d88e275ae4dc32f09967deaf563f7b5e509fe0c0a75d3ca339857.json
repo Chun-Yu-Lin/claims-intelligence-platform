@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-48316\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-21\",\"cause_description\":\"Water damage occurred when sewage backed up through the floor drain from the municipal sewer line into the home. The affected area is localized to the basement floor and surrounding drywall. Emergency mitigation services were immediately initiated to extract black water and sanitize the basement.\",\"total_amount\":2266.85}",
+  "input_tokens": 2752,
+  "output_tokens": 162,
+  "latency_ms": 1542
+}

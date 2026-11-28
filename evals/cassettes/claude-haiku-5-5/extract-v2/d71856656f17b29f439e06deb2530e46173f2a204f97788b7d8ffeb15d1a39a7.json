@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9552026\",\"insured_name\":\"Regina Jacobson\",\"property_address\":\"7069 Clark Route Suite 738, East Shawnbury, TX 76927\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"Noticed a warped floor and musty smell in the kitchen; water under cabinet.\",\"affected_rooms\":[\"kitchen\",\"main bathroom\"]}",
+  "input_tokens": 2718,
+  "output_tokens": 309,
+  "latency_ms": 2755
+}

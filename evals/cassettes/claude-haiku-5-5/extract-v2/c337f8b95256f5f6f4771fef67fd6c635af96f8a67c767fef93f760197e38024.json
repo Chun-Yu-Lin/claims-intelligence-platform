@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2248514\",\"insured_name\":\"Brandon Smith\",\"property_address\":\"72918 Brown Port, Port Daniel, TX 78784\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Noticed a warped floor and musty smell in the main bathroom; water under cabinet.\",\"affected_rooms\":[\"main bathroom\",\"basement\"]}",
+  "input_tokens": 2710,
+  "output_tokens": 142,
+  "latency_ms": 2664
+}

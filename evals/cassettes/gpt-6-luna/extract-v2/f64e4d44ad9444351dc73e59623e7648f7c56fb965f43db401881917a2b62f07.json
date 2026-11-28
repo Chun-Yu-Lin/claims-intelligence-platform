@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9720123\",\"insured_name\":\"Richard Jones DVM\",\"property_address\":\"59600 Finley Mountains Apt. 821, New Keith, TX 75879\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"A pipe burst in the kitchen during the freeze and water spread fast.\",\"affected_rooms\":[\"kitchen\",\"hallway\"]}",
+  "input_tokens": 1284,
+  "output_tokens": 137,
+  "latency_ms": 2452
+}

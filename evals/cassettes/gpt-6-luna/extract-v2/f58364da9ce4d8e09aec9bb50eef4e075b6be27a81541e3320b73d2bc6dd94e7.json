@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9309299\",\"insured_name\":\"Justin Suarez\",\"property_address\":\"1871 Wendy Mews Apt. 925, Washingtonland, TX 78037\",\"term_start\":\"2025-07-12\",\"term_end\":\"2026-07-12\",\"coverage_a_limit\":520000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 1590,
+  "output_tokens": 128,
+  "latency_ms": 3436
+}

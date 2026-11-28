@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2282827\",\"insured_name\":\"Scott Bennett\",\"property_address\":\"44590 Laura Haven, South Kylie, TX 76250\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-20\",\"loss_description\":\"A pipe burst in the primary bedroom during the freeze and water spread fast.\",\"affected_rooms\":[\"primary bedroom\",\"main bathroom\"]}",
+  "input_tokens": 1280,
+  "output_tokens": 115,
+  "latency_ms": 2933
+}

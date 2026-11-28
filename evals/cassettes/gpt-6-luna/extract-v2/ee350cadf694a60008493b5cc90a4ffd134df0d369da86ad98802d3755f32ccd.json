@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2273823\",\"insured_name\":\"Roy Green\",\"property_address\":\"833 Tonya Ports Suite 723, Roseton, TX 78579\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"A pipe burst in the hallway during the freeze and water spread fast.\",\"affected_rooms\":[\"hallway\",\"main bathroom\"]}",
+  "input_tokens": 1281,
+  "output_tokens": 135,
+  "latency_ms": 3633
+}

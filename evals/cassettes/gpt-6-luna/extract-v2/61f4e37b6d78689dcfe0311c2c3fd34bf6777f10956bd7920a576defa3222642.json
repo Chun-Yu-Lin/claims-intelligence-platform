@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3375102\",\"insured_name\":\"Garrett Barrera\",\"property_address\":\"646 Bianca Lakes, Tuckerburgh, TX 79390\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"An old fitting gave way under the sink in the kitchen and water leaked out.\",\"affected_rooms\":[\"kitchen\",\"primary bedroom\"]}",
+  "input_tokens": 1280,
+  "output_tokens": 129,
+  "latency_ms": 2497
+}

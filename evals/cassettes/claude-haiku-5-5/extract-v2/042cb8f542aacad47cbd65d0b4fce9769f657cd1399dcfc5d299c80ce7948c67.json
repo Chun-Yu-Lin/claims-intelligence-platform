@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-82621\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-19\",\"end_date\":\"2026-02-24\",\"cause_description\":\"Water damage in the laundry room resulted from external snowmelt runoff entering the structure from outside. A thorough inspection confirmed that all household plumbing was fine and operating normally. The cause of loss is determined to be surface water intrusion from the exterior.\",\"total_amount\":3155.12}",
+  "input_tokens": 2753,
+  "output_tokens": 161,
+  "latency_ms": 2435
+}

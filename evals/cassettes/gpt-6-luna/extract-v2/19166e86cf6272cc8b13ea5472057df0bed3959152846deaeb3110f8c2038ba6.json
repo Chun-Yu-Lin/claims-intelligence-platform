@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-72839\",\"vendor_name\":\"Capitol Rooter Co.\",\"service_date\":\"2026-02-15\",\"cause_category\":\"sudden_discharge\",\"leak_duration_days\":0,\"total_amount\":1238.12}",
+  "input_tokens": 1715,
+  "output_tokens": 107,
+  "latency_ms": 3453
+}

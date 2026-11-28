@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3206176\",\"insured_name\":\"Megan Garcia\",\"property_address\":\"422 Jennifer Landing Apt. 506, East Dennismouth, TX 78305\",\"term_start\":\"2025-11-05\",\"term_end\":\"2026-11-05\",\"coverage_a_limit\":590000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2967,
+  "output_tokens": 132,
+  "latency_ms": 1728
+}

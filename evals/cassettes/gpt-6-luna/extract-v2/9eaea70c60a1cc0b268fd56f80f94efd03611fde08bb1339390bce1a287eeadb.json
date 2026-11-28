@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8452947\",\"insured_name\":\"Denise Collins\",\"property_address\":\"7999 Johnson Bypass Apt. 541, Soniafurt, TX 77998\",\"term_start\":\"2025-09-13\",\"term_end\":\"2026-09-13\",\"coverage_a_limit\":495000,\"deductible\":500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 1701,
+  "output_tokens": 190,
+  "latency_ms": 3729
+}

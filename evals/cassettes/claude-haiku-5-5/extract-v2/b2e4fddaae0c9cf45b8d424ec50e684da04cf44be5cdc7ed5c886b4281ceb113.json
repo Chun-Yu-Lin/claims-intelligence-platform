@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8583595\",\"insured_name\":\"Susan Robinson\",\"property_address\":\"64507 Diana Dale, Lake Bailey, TX 75578\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the primary bedroom during the freeze and water spread fast.\",\"affected_rooms\":[\"primary bedroom\",\"main bathroom\"]}",
+  "input_tokens": 2717,
+  "output_tokens": 145,
+  "latency_ms": 1379
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4234499\",\"insured_name\":\"Tracy Jordan\",\"property_address\":\"275 William Glens Apt. 710, Jillfurt, TX 78094\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the hallway during the freeze and water spread fast.\",\"affected_rooms\":[\"hallway\"]}",
+  "input_tokens": 2704,
+  "output_tokens": 136,
+  "latency_ms": 1339
+}

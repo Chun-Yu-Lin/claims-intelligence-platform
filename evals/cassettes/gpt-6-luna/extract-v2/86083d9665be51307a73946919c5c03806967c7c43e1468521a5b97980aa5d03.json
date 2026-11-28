@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7718983\",\"insured_name\":\"Andrew Jordan\",\"property_address\":\"5726 Sherry Stravenue, Lake Gregory, TX 79438\",\"term_start\":\"2025-04-21\",\"term_end\":\"2026-04-21\",\"coverage_a_limit\":410000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 1586,
+  "output_tokens": 111,
+  "latency_ms": 3461
+}

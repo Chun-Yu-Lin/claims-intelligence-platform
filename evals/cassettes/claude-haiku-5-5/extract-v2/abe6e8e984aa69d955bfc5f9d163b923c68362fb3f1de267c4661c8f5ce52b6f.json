@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7231741\",\"insured_name\":\"John Smith\",\"property_address\":\"74314 Jones Trail, New Timothymouth, TX 76460\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"A pipe burst in the hallway during the freeze and water spread fast.\",\"affected_rooms\":[\"hallway\"]}",
+  "input_tokens": 2698,
+  "output_tokens": 130,
+  "latency_ms": 1309
+}

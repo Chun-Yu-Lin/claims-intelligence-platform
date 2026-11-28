@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-1444153\",\"insured_name\":\"Nathan Matthews\",\"property_address\":\"9091 Clarke Groves Apt. 178, Port Davidfurt, TX 78285\",\"term_start\":\"2025-06-08\",\"term_end\":\"2026-06-08\",\"coverage_a_limit\":560000,\"deductible\":500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 1702,
+  "output_tokens": 156,
+  "latency_ms": 3336
+}

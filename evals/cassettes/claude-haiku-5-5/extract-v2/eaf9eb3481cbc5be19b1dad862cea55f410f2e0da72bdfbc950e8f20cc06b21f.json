@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-85931\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":null,\"end_date\":\"2026-02-22\",\"cause_description\":\"The cause of loss stems from a hidden slow leak behind the fixtures in the main bathroom. Water began to seep into the surrounding building materials for weeks before anyone noticed the damage. Emergency mitigation services were performed to extract moisture and dry the affected structural components.\",\"total_amount\":2064.02}",
+  "input_tokens": 2764,
+  "output_tokens": 353,
+  "latency_ms": 2330
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8146187\",\"insured_name\":\"Alan Wilson\",\"property_address\":\"25863 Thompson Hill Apt. 786, South Danielview, TX 77186\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"Dirty water came up through the floor drain in the main bathroom.\",\"affected_rooms\":[\"main bathroom\",\"basement\"]}",
+  "input_tokens": 2709,
+  "output_tokens": 141,
+  "latency_ms": 1371
+}

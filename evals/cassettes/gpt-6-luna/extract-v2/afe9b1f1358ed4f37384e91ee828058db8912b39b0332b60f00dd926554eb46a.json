@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-68475\",\"vendor_name\":\"Pecan Street Restoration\",\"start_date\":\"2026-02-16\",\"end_date\":\"2026-02-20\",\"cause_description\":\"A water supply pipe burst suddenly when it froze during the hard freeze. The resulting discharge of water affected the main bathroom and adjacent structural components. Emergency water mitigation services were deployed to extract water, dry the property, and stabilize the structure.\",\"total_amount\":2359.7}",
+  "input_tokens": 1686,
+  "output_tokens": 124,
+  "latency_ms": 3206
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3924802\",\"insured_name\":\"Deanna Tucker\",\"property_address\":\"546 Hansen Square Suite 049, Michellehaven, TX 78550\",\"term_start\":\"2025-04-15\",\"term_end\":\"2026-04-15\",\"coverage_a_limit\":475000,\"deductible\":2500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":25000}",
+  "input_tokens": 3008,
+  "output_tokens": 158,
+  "latency_ms": 1468
+}

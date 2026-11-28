@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3209765\",\"insured_name\":\"Denise Cox\",\"property_address\":\"58775 Jeremiah Harbors, New Brandiburgh, TX 77595\",\"term_start\":\"2025-11-06\",\"term_end\":\"2026-11-06\",\"coverage_a_limit\":315000,\"deductible\":2500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":25000}",
+  "input_tokens": 3008,
+  "output_tokens": 158,
+  "latency_ms": 1332
+}

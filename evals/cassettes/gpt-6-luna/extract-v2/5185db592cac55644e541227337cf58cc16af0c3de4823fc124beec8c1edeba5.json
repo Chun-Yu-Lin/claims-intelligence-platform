@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7539948\",\"insured_name\":\"Steve Black\",\"property_address\":\"785 Susan Harbors Suite 627, North Donaldfurt, TX 79870\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"Dirty water came up through the floor drain in the basement.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 1279,
+  "output_tokens": 116,
+  "latency_ms": 2571
+}

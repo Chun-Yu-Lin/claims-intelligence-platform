@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3158854\",\"insured_name\":\"Daniel Weber\",\"property_address\":\"627 Bell Landing, New Joshua, TX 76278\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Dirty water came up through the floor drain in the laundry room.\",\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 2696,
+  "output_tokens": 128,
+  "latency_ms": 1851
+}

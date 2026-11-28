@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4619968\",\"insured_name\":\"Brett Aguilar\",\"property_address\":\"222 Sanders Stravenue, Kathrynside, TX 78317\",\"term_start\":\"2025-06-21\",\"term_end\":\"2026-06-21\",\"coverage_a_limit\":245000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 1587,
+  "output_tokens": 125,
+  "latency_ms": 2408
+}

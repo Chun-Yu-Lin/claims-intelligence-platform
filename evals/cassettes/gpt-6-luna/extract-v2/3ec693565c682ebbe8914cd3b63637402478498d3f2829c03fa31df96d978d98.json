@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-42505\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-18\",\"end_date\":\"2026-02-22\",\"cause_description\":\"Water damage was sustained in the primary bedroom following a failure of an interior plumbing component. An old, corroded fitting finally failed from age and wear, causing water to escape into the surrounding area. Mitigation technicians performed water extraction, moisture mapping, and structural drying to remediate the affected space.\",\"total_amount\":2028.97}",
+  "input_tokens": 1735,
+  "output_tokens": 142,
+  "latency_ms": 3046
+}

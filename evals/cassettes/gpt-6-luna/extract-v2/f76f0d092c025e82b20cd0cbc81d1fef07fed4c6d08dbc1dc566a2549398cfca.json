@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6165430\",\"insured_name\":\"Matthew Johnson\",\"property_address\":\"2735 Taylor Highway Apt. 759, New Steven, TX 76325\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"Dirty water came up through the floor drain in the main bathroom.\",\"affected_rooms\":[\"main bathroom\"]}",
+  "input_tokens": 1279,
+  "output_tokens": 127,
+  "latency_ms": 2917
+}
