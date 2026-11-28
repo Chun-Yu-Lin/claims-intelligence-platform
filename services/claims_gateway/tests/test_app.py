@@ -10,6 +10,7 @@ from fastmcp import Client
 from fastmcp.exceptions import ToolError
 
 from claims_core.domain.enums import ClaimStatus
+from claims_core.reference import load_clauses
 from claims_gateway.app import create_app
 from claims_gateway.auth import parse_tokens
 
@@ -82,11 +83,21 @@ def test_mcp_tools_end_to_end(live_url, seed_checked_claim, service):
     async def scenario():
         async with Client(url, auth="agent-tok") as c:
             names = {t.name for t in await c.list_tools()}
-            assert names == {"get_claim", "get_policy_clauses", "record_recommendation"}
+            assert names == {
+                "get_claim",
+                "get_policy_clauses",
+                "search_policy",
+                "record_recommendation",
+            }
             claim = (await c.call_tool("get_claim", {"claim_id": claim_id})).data
             assert claim["status"] == "CHECKED"
             clauses = (await c.call_tool("get_policy_clauses", {})).data
             assert any(cl["clause_id"] == "SEC1-EXCL-WATER" for cl in clauses["clauses"])
+            water = next(cl for cl in load_clauses() if cl.clause_id == "SEC1-EXCL-WATER")
+            query = f"{water.title}\n{water.text}"
+            hits = (await c.call_tool("search_policy", {"query": query, "k": 3})).data
+            assert hits["results"][0]["clause_id"] == "SEC1-EXCL-WATER"
+            assert len(hits["results"]) == 3
             with pytest.raises(ToolError, match="unknown clause"):
                 await c.call_tool(
                     "record_recommendation",
@@ -112,6 +123,8 @@ def test_mcp_tools_end_to_end(live_url, seed_checked_claim, service):
             ).data
             assert outcome["status"] == "CLOSED_TRIAGE"
         async with Client(url, auth="rev-tok") as c:
+            with pytest.raises(ToolError, match="may not search_policy"):
+                await c.call_tool("search_policy", {"query": "burst pipe"})
             with pytest.raises(ToolError, match="may not record_recommendation"):
                 await c.call_tool(
                     "record_recommendation",

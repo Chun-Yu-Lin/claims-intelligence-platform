@@ -260,6 +260,8 @@ export interface components {
         PolicyClause: {
             /** Clause Id */
             clause_id: string;
+            /** Section */
+            section: string;
             /** Title */
             title: string;
             /** Text */

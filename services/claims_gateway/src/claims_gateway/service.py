@@ -16,6 +16,7 @@ from claims_core.db.trust_repo import TrustRepository
 from claims_core.domain.enums import ClaimStatus
 from claims_core.domain.models import AgentRecommendation, ReviewDecision
 from claims_core.reference import PolicyClause, load_clauses
+from claims_core.retrieval import PolicyIndex, SearchHit
 from claims_gateway.gates import GateConfig, evaluate_gates, is_straight_through
 from claims_gateway.schemas import (
     CheckView,
@@ -50,8 +51,10 @@ class ClaimsService:
         gate_config: GateConfig,
         qa_sample_rate: float,
         rng: Callable[[], float] = random.random,
+        policy_index: PolicyIndex | None = None,
     ):
         self.pool = pool
+        self._policy_index = policy_index
         self._claims = ClaimRepository(pool)
         self._policies = PolicyRepository(pool)
         self._trust = TrustRepository(pool)
@@ -133,6 +136,11 @@ class ClaimsService:
 
     def policy_clauses(self) -> list[PolicyClause]:
         return list(self._clauses)
+
+    def search_policy(self, query: str, k: int = 5) -> list[SearchHit]:
+        if self._policy_index is None:
+            raise RuntimeError("policy search is not configured")
+        return self._policy_index.search(query, k=max(1, min(k, 10)))
 
     def record_recommendation(
         self, claim_id: str, inp: RecommendationInput, *, model: str, prompt_version: str

@@ -3,18 +3,27 @@ from decimal import Decimal
 
 import pytest
 
+from claims_core.adapters.embedders import FakeEmbedder
 from claims_core.db.claims_repo import ClaimRepository
 from claims_core.db.policy_repo import PolicyRepository
 from claims_core.db.trust_repo import TrustRepository
 from claims_core.domain.enums import ClaimStatus
 from claims_core.domain.models import CheckResult, ExtractedField, Policy
+from claims_core.reference import load_clauses
+from claims_core.retrieval import PolicyIndex
 from claims_gateway.gates import GateConfig
 from claims_gateway.service import ClaimsService
 
 
 @pytest.fixture
 def service(pool):
-    return ClaimsService(pool=pool, gate_config=GateConfig(), qa_sample_rate=0.1, rng=lambda: 0.99)
+    return ClaimsService(
+        pool=pool,
+        gate_config=GateConfig(),
+        qa_sample_rate=0.1,
+        rng=lambda: 0.99,
+        policy_index=PolicyIndex.build(load_clauses(), FakeEmbedder()),
+    )
 
 
 @pytest.fixture

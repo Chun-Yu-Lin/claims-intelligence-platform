@@ -1,5 +1,6 @@
 from collections.abc import Callable, Iterator, Sequence
 from contextlib import contextmanager
+from dataclasses import asdict
 from typing import Annotated, Any
 
 from fastapi import Depends, FastAPI, HTTPException
@@ -80,6 +81,16 @@ def _build_mcp(service: ClaimsService, tokens: dict[str, Role]) -> FastMCP:
         )
 
     @mcp.tool
+    def search_policy(query: str, k: int = 5) -> dict:
+        """Search the HO-3 policy wording. Returns the k most relevant clauses (clause_id,
+        title, text, score). Search once per question: cause of loss, endorsements, conditions."""
+        return call(
+            "search_policy",
+            {"query": query, "k": k},
+            lambda: {"results": [asdict(h) for h in service.search_policy(query, k)]},
+        )
+
+    @mcp.tool
     def record_recommendation(
         claim_id: str,
         route: Route,
@@ -88,7 +99,7 @@ def _build_mcp(service: ClaimsService, tokens: dict[str, Role]) -> FastMCP:
         rationale: str,
     ) -> dict:
         """Record your triage route and coverage position for a CHECKED claim. Call exactly
-        once per claim. cited_clauses must be clause_id values from get_policy_clauses."""
+        once per claim. cited_clauses must be clause_id values returned by search_policy."""
         headers = get_http_headers()
         inp = RecommendationInput(
             route=route,
