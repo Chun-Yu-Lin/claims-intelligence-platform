@@ -4,10 +4,12 @@ from typing import Literal
 
 from claims_core.adapters.cassette_llm import CassetteLLMClient
 from claims_core.adapters.claude import ClaudeLLMClient
+from claims_core.adapters.gcs_object_store import GcsObjectStore
 from claims_core.adapters.gemini import GeminiLLMClient
+from claims_core.adapters.local_object_store import LocalObjectStore
 from claims_core.adapters.openai_llm import OpenAILLMClient
 from claims_core.adapters.routing import RoutingLLMClient
-from claims_core.ports import LLMClient
+from claims_core.ports import LLMClient, ObjectStore
 from claims_core.settings import CoreSettings
 from claims_core.trust.prompts import PROMPT_VERSION
 
@@ -16,6 +18,12 @@ _PROVIDERS = (
     ("claude-", "anthropic_api_key", "ANTHROPIC_API_KEY", ClaudeLLMClient),
     ("gpt-", "openai_api_key", "OPENAI_API_KEY", OpenAILLMClient),
 )
+
+
+def build_object_store(settings: CoreSettings) -> ObjectStore:
+    if settings.runtime == "gcp":
+        return GcsObjectStore.from_settings(settings)
+    return LocalObjectStore(settings.object_store_root)
 
 
 def cassette_dir_for(root: Path, model: str) -> Path:

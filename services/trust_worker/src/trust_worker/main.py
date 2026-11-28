@@ -1,8 +1,7 @@
 import socket
 import time
 
-from claims_core.adapters.factory import build_llm_client
-from claims_core.adapters.local_object_store import LocalObjectStore
+from claims_core.adapters.factory import build_llm_client, build_object_store
 from claims_core.db.claims_repo import ClaimRepository
 from claims_core.db.connection import create_pool
 from claims_core.db.trust_repo import TrustRepository
@@ -25,7 +24,7 @@ def main() -> None:
         pool=pool,
         claims=ClaimRepository(pool),
         trust=TrustRepository(pool),
-        store=LocalObjectStore(s.object_store_root),
+        store=build_object_store(s),
         llm=build_llm_client(s),
         configs=[ExtractionConfig.from_plan(p) for p in s.extraction_models],
         owner=f"trust-worker@{socket.gethostname()}",

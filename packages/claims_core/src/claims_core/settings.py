@@ -32,6 +32,10 @@ class CoreSettings(BaseSettings):
 
     database_url: str = "postgresql://claims:claims@localhost:5432/claims"
     object_store_root: Path = Path("data/object_store")
+    runtime: Literal["local", "gcp"] = "local"  # gcp: Cloud Storage and Vertex AI Gemini
+    gcp_project: str | None = None
+    gcp_location: str = "europe-west1"
+    gcs_bucket: str | None = None
     google_api_key: str | None = None
     anthropic_api_key: str | None = None
     openai_api_key: str | None = None
