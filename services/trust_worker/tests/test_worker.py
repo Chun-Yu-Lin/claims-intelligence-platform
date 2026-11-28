@@ -79,17 +79,19 @@ def deps(pool, tmp_path):
             )
         )
     llm = FakeLLMClient(lambda req: json.dumps(TRUTH[req.document]))
-    config = ExtractionConfig(
-        model="fake", temperature=1.0, pricing=Pricing(0.75, 3.75), backoff_seconds=0.0
-    )
+    configs = [
+        ExtractionConfig(
+            model=m, temperature=None, pricing=Pricing(0.10, 0.50), backoff_seconds=0.0
+        )
+        for m in ("fake-gemini", "fake-claude", "fake-openai")
+    ]
     return WorkerDeps(
         pool=pool,
         claims=claims,
         trust=trust,
         store=store,
         llm=llm,
-        config=config,
-        runs_per_doc=3,
+        configs=configs,
         owner="test-worker",
         concurrency=4,
     )
@@ -105,19 +107,35 @@ def test_run_once_takes_a_claim_to_checked(deps):
     checks = {c.check_id: c for c in deps.trust.checks_for_claim("CLM-00001")}
     assert len(checks) == 6
     assert all(c.passed for c in checks.values()), {k: c.reason for k, c in checks.items()}
-    assert len(deps.llm.requests) == 21  # 7 docs x 3 runs
+    assert len(deps.llm.requests) == 21  # 7 docs x 3 models
+    assert {r.model for r in deps.llm.requests} == {"fake-gemini", "fake-claude", "fake-openai"}
     photo_requests = [r for r in deps.llm.requests if r.document == b"photo"]
     assert {r.mime_type for r in photo_requests} == {"image/jpeg"}
     assert run_once(deps) is False  # queue empty
 
 
-def test_llm_outage_fails_the_claim_then_retry_uses_cached_runs(deps):
-    def flaky(req):
+def test_one_provider_failing_is_a_disagreeing_vote(deps):
+    def claude_down_on_plumber(req):
+        if req.document == b"plumb" and req.model == "fake-claude":
+            return TimeoutError("down")
+        return json.dumps(TRUTH[req.document])
+
+    deps.llm = FakeLLMClient(claude_down_on_plumber)
+    run_once(deps)
+    assert deps.claims.get_claim("CLM-00001").status == ClaimStatus.CHECKED
+    fields = deps.trust.latest_fields("CLM-00001")
+    assert fields["plumber_invoice.total_amount"].value == 800.0
+    assert fields["plumber_invoice.total_amount"].agreement == 2 / 3
+    assert fields["fnol.policy_number"].agreement == 1.0
+
+
+def test_every_provider_failing_on_a_document_fails_the_claim_then_retries(deps):
+    def plumber_down(req):
         if req.document == b"plumb":
             return TimeoutError("down")
         return json.dumps(TRUTH[req.document])
 
-    deps.llm = FakeLLMClient(flaky)
+    deps.llm = FakeLLMClient(plumber_down)
     run_once(deps)
     claim = deps.claims.get_claim("CLM-00001")
     assert claim.status == ClaimStatus.FAILED and claim.attempts == 1
@@ -126,4 +144,4 @@ def test_llm_outage_fails_the_claim_then_retry_uses_cached_runs(deps):
     deps.llm = healthy
     run_once(deps)  # requeues FAILED -> RECEIVED, then processes
     assert deps.claims.get_claim("CLM-00001").status == ClaimStatus.CHECKED
-    assert len(healthy.requests) == 3  # only the plumber runs were redone
+    assert len(healthy.requests) == 3  # failed runs were not saved; the others were reused

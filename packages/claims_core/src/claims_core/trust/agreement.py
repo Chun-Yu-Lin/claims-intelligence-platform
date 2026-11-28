@@ -22,13 +22,20 @@ def normalise(value: Any) -> Hashable:
     return repr(value)
 
 
-def majority(values: Sequence[Any]) -> tuple[Any, float]:
+def majority(values: Sequence[Any], *, planned: int | None = None) -> tuple[Any, float]:
+    """Most common value (the earliest wins ties) and its share of `planned` votes.
+
+    `planned` defaults to len(values). Failed runs are left out of `values` but stay in
+    `planned`, so a failed call counts against agreement.
+    """
+    total = planned if planned is not None else len(values)
+    if not values or total == 0:
+        return None, 0.0
     norms = [normalise(v) for v in values]
     counts = Counter(norms)
     best = max(counts.values())
-    winner = next(n for n in norms if counts[n] == best)  # earliest wins ties
-    representative = values[norms.index(winner)]
-    return representative, best / len(values)
+    winner = next(n for n in norms if counts[n] == best)
+    return values[norms.index(winner)], best / total
 
 
 def aggregate_document_runs(
@@ -38,13 +45,19 @@ def aggregate_document_runs(
     *,
     created_by: str,
     key: str | None = None,
+    planned: int | None = None,
 ) -> list[ExtractedField]:
-    """One field per schema field, voted across runs. `key` names photos (photo_1, ...)."""
-    run_ids = tuple(r.run_id for r in runs)
+    """One field per schema field, voted across successful runs in plan order.
+
+    `planned` is the number of runs that should have happened (default len(runs)); `key` names
+    photos (photo_1, ...).
+    """
+    ok = [r for r in runs if r.output is not None]
+    total = planned if planned is not None else len(runs)
+    run_ids = tuple(r.run_id for r in ok)
     fields = []
     for name in EXTRACTION_SCHEMAS[doc_type].model_fields:
-        votes = [r.output.get(name) if r.output is not None else None for r in runs]
-        value, agreement = majority(votes)
+        value, agreement = majority([r.output.get(name) for r in ok], planned=total)
         fields.append(
             ExtractedField(
                 claim_id=claim_id,

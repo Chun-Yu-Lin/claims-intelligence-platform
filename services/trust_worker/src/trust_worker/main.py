@@ -27,8 +27,7 @@ def main() -> None:
         trust=TrustRepository(pool),
         store=LocalObjectStore(s.object_store_root),
         llm=build_llm_client(s),
-        config=ExtractionConfig.from_plan(s.extraction_models[0]),
-        runs_per_doc=1,
+        configs=[ExtractionConfig.from_plan(p) for p in s.extraction_models],
         owner=f"trust-worker@{socket.gethostname()}",
         concurrency=s.extraction_concurrency,
     )

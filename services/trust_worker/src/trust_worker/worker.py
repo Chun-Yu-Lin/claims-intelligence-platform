@@ -1,4 +1,5 @@
 import logging
+from collections.abc import Sequence
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 
@@ -11,7 +12,7 @@ from claims_core.domain.models import Claim, Document, ExtractedField, Extractio
 from claims_core.ports import LLMClient, ObjectStore
 from claims_core.trust.agreement import aggregate_document_runs
 from claims_core.trust.checks import run_rule_checks
-from claims_core.trust.extractor import ExtractionConfig, extract_document
+from claims_core.trust.extractor import ExtractionConfig, LLMCallFailed, extract_document
 from claims_core.trust.prompts import PROMPT_VERSION
 from claims_core.trust.schemas import doc_key
 
@@ -27,8 +28,7 @@ class WorkerDeps:
     trust: TrustRepository
     store: ObjectStore
     llm: LLMClient
-    config: ExtractionConfig
-    runs_per_doc: int
+    configs: Sequence[ExtractionConfig]  # one voter per model, in plan order
     owner: str
     max_attempts: int = 3
     concurrency: int = 1
@@ -47,28 +47,49 @@ def _keyed_documents(claim_id: str, deps: WorkerDeps) -> list[tuple[Document, st
     return keyed
 
 
-def _run(doc: Document, data: bytes, index: int, deps: WorkerDeps) -> ExtractionRun:
-    run = deps.trust.find_run(doc.document_id, deps.config.model, PROMPT_VERSION, index)
-    if run is None:  # cached runs are reused, so a retry never pays twice
-        run = extract_document(deps.llm, doc, data, run_index=index, config=deps.config)
-        deps.trust.save_run(run)
+def _run(doc: Document, data: bytes, config: ExtractionConfig, deps: WorkerDeps) -> ExtractionRun:
+    run = deps.trust.find_run(doc.document_id, config.model, PROMPT_VERSION, 1)
+    if run is not None:  # cached runs are reused, so a retry never pays twice
+        return run
+    try:
+        run = extract_document(deps.llm, doc, data, run_index=1, config=config)
+    except LLMCallFailed as exc:  # a failed call is a disagreeing vote; not saved, so retried later
+        log.warning(
+            "extraction call failed",
+            extra={"extra_fields": {"document_id": str(doc.document_id), "model": config.model}},
+        )
+        return ExtractionRun(
+            document_id=doc.document_id,
+            model=config.model,
+            prompt_version=PROMPT_VERSION,
+            run_index=1,
+            output=None,
+            error=str(exc)[:500],
+        )
+    deps.trust.save_run(run)
     return run
 
 
 def _extract_claim(claim_id: str, deps: WorkerDeps) -> list[ExtractedField]:
     keyed = _keyed_documents(claim_id, deps)
-    indices = range(1, deps.runs_per_doc + 1)
     with ThreadPoolExecutor(max_workers=max(1, deps.concurrency)) as pool:
         futures = {
-            (doc.document_id, i): pool.submit(_run, doc, data, i, deps)
+            (doc.document_id, c.model): pool.submit(_run, doc, data, c, deps)
             for doc, data in ((d, deps.store.get(d.uri)) for d, _ in keyed)
-            for i in indices
+            for c in deps.configs
         }
         fields: list[ExtractedField] = []
         for doc, key in keyed:
-            runs = [futures[(doc.document_id, i)].result() for i in indices]
+            runs = [futures[(doc.document_id, c.model)].result() for c in deps.configs]
+            if not any(r.output is not None for r in runs):
+                raise RuntimeError(f"every extraction model failed on {key}")
             fields += aggregate_document_runs(
-                claim_id, doc.doc_type, runs, created_by=ACTOR, key=key
+                claim_id,
+                doc.doc_type,
+                runs,
+                created_by=ACTOR,
+                key=key,
+                planned=len(deps.configs),
             )
     return fields
 
