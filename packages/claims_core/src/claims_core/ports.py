@@ -33,3 +33,9 @@ class LLMResponse:
 
 class LLMClient(Protocol):
     def generate_json(self, request: LLMRequest) -> LLMResponse: ...
+
+
+class Embedder(Protocol):
+    model: str
+
+    def embed(self, text: str) -> list[float]: ...
