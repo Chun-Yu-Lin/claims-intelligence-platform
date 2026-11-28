@@ -30,7 +30,7 @@ def test_rest_auth_and_claim_view(client, seed_checked_claim):
     assert client.get("/healthz").json() == {"ok": True}
     assert client.get(f"/api/claims/{claim_id}").status_code == 401
     body = client.get(f"/api/claims/{claim_id}", headers=REVIEWER).json()
-    assert body["status"] == "CHECKED" and len(body["fields"]) == 17
+    assert body["status"] == "CHECKED" and len(body["fields"]) == 18
     assert client.get("/api/claims/nope", headers=REVIEWER).status_code == 404
     assert client.get("/api/review/queue", headers=AGENT).status_code == 403
 

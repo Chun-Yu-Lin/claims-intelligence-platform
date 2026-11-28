@@ -51,6 +51,7 @@ def seed_checked_claim(pool):
             "declarations.term_end": "2026-06-01",
             "declarations.coverage_a_limit": 350000.0,
             "declarations.deductible": 1000.0,
+            "declarations.water_backup_sublimit": None,  # no endorsement: a legitimate null
             "plumber_invoice.service_date": "2026-02-15",
             "plumber_invoice.cause_category": "sudden_discharge",
             "plumber_invoice.leak_duration_days": 0,

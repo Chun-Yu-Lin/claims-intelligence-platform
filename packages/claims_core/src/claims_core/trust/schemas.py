@@ -104,8 +104,8 @@ EXTRACTION_SCHEMAS: dict[DocType, type[BaseModel]] = {
     DocType.PHOTO: PhotoObservation,
 }
 
-# Fields whose correctness decides routing; measured for accuracy and (except photos and
-# NULLABLE_BY_DESIGN) required by the straight-through gates.
+# Fields whose correctness decides routing; measured for accuracy and (except photos) required by
+# the straight-through gates, with nulls allowed only for NULLABLE_KEYS.
 CRITICAL_FIELDS: dict[DocType, tuple[str, ...]] = {
     DocType.FNOL: ("policy_number", "date_of_loss", "reported_date"),
     DocType.DECLARATIONS: (
@@ -127,9 +127,12 @@ CRITICAL_FIELDS: dict[DocType, tuple[str, ...]] = {
     DocType.PHOTO: ("standing_water",),
 }
 
-# Critical fields where null is a legitimate value (most policies have no back-up endorsement).
-# The gates must not treat their null as "weak"; Phase 2b revisits null handling generally.
-NULLABLE_BY_DESIGN = frozenset({"declarations.water_backup_sublimit"})
+# Gate-critical keys whose correct value can be null: no water back-up endorsement, or no leak.
+# A Python constant, never schema metadata: anything in the JSON schema is sent to the model and
+# changes every cassette key.
+NULLABLE_KEYS = frozenset(
+    {"declarations.water_backup_sublimit", "plumber_invoice.leak_duration_days"}
+)
 
 
 def doc_key(doc_type: DocType, index: int | None = None) -> str:
@@ -144,9 +147,7 @@ def field_key(doc: DocType | str, field: str) -> str:
 ALL_CRITICAL_KEYS: tuple[str, ...] = tuple(
     field_key(dt, f) for dt, names in CRITICAL_FIELDS.items() if dt != DocType.PHOTO for f in names
 )
-GATE_CRITICAL_KEYS: tuple[str, ...] = tuple(
-    k for k in ALL_CRITICAL_KEYS if k not in NULLABLE_BY_DESIGN
-)
+GATE_CRITICAL_KEYS: tuple[str, ...] = ALL_CRITICAL_KEYS
 
 
 def json_schema(model: type[BaseModel]) -> dict[str, Any]:
@@ -164,3 +165,24 @@ def json_schema(model: type[BaseModel]) -> dict[str, Any]:
         return node
 
     return inline(schema)
+
+
+def strict_schema(node: Any) -> Any:
+    """Provider strict-mode form (Claude, OpenAI): every object closed and every property
+    required; `default` and `title` dropped. Optional values stay as `anyOf [..., null]`."""
+    if isinstance(node, list):
+        return [strict_schema(n) for n in node]
+    if not isinstance(node, dict):
+        return node
+    out: dict[str, Any] = {}
+    for key, value in node.items():
+        if key in ("default", "title"):
+            continue
+        if key == "properties":
+            out[key] = {name: strict_schema(sub) for name, sub in value.items()}
+        else:
+            out[key] = strict_schema(value)
+    if out.get("type") == "object":
+        out["required"] = list(out.get("properties", {}))
+        out["additionalProperties"] = False
+    return out
