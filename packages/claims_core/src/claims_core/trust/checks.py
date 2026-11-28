@@ -14,7 +14,7 @@ CHECK_ESTIMATE_ARITHMETIC = "rule.estimate_arithmetic"
 CHECK_ESTIMATE_SUPPORTED = "rule.estimate_supported"
 CHECK_PHOTOS_MATCH = "rule.photos_match_fnol"
 
-ESTIMATE_SUPPORT_RATIO = 2.0  # Phase 2a placeholder; tuned on dev in Phase 2b
+ESTIMATE_SUPPORT_RATIO = 2.3  # chosen on dev: evals/reports/phase2b-thresholds-dev.md
 ARITHMETIC_TOLERANCE = 1.0
 LATER_THAN_LOSS = (
     "fnol.reported_date",

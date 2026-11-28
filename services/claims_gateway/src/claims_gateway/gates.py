@@ -19,7 +19,7 @@ AGREEMENT_TOLERANCE = 1e-6  # so min_agreement=2/3 accepts an agreement of exact
 
 @dataclass(frozen=True)
 class GateConfig:
-    min_agreement: float = 1.0
+    min_agreement: float = 1.0  # chosen on dev: evals/reports/phase2b-thresholds-dev.md
     max_amount: float = 10_000.0
     risk_gate_enabled: bool = False
 

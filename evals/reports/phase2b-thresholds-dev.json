@@ -1,0 +1,32 @@
+{
+  "agreement": [
+    {
+      "min_agreement": 1.0,
+      "auto_route_share": 0.3,
+      "wrong_auto_routes": 0.0,
+      "straight_through": 15,
+      "wrong": 0
+    },
+    {
+      "min_agreement": 0.6666666666666666,
+      "auto_route_share": 0.3,
+      "wrong_auto_routes": 0.0,
+      "straight_through": 15,
+      "wrong": 0
+    }
+  ],
+  "chosen": {
+    "min_agreement": 1.0,
+    "auto_route_share": 0.3,
+    "wrong_auto_routes": 0.0,
+    "straight_through": 15,
+    "wrong": 0
+  },
+  "ratio": {
+    "separable": true,
+    "max_other": 1.47,
+    "min_inflated": 3.28,
+    "chosen": 2.3,
+    "unscored_claims": 0
+  }
+}
