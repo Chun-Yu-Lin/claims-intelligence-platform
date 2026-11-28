@@ -22,7 +22,7 @@ from claims_core.ports import LLMClient
 from claims_core.settings import CoreSettings
 from claims_core.trust.agreement import aggregate_document_runs, normalise
 from claims_core.trust.checks import run_rule_checks
-from claims_core.trust.extractor import ExtractionConfig, Pricing, extract_document
+from claims_core.trust.extractor import ExtractionConfig, extract_document
 from claims_core.trust.prompts import PROMPT_VERSION
 from claims_core.trust.schemas import CRITICAL_FIELDS
 from synthdata.truth import TruthClaim
@@ -332,12 +332,8 @@ def main() -> None:
     args = parser.parse_args()
 
     settings = CoreSettings()
-    config = ExtractionConfig(
-        model=settings.extraction_model,
-        temperature=settings.extraction_temperature,
-        pricing=Pricing(settings.llm_input_usd_per_mtok, settings.llm_output_usd_per_mtok),
-    )
-    cassette_dir = args.cassette_root / settings.extraction_model / PROMPT_VERSION
+    config = ExtractionConfig.from_plan(settings.extraction_models[0])
+    cassette_dir = args.cassette_root / config.model / PROMPT_VERSION
     llm = build_client(args.mode, cassette_dir, settings)
     results = evaluate_split(
         args.data_dir,
@@ -354,13 +350,9 @@ def main() -> None:
         results,
         report,
         split=args.split,
-        model=settings.extraction_model,
+        model=config.model,
         prompt_version=PROMPT_VERSION,
         results_root=args.results_root,
         reports_root=args.reports_root,
     )
-    print(
-        to_markdown(
-            report, split=args.split, model=settings.extraction_model, prompt_version=PROMPT_VERSION
-        )
-    )
+    print(to_markdown(report, split=args.split, model=config.model, prompt_version=PROMPT_VERSION))

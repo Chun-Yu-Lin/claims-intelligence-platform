@@ -9,6 +9,7 @@ from pydantic import BaseModel, ValidationError
 
 from claims_core.domain.models import Document, ExtractionRun
 from claims_core.ports import LLMClient, LLMRequest, LLMResponse
+from claims_core.settings import ModelPlan
 from claims_core.trust.prompts import PROMPT_VERSION, PROMPTS, REPAIR_SUFFIX
 from claims_core.trust.schemas import EXTRACTION_SCHEMAS, json_schema
 
@@ -40,10 +41,18 @@ class Pricing:
 @dataclass(frozen=True)
 class ExtractionConfig:
     model: str
-    temperature: float
+    temperature: float | None
     pricing: Pricing
     max_attempts: int = 3
     backoff_seconds: float = 1.0
+
+    @classmethod
+    def from_plan(cls, plan: ModelPlan) -> "ExtractionConfig":
+        return cls(
+            model=plan.model,
+            temperature=plan.temperature,
+            pricing=Pricing(plan.input_usd_per_mtok, plan.output_usd_per_mtok),
+        )
 
 
 class LLMCallFailed(RuntimeError):
