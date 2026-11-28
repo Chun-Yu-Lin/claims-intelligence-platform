@@ -1,7 +1,7 @@
 # WeasyPrint on macOS finds Homebrew's pango through this path (harmless elsewhere).
 export DYLD_FALLBACK_LIBRARY_PATH := /opt/homebrew/lib
 
-.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset eval-dev eval-dev-record eval-test eval-test-record eval-calibration eval-thresholds eval-agent-dev-record eval-agent-test-record eval-reports eval-retrieval eval-retrieval-record
+.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset eval-dev eval-dev-record eval-test eval-test-record eval-calibration eval-thresholds eval-agent-dev-record eval-agent-test-record eval-reports eval-retrieval eval-retrieval-record eval-gate
 
 sync:
 	uv sync --all-packages
@@ -96,3 +96,8 @@ eval-retrieval:
 
 eval-retrieval-record:
 	uv run eval-retrieval --mode record
+
+# CI eval gate: reports regenerate unchanged and meet their targets.
+eval-gate: eval-reports
+	git diff --exit-code evals/reports
+	uv run eval-gate

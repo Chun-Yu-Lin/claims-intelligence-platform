@@ -19,6 +19,7 @@ eval-calibration = "claims_evals.calibration:main"
 eval-agent = "claims_evals.agent:main"
 eval-thresholds = "claims_evals.thresholds:main"
 eval-retrieval = "claims_evals.retrieval:main"
+eval-gate = "claims_evals.gate:main"
 
 [tool.uv.sources]
 claims-core = { workspace = true }
