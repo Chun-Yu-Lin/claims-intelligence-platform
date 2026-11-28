@@ -1,6 +1,6 @@
 # ADR 0002: Postgres for the live workflow, Iceberg lakehouse for analytics and governance
 
-- **Status:** Accepted
+- **Status:** Superseded: the Iceberg lakehouse was dropped from scope, and Postgres is the only data store (domain spec D10)
 - **Spec decision:** D10
 
 ## Context

@@ -22,8 +22,7 @@ Calibration only means something once extraction can be wrong, so the realistic 
 - calibration (ECE) and threshold tuning;
 - 5-run consistency;
 - agent route and coverage evals;
-- conflicting values across documents;
-- evidence highlighting in the UI (Phase 6).
+- conflicting values across documents.
 
 ## 2. Dataset
 
@@ -203,7 +202,7 @@ eval-extraction --data-dir data/synth/v2 --split dev|test --mode record|replay
 
 ## 6. Testing
 
-CI stays key-free. Replaying the eval in CI waits for Phase 7's eval gate.
+CI stays key-free. Replaying the eval in CI waits for Phase 4's eval gate.
 
 - **Generator:**
   - the gold rules for each scenario;
@@ -239,7 +238,7 @@ CI stays key-free. Replaying the eval in CI waits for Phase 7's eval gate.
 | ADR | Decision | Alternatives | Why |
 |---|---|---|---|
 | 0004 | Reproducible synthetic dataset: deterministic rendering and transforms, and only the non-deterministic inputs (narratives, photos) committed | Commit the whole dataset; regenerate everything each time | Byte-identical rebuilds keep cassette keys valid without committing tens of MB of PDFs. |
-| 0005 | In-process extraction eval with committed cassettes | Score from the running stack (Phase 1); both | Reruns are free and need no stack. It tests the same code the worker runs. It is the basis of the Phase 7 CI gate. |
+| 0005 | In-process extraction eval with committed cassettes | Score from the running stack (Phase 1); both | Reruns are free and need no stack. It tests the same code the worker runs. It is the basis of the Phase 4 CI gate. |
 
 ## 9. Done when
 

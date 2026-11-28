@@ -3,7 +3,7 @@ from urllib.parse import unquote, urlparse
 
 
 class LocalObjectStore:
-    """Filesystem-backed ObjectStore (local runtime). GCS adapter arrives in Phase 7."""
+    """Filesystem-backed ObjectStore (local runtime). GCS adapter arrives in Phase 4."""
 
     def __init__(self, root: Path):
         self._root = root.resolve()

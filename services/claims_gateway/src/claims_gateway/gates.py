@@ -21,7 +21,6 @@ AGREEMENT_TOLERANCE = 1e-6  # so min_agreement=2/3 accepts an agreement of exact
 class GateConfig:
     min_agreement: float = 1.0  # chosen on dev: evals/reports/phase2b-thresholds-dev.md
     max_amount: float = 10_000.0
-    risk_gate_enabled: bool = False
 
 
 @dataclass(frozen=True)
@@ -85,14 +84,6 @@ def evaluate_gates(
             f"claimed amount {amount} vs max {config.max_amount}",
         ),
     ]
-    if config.risk_gate_enabled:
-        results.append(GateResult("risk_score_below_threshold", False, "no risk score available"))
-    else:
-        results.append(
-            GateResult(
-                "risk_score_below_threshold", True, "disabled until Phase 5 (no fraud model yet)"
-            )
-        )
     return results
 
 
