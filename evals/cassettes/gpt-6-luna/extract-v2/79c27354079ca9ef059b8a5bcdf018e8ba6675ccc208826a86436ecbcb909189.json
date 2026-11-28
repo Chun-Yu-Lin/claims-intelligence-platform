@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-22287\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-22\",\"cause_description\":\"Water damage in the hallway occurred when surface water from heavy snowmelt runoff entered the property from the exterior. An inspection of the home confirmed that the plumbing system was functioning properly and was not the source of the water. Emergency mitigation services were completed to extract the water and dry the impacted materials.\",\"total_amount\":3029.87}",
+  "input_tokens": 1736,
+  "output_tokens": 156,
+  "latency_ms": 4084
+}

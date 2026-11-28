@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9552026\",\"insured_name\":\"Regina Jacobson\",\"property_address\":\"7069 Clark Route Suite 738, East Shawnbury, TX 76927\",\"term_start\":\"2025-08-18\",\"term_end\":\"2026-08-18\",\"coverage_a_limit\":260000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2967,
+  "output_tokens": 131,
+  "latency_ms": 1909
+}

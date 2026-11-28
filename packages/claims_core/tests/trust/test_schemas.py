@@ -6,6 +6,7 @@ from claims_core.trust.schemas import (
     CRITICAL_FIELDS,
     EXTRACTION_SCHEMAS,
     GATE_CRITICAL_KEYS,
+    NULLABLE_KEYS,
     ROOM_NAMES,
     PhotoObservation,
     PlumberInvoiceExtraction,
@@ -13,6 +14,7 @@ from claims_core.trust.schemas import (
     doc_key,
     field_key,
     json_schema,
+    strict_schema,
 )
 
 
@@ -29,9 +31,45 @@ def test_critical_and_gate_keys():
     assert len(ALL_CRITICAL_KEYS) == 18
     assert not any(k.startswith("photo") for k in ALL_CRITICAL_KEYS)
     assert "declarations.water_backup_sublimit" in ALL_CRITICAL_KEYS
-    assert "declarations.water_backup_sublimit" not in GATE_CRITICAL_KEYS
-    assert len(GATE_CRITICAL_KEYS) == 17
-    assert "repair_estimate.total_amount" in GATE_CRITICAL_KEYS
+    assert GATE_CRITICAL_KEYS == ALL_CRITICAL_KEYS
+    assert {
+        "declarations.water_backup_sublimit",
+        "plumber_invoice.leak_duration_days",
+    } == NULLABLE_KEYS
+    assert set(GATE_CRITICAL_KEYS) >= NULLABLE_KEYS
+
+
+def _objects(node):
+    if isinstance(node, dict):
+        if node.get("type") == "object":
+            yield node
+        for v in node.values():
+            yield from _objects(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from _objects(v)
+
+
+def test_strict_schema_closes_every_object_and_requires_every_property():
+    for schema in EXTRACTION_SCHEMAS.values():
+        original = json_schema(schema)
+        strict = strict_schema(original)
+        for obj in _objects(strict):
+            assert obj["additionalProperties"] is False
+            assert obj["required"] == list(obj.get("properties", {}))
+        assert '"default"' not in json.dumps(strict)
+        assert set(strict["properties"]) == set(original["properties"])
+        assert original == json_schema(schema)  # the input is not mutated
+
+
+def test_strict_schema_keeps_a_property_named_title():
+    schema = {"type": "object", "title": "X", "properties": {"title": {"type": "string"}}}
+    assert strict_schema(schema) == {
+        "type": "object",
+        "properties": {"title": {"type": "string"}},
+        "required": ["title"],
+        "additionalProperties": False,
+    }
 
 
 def test_keys():

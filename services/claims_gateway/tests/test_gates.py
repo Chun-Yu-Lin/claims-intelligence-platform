@@ -99,3 +99,30 @@ def test_null_water_backup_sublimit_does_not_block():
 def test_risk_gate_enabled_without_a_score_blocks():
     results = evaluate_gates(rec(), fields(), CHECKS_OK, GateConfig(risk_gate_enabled=True))
     assert names_failed(results) == ["risk_score_below_threshold"]
+
+
+def test_confident_null_on_a_nullable_key_passes():
+    f = fields(**{"declarations.water_backup_sublimit": None})
+    assert names_failed(evaluate_gates(rec(), f, CHECKS_OK, GateConfig())) == []
+
+
+def test_null_on_a_required_key_blocks_even_when_agreed():
+    results = evaluate_gates(rec(), fields(**{"fnol.date_of_loss": None}), CHECKS_OK, GateConfig())
+    gate = next(r for r in results if r.name == "critical_fields_confident")
+    assert not gate.passed and "fnol.date_of_loss" in gate.detail
+
+
+def test_weakly_agreed_null_on_a_nullable_key_blocks():
+    f = fields(**{"plumber_invoice.leak_duration_days": None})
+    key = "plumber_invoice.leak_duration_days"
+    f[key] = f[key].model_copy(update={"agreement": 2 / 3})
+    assert names_failed(evaluate_gates(rec(), f, CHECKS_OK, GateConfig())) == [
+        "critical_fields_confident"
+    ]
+
+
+def test_two_thirds_threshold_accepts_two_of_three_exactly():
+    results = evaluate_gates(
+        rec(), fields(agreement=2 / 3), CHECKS_OK, GateConfig(min_agreement=2 / 3)
+    )
+    assert names_failed(results) == []

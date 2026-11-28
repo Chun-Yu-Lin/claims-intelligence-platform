@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5983891\",\"insured_name\":\"Sarah Wilson\",\"property_address\":\"3942 Pace Square Apt. 503, North Mikayla, TX 79518\",\"term_start\":\"2025-06-12\",\"term_end\":\"2026-06-12\",\"coverage_a_limit\":295000,\"deductible\":2500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 3009,
+  "output_tokens": 159,
+  "latency_ms": 1509
+}

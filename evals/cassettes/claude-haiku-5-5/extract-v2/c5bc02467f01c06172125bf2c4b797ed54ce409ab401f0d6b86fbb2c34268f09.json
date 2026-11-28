@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5718349\",\"insured_name\":\"Norman Schaefer\",\"property_address\":\"4855 Jones Prairie Apt. 359, North Bonniemouth, TX 76038\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Noticed a warped floor and musty smell in the basement; water under cabinet.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 2712,
+  "output_tokens": 144,
+  "latency_ms": 1346
+}

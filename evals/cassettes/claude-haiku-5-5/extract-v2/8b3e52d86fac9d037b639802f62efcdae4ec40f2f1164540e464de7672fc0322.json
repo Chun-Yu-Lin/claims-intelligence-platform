@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"INV-43162\", \"vendor_name\": \"Hill Country Plumbing\", \"service_date\": \"2026-02-20\", \"cause_category\": \"sewer_backup\", \"leak_duration_days\": 0, \"total_amount\": 1120.08}",
+  "input_tokens": 2944,
+  "output_tokens": 87,
+  "latency_ms": 2358
+}

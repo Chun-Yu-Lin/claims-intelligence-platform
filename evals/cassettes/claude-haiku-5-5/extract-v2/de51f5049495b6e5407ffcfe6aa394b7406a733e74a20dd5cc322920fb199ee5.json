@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3519571\",\"insured_name\":\"Steven Rodriguez\",\"property_address\":\"489 Flynn Course, Boydland, TX 76731\",\"term_start\":\"2025-10-02\",\"term_end\":\"2026-10-02\",\"coverage_a_limit\":null,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2888,
+  "output_tokens": 123,
+  "latency_ms": 2219
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4044092\",\"insured_name\":\"William Bright\",\"property_address\":\"399 Smith Mills Apt. 679, Johnsonfurt, TX 78758\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"An old fitting gave way under the sink in the basement and water leaked out.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 1280,
+  "output_tokens": 127,
+  "latency_ms": 2485
+}

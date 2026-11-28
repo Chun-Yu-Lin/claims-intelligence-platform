@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5942855\",\"insured_name\":\"Angel Kim\",\"property_address\":\"201 Smith Causeway, Jeremyberg, TX 77700\",\"term_start\":\"2025-07-10\",\"term_end\":\"2026-07-10\",\"coverage_a_limit\":410000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2961,
+  "output_tokens": 125,
+  "latency_ms": 1530
+}

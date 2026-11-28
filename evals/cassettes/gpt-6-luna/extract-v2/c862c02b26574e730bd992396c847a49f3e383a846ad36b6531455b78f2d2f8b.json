@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2320733\",\"insured_name\":\"Angela Phillips\",\"property_address\":\"37711 Julie Valleys, New Alexandraton, TX 76382\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-20\",\"loss_description\":\"An old fitting gave way under the sink in the primary bedroom and water leaked out.\",\"affected_rooms\":[\"primary bedroom\"]}",
+  "input_tokens": 1282,
+  "output_tokens": 136,
+  "latency_ms": 2601
+}

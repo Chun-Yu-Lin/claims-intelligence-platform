@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6165430\",\"insured_name\":\"Matthew Johnson\",\"property_address\":\"2735 Taylor Highway Apt. 759, New Steven, TX 76325\",\"term_start\":\"2025-05-21\",\"term_end\":\"2026-05-21\",\"coverage_a_limit\":335000,\"deductible\":1000,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":5000}",
+  "input_tokens": 3009,
+  "output_tokens": 159,
+  "latency_ms": 6725
+}

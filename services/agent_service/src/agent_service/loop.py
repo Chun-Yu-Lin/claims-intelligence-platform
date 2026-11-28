@@ -1,6 +1,7 @@
 import asyncio
 import logging
 from collections.abc import Awaitable, Callable
+from dataclasses import dataclass
 from typing import Protocol
 
 from google.adk.runners import Runner
@@ -17,13 +18,34 @@ class Gateway(Protocol):
     async def escalate(self, claim_id: str, reason: str) -> str: ...
 
 
-async def run_review(runner: Runner, session_service: BaseSessionService, claim_id: str) -> str:
+@dataclass
+class ReviewUsage:
+    """Token usage across one review's model calls (for cost reporting)."""
+
+    input_tokens: int = 0
+    output_tokens: int = 0
+    llm_calls: int = 0
+
+
+async def run_review(
+    runner: Runner,
+    session_service: BaseSessionService,
+    claim_id: str,
+    usage: ReviewUsage | None = None,
+) -> str:
     session = await session_service.create_session(app_name=APP_NAME, user_id=USER_ID)
     message = types.Content(role="user", parts=[types.Part(text=f"Review claim {claim_id}.")])
     final = ""
     async for event in runner.run_async(
         user_id=USER_ID, session_id=session.id, new_message=message
     ):
+        meta = getattr(event, "usage_metadata", None)
+        if usage is not None and meta is not None:
+            usage.llm_calls += 1
+            usage.input_tokens += meta.prompt_token_count or 0
+            usage.output_tokens += (meta.candidates_token_count or 0) + (
+                meta.thoughts_token_count or 0
+            )
         if event.is_final_response() and event.content and event.content.parts:
             final = "".join(part.text or "" for part in event.content.parts)
     return final

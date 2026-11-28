@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-1991616\",\"insured_name\":\"Ashley Webb\",\"property_address\":\"63184 Archer Mills Apt. 652, Christopherberg, TX 79660\",\"term_start\":\"2025-09-27\",\"term_end\":\"2026-09-27\",\"coverage_a_limit\":240000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 1589,
+  "output_tokens": 116,
+  "latency_ms": 3033
+}

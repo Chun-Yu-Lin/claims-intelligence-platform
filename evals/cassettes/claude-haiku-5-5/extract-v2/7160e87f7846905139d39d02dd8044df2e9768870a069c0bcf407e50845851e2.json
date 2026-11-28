@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7516562\",\"insured_name\":\"Dylan Young\",\"property_address\":\"826 Carol Grove Apt. 412, Elizabethland, TX 79565\",\"term_start\":\"2024-12-18\",\"term_end\":\"2025-12-18\",\"coverage_a_limit\":335000,\"deductible\":null,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2949,
+  "output_tokens": 128,
+  "latency_ms": 1394
+}

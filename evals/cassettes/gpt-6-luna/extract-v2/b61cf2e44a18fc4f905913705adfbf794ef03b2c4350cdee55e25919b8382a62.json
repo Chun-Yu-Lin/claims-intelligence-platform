@@ -1,0 +1,6 @@
+{
+  "text": "{\"inspection_date\":\"2026-02-18\",\"observed_cause_category\":\"wear_and_tear\",\"standing_water_observed\":false,\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 1259,
+  "output_tokens": 70,
+  "latency_ms": 2044
+}

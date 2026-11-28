@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-73787\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-19\",\"end_date\":\"2026-02-22\",\"cause_description\":\"Category 3 water damage occurred when sewage backed up through a floor drain from the municipal sewer line. The resulting overflow directly impacted the building materials within the laundry room. Emergency mitigation services were performed to extract wastewater, remove non-salvageable materials, and thoroughly sanitize the space.\",\"total_amount\":3173.19}",
+  "input_tokens": 1735,
+  "output_tokens": 158,
+  "latency_ms": 3305
+}

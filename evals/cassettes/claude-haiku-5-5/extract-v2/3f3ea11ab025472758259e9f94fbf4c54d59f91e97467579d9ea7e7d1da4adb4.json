@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"MIT-44686\", \"vendor_name\": \"Pecan Street Restoration\", \"start_date\": \"2026-02-17\", \"end_date\": \"2026-02-22\", \"cause_description\": \"Water intrusion occurred in the property's basement following a plumbing failure. Upon inspection, technicians identified that an old, corroded fitting finally failed from age and wear. Mitigation services were performed to extract standing water and thoroughly dry out the affected structural materials.\", \"total_amount\": 3021.80}",
+  "input_tokens": 2756,
+  "output_tokens": 171,
+  "latency_ms": 1360
+}

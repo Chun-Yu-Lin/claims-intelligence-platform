@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9872790\",\"insured_name\":\"Jennifer White DDS\",\"property_address\":\"0189 Ariana Wall, Mccannberg, TX 79089\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Noticed a warped floor and musty smell in the main bathroom; water under cabinet.\",\"affected_rooms\":[\"main bathroom\"]}",
+  "input_tokens": 1283,
+  "output_tokens": 140,
+  "latency_ms": 2515
+}

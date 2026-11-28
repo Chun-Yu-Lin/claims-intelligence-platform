@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5719921\",\"insured_name\":\"Barbara Chang\",\"property_address\":\"5791 Bell Squares Suite 648, Ashleyberg, TX 77143\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-14\",\"loss_description\":\"A pipe burst in the main bathroom during the freeze and water spread fast.\",\"affected_rooms\":[\"main bathroom\",\"basement\"]}",
+  "input_tokens": 2713,
+  "output_tokens": 145,
+  "latency_ms": 2423
+}

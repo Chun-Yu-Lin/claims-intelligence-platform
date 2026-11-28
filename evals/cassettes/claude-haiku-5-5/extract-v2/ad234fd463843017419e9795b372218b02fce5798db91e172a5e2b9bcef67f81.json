@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2282827\",\"insured_name\":\"Scott Bennett\",\"property_address\":\"44590 Laura Haven, South Kylie, TX 76250\",\"term_start\":\"2025-09-28\",\"term_end\":\"2026-09-28\",\"coverage_a_limit\":625000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2958,
+  "output_tokens": 123,
+  "latency_ms": 1279
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-10197\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-16\",\"end_date\":\"2026-02-22\",\"cause_description\":\"During the hard freeze, a water supply pipe froze and burst suddenly in the property's main hallway. Emergency mitigation services were immediately initiated to extract clean water and dry affected building materials. The documented cause of loss is an accidental discharge resulting directly from the ruptured supply line.\",\"total_amount\":3346.27}",
+  "input_tokens": 3263,
+  "output_tokens": 166,
+  "latency_ms": 4062
+}

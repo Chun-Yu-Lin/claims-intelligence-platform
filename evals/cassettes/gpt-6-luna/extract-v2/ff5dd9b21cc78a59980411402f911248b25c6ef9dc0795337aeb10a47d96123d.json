@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7483893\",\"insured_name\":\"Tammy Burns\",\"property_address\":\"883 Bell Station Apt. 194, Kellyside, TX 79789\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-21\",\"loss_description\":\"An old fitting gave way under the sink in the kitchen and water leaked out.\",\"affected_rooms\":[\"kitchen\",\"laundry room\"]}",
+  "input_tokens": 1283,
+  "output_tokens": 133,
+  "latency_ms": 2233
+}

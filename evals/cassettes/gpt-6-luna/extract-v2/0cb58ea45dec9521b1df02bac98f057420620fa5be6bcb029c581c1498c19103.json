@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6768411\",\"insured_name\":\"Laurie Butler\",\"property_address\":\"42624 Galloway Estate Apt. 373, North Zacharyburgh, TX 75759\",\"term_start\":\"2025-04-13\",\"term_end\":\"2026-04-13\",\"coverage_a_limit\":200000,\"deductible\":1000,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":25000}",
+  "input_tokens": 1704,
+  "output_tokens": 145,
+  "latency_ms": 2266
+}

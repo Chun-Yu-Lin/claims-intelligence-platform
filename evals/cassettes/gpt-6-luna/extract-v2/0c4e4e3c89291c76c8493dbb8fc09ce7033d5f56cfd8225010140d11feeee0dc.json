@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5919767\",\"insured_name\":\"Maria Roberts\",\"property_address\":\"3700 Hall Creek Suite 238, East Christina, TX 78591\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the kitchen during the freeze and water spread fast.\",\"affected_rooms\":[\"kitchen\"]}",
+  "input_tokens": 1278,
+  "output_tokens": 130,
+  "latency_ms": 2378
+}

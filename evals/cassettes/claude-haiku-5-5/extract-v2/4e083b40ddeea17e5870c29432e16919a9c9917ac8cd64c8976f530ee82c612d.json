@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-92886\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-16\",\"end_date\":\"2026-02-22\",\"cause_description\":\"During a recent hard freeze, a water supply pipe froze and burst suddenly in the kitchen. This sudden release of clean water caused damage to surrounding structural components and building materials. Water mitigation equipment was deployed immediately to stabilize the environment and prevent further secondary damage.\",\"total_amount\":4042.14}",
+  "input_tokens": 2766,
+  "output_tokens": 172,
+  "latency_ms": 1345
+}

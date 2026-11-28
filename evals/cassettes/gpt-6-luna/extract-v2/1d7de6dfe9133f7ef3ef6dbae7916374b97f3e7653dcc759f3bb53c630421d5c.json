@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9641641\",\"insured_name\":\"Derrick Chavez\",\"property_address\":\"412 Stephanie Prairie, Matthewmouth, TX 77498\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"A pipe burst in the kitchen during the freeze and water spread fast.\",\"affected_rooms\":[\"kitchen\"]}",
+  "input_tokens": 1276,
+  "output_tokens": 119,
+  "latency_ms": 2787
+}

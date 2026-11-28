@@ -3,14 +3,28 @@ name = "claims-evals"
 version = "0.1.0"
 description = "Evaluation suites and reports"
 requires-python = ">=3.13"
-dependencies = ["claims-core", "synthdata"]
+dependencies = [
+    "claims-core",
+    "synthdata",
+    "trust-worker",
+    "claims-gateway",
+    "agent-service",
+    "uvicorn>=0.54",
+    "testcontainers[postgres]>=4.15",
+]
 
 [project.scripts]
 eval-extraction = "claims_evals.extraction:main"
+eval-calibration = "claims_evals.calibration:main"
+eval-agent = "claims_evals.agent:main"
+eval-thresholds = "claims_evals.thresholds:main"
 
 [tool.uv.sources]
 claims-core = { workspace = true }
 synthdata = { workspace = true }
+trust-worker = { workspace = true }
+claims-gateway = { workspace = true }
+agent-service = { workspace = true }
 
 [build-system]
 requires = ["uv_build>=0.12.1,<0.13.0"]

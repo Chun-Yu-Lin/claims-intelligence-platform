@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"MIT-78608\", \"vendor_name\": \"Hill Country Drying Co.\", \"start_date\": \"2026-02-17\", \"end_date\": \"2026-02-20\", \"cause_description\": \"A water supply pipe burst suddenly when it froze during the recent hard freeze. The resulting discharge of clean water flowed directly into the main hallway, affecting the subfloor and adjacent drywall. Emergency mitigation technicians extracted the standing water and installed drying equipment to stabilize the property.\", \"total_amount\": 2770.15}",
+  "input_tokens": 2469,
+  "output_tokens": 185,
+  "latency_ms": 3487
+}

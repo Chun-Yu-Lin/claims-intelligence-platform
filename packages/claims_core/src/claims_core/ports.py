@@ -19,7 +19,7 @@ class LLMRequest:
     document: bytes
     mime_type: str
     json_schema: dict[str, Any]
-    temperature: float
+    temperature: float | None = None  # None: the provider's default (the parameter is left out)
     run_index: int = 1  # not sent to the model; distinguishes repeated runs
 
 

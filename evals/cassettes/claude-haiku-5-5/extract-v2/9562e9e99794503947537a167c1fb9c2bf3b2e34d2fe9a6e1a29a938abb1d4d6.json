@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"MIT-60529\", \"vendor_name\": \"Hill Country Drying Co.\", \"start_date\": \"2026-02-15\", \"end_date\": \"2026-02-20\", \"cause_description\": \"During the hard freeze, a water supply pipe froze and burst suddenly in the home. The emergency discharge originated in the laundry room, resulting in water damage to the surrounding structure. Mitigation technicians completed water extraction and set up drying equipment to stabilize the affected area.\", \"total_amount\": 2551.05}",
+  "input_tokens": 2761,
+  "output_tokens": 176,
+  "latency_ms": 1278
+}

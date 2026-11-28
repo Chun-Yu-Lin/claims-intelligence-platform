@@ -5,7 +5,7 @@ from dataclasses import dataclass
 
 from claims_core.domain.enums import CoveragePosition, Route
 from claims_core.domain.models import AgentRecommendation, CheckResult, ExtractedField
-from claims_core.trust.schemas import GATE_CRITICAL_KEYS
+from claims_core.trust.schemas import GATE_CRITICAL_KEYS, NULLABLE_KEYS
 
 AMOUNT_FIELDS = (
     "mitigation_invoice.total_amount",
@@ -14,9 +14,12 @@ AMOUNT_FIELDS = (
 )
 
 
+AGREEMENT_TOLERANCE = 1e-6  # so min_agreement=2/3 accepts an agreement of exactly 2/3
+
+
 @dataclass(frozen=True)
 class GateConfig:
-    min_agreement: float = 1.0
+    min_agreement: float = 1.0  # chosen on dev: evals/reports/phase2b-thresholds-dev.md
     max_amount: float = 10_000.0
     risk_gate_enabled: bool = False
 
@@ -39,17 +42,22 @@ def claimed_amount(fields: Mapping[str, ExtractedField]) -> float | None:
     return round(total, 2)
 
 
+def _weak(key: str, fields: Mapping[str, ExtractedField], config: GateConfig) -> bool:
+    field = fields.get(key)
+    if field is None:
+        return True
+    if field.value is None and key not in NULLABLE_KEYS:
+        return True
+    return field.agreement + AGREEMENT_TOLERANCE < config.min_agreement
+
+
 def evaluate_gates(
     rec: AgentRecommendation,
     fields: Mapping[str, ExtractedField],
     checks: Sequence[CheckResult],
     config: GateConfig,
 ) -> list[GateResult]:
-    weak = [
-        k
-        for k in GATE_CRITICAL_KEYS
-        if k not in fields or fields[k].value is None or fields[k].agreement < config.min_agreement
-    ]
+    weak = [k for k in GATE_CRITICAL_KEYS if _weak(k, fields, config)]
     flagged = [c.check_id for c in checks if not c.passed]
     amount = claimed_amount(fields)
     amount_ok = amount is not None and amount <= config.max_amount

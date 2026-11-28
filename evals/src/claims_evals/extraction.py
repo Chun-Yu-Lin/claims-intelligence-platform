@@ -1,7 +1,7 @@
-"""Phase 2a extraction eval: run the extractor in-process over a dataset split and score it.
+"""Extraction eval (Phase 2b): one run per model plan over a dataset split, voted and scored.
 
 The same extract_document + aggregate_document_runs code the trust worker runs, called through
-CassetteLLMClient: `record` pays only for calls not yet recorded; `replay` is free and offline.
+per-model cassettes: `record` pays only for calls not yet recorded; `replay` is free and offline.
 """
 
 import argparse
@@ -14,21 +14,21 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
-from claims_core.adapters.cassette_llm import CassetteLLMClient
-from claims_core.adapters.gemini import GeminiLLMClient
+from claims_core.adapters.factory import build_llm_client
 from claims_core.domain.enums import DocType
-from claims_core.domain.models import Document
+from claims_core.domain.models import Document, ExtractionRun
 from claims_core.ports import LLMClient
 from claims_core.settings import CoreSettings
 from claims_core.trust.agreement import aggregate_document_runs, normalise
 from claims_core.trust.checks import run_rule_checks
-from claims_core.trust.extractor import ExtractionConfig, Pricing, extract_document
+from claims_core.trust.extractor import ExtractionConfig, LLMCallFailed, extract_document
 from claims_core.trust.prompts import PROMPT_VERSION
 from claims_core.trust.schemas import CRITICAL_FIELDS
 from synthdata.truth import TruthClaim
 
 TARGETS = {"clean": 0.95, "messy": 0.90}  # domain spec §1.4
 EVAL_ACTOR = "system:eval"
+ENSEMBLE = "ensemble"  # results directory name for the voted, multi-model extraction
 
 
 @dataclass(frozen=True)
@@ -44,6 +44,8 @@ class FieldRow:
     gold: Any
     predicted: Any
     agreement: float
+    votes: dict[str, Any]  # model -> value, successful runs only
+    failed: list[str]  # models whose call failed
     correct: bool
     mess: list[str]
 
@@ -78,13 +80,29 @@ def _gold_fields(truth: TruthClaim) -> dict[str, Any]:
     }
 
 
+def _safe_extract(
+    llm: LLMClient, doc: Document, data: bytes, config: ExtractionConfig
+) -> ExtractionRun:
+    """A failed call becomes a failed run (a disagreeing vote), as in the trust worker."""
+    try:
+        return extract_document(llm, doc, data, run_index=1, config=config)
+    except LLMCallFailed as exc:
+        return ExtractionRun(
+            document_id=doc.document_id,
+            model=config.model,
+            prompt_version=PROMPT_VERSION,
+            run_index=1,
+            output=None,
+            error=str(exc)[:500],
+        )
+
+
 def evaluate_claim(
     entry: dict[str, Any],
     data_dir: Path,
     llm: LLMClient,
-    config: ExtractionConfig,
+    configs: Sequence[ExtractionConfig],
     *,
-    runs: int,
     workers: int,
 ) -> ClaimResult:
     truth = TruthClaim.model_validate_json((data_dir / entry["truth_path"]).read_text())
@@ -101,27 +119,32 @@ def evaluate_claim(
         )
         docs.append((d, doc, data))
 
-    indices = range(1, runs + 1)
     with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
         futures = {
-            (d["doc_key"], i): pool.submit(
-                extract_document, llm, doc, data, run_index=i, config=config
-            )
+            (d["doc_key"], c.model): pool.submit(_safe_extract, llm, doc, data, c)
             for d, doc, data in docs
-            for i in indices
+            for c in configs
         }
         all_runs = {k: f.result() for k, f in futures.items()}
+    misses = [r.error for r in all_runs.values() if r.error and "CassetteMiss" in r.error]
+    if misses:  # replay must fail loudly, not score a missing recording as a failed vote
+        raise LLMCallFailed(misses[0])
 
     rows, predicted, cost, latency = [], {}, 0.0, 0
     for d, doc, _ in docs:
         key = d["doc_key"]
-        doc_runs = [all_runs[(key, i)] for i in indices]
+        doc_runs = [all_runs[(key, c.model)] for c in configs]
         cost += sum(float(r.cost_usd) for r in doc_runs)
         latency += sum(r.latency_ms for r in doc_runs)
         gold = truth.gold(key)
         critical = set(CRITICAL_FIELDS.get(doc.doc_type, ()))
         for f in aggregate_document_runs(
-            truth.claim_id, doc.doc_type, doc_runs, created_by=EVAL_ACTOR, key=key
+            truth.claim_id,
+            doc.doc_type,
+            doc_runs,
+            created_by=EVAL_ACTOR,
+            key=key,
+            planned=len(configs),
         ):
             name = f.field_name.split(".", 1)[1]
             predicted[f.field_name] = f.value
@@ -138,6 +161,8 @@ def evaluate_claim(
                     gold=gold[name],
                     predicted=f.value,
                     agreement=f.agreement,
+                    votes={r.model: r.output.get(name) for r in doc_runs if r.output is not None},
+                    failed=[r.model for r in doc_runs if r.output is None],
                     correct=normalise(f.value) == normalise(gold[name]),
                     mess=list(d["mess"]),
                 )
@@ -160,9 +185,8 @@ def evaluate_split(
     data_dir: Path,
     split: str,
     llm: LLMClient,
-    config: ExtractionConfig,
+    configs: Sequence[ExtractionConfig],
     *,
-    runs: int = 3,
     workers: int = 8,
     limit: int | None = None,
     progress: Callable[[str], None] | None = None,
@@ -170,7 +194,7 @@ def evaluate_split(
     entries = load_split(data_dir, split)[:limit]
     results = []
     for i, entry in enumerate(entries, start=1):
-        results.append(evaluate_claim(entry, data_dir, llm, config, runs=runs, workers=workers))
+        results.append(evaluate_claim(entry, data_dir, llm, configs, workers=workers))
         if progress:
             progress(f"[{i}/{len(entries)}] {entry['claim_id']}")
     return results
@@ -228,12 +252,15 @@ def _pct(value: float | None) -> str:
     return "n/a" if value is None else f"{value:.1%}"
 
 
-def to_markdown(report: dict[str, Any], *, split: str, model: str, prompt_version: str) -> str:
+def to_markdown(
+    report: dict[str, Any], *, split: str, models: Sequence[str], prompt_version: str
+) -> str:
     crit = report["critical"]
     lines = [
-        f"# Phase 2a extraction eval ({split} split)",
+        f"# Phase 2b extraction eval ({split} split)",
         "",
-        f"- Model `{model}`, prompt `{prompt_version}`, {report['n_claims']} claims",
+        f"- Models {', '.join(f'`{m}`' for m in models)} (one run each, majority vote), "
+        f"prompt `{prompt_version}`, {report['n_claims']} claims",
         f"- Extraction cost per claim: ${report['cost_per_claim_usd']:.4f}; "
         f"summed call latency per claim: {report['latency_ms_per_claim']} ms",
         "",
@@ -289,12 +316,12 @@ def write_outputs(
     report: dict[str, Any],
     *,
     split: str,
-    model: str,
+    models: Sequence[str],
     prompt_version: str,
     results_root: Path,
     reports_root: Path,
 ) -> None:
-    run_dir = results_root / split / model / prompt_version
+    run_dir = results_root / split / ENSEMBLE / prompt_version
     run_dir.mkdir(parents=True, exist_ok=True)
     (run_dir / "fields.jsonl").write_text(
         "".join(json.dumps(asdict(r)) + "\n" for res in results for r in res.rows)
@@ -303,19 +330,10 @@ def write_outputs(
         "".join(json.dumps(asdict(c)) + "\n" for res in results for c in res.checks)
     )
     reports_root.mkdir(parents=True, exist_ok=True)
-    (reports_root / f"phase2a-extraction-{split}.json").write_text(json.dumps(report, indent=2))
-    (reports_root / f"phase2a-extraction-{split}.md").write_text(
-        to_markdown(report, split=split, model=model, prompt_version=prompt_version)
+    (reports_root / f"phase2b-extraction-{split}.json").write_text(json.dumps(report, indent=2))
+    (reports_root / f"phase2b-extraction-{split}.md").write_text(
+        to_markdown(report, split=split, models=models, prompt_version=prompt_version)
     )
-
-
-def build_client(mode: str, cassette_dir: Path, settings: CoreSettings) -> LLMClient:
-    if mode == "replay":
-        return CassetteLLMClient(cassette_dir, mode="replay")
-    if not settings.google_api_key:
-        raise SystemExit("GOOGLE_API_KEY is not set (needed for --mode record)")
-    inner = GeminiLLMClient.from_api_key(settings.google_api_key)
-    return CassetteLLMClient(cassette_dir, mode="record", inner=inner)
 
 
 def main() -> None:
@@ -323,7 +341,6 @@ def main() -> None:
     parser.add_argument("--data-dir", type=Path, default=Path("data/synth/v2"))
     parser.add_argument("--split", choices=["dev", "test"], required=True)
     parser.add_argument("--mode", choices=["record", "replay"], default="replay")
-    parser.add_argument("--runs", type=int, default=3)
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--cassette-root", type=Path, default=Path("evals/cassettes"))
@@ -331,20 +348,15 @@ def main() -> None:
     parser.add_argument("--reports-root", type=Path, default=Path("evals/reports"))
     args = parser.parse_args()
 
-    settings = CoreSettings()
-    config = ExtractionConfig(
-        model=settings.extraction_model,
-        temperature=settings.extraction_temperature,
-        pricing=Pricing(settings.llm_input_usd_per_mtok, settings.llm_output_usd_per_mtok),
-    )
-    cassette_dir = args.cassette_root / settings.extraction_model / PROMPT_VERSION
-    llm = build_client(args.mode, cassette_dir, settings)
+    settings = CoreSettings().model_copy(update={"cassette_dir": args.cassette_root})
+    configs = [ExtractionConfig.from_plan(p) for p in settings.extraction_models]
+    models = [c.model for c in configs]
+    llm = build_llm_client(settings, mode=args.mode)
     results = evaluate_split(
         args.data_dir,
         args.split,
         llm,
-        config,
-        runs=args.runs,
+        configs,
         workers=args.workers,
         limit=args.limit,
         progress=lambda msg: print(msg, flush=True),
@@ -354,13 +366,9 @@ def main() -> None:
         results,
         report,
         split=args.split,
-        model=settings.extraction_model,
+        models=models,
         prompt_version=PROMPT_VERSION,
         results_root=args.results_root,
         reports_root=args.reports_root,
     )
-    print(
-        to_markdown(
-            report, split=args.split, model=settings.extraction_model, prompt_version=PROMPT_VERSION
-        )
-    )
+    print(to_markdown(report, split=args.split, models=models, prompt_version=PROMPT_VERSION))

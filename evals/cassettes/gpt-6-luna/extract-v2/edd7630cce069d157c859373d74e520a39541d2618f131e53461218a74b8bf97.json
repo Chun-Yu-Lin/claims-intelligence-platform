@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-41328\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-15\",\"end_date\":\"2026-02-19\",\"cause_description\":\"On the date of loss, raw sewage backed up through the floor drain due to an issue originating in the municipal sewer line. This blackwater intrusion severely impacted the main bathroom, requiring immediate emergency response. Mitigation technicians performed blackwater extraction, structural drying, and antimicrobial sanitation throughout the affected space.\",\"total_amount\":1869.00}",
+  "input_tokens": 1737,
+  "output_tokens": 142,
+  "latency_ms": 3554
+}

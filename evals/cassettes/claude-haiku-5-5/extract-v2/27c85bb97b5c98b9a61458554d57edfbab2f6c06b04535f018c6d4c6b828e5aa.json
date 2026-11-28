@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5211151\",\"insured_name\":\"Mr. Christopher Henson MD\",\"property_address\":\"26357 Lopez Ramp Suite 348, North Jack, TX 78595\",\"date_of_loss\":null,\"reported_date\":\"2026-02-15\",\"loss_description\":\"An old fitting gave way under the sink in the laundry room and water leaked out.\",\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 2701,
+  "output_tokens": 141,
+  "latency_ms": 2431
+}

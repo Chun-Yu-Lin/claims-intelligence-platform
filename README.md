@@ -9,16 +9,17 @@ with cited clauses, and a person approves or overrides.
 
 ## Run it (one command)
 
-Prerequisites: Docker, a Gemini API key ([Google AI Studio](https://aistudio.google.com/apikey)).
+Prerequisites: Docker and three API keys, one per extraction voter: Gemini
+([Google AI Studio](https://aistudio.google.com/apikey)), Anthropic and OpenAI.
 
 ```bash
-cp .env.example .env    # then set GOOGLE_API_KEY
+cp .env.example .env    # then set GOOGLE_API_KEY, ANTHROPIC_API_KEY and OPENAI_API_KEY
 make up                 # Postgres, seed 20 dev claims (SEED_LIMIT), gateway, trust worker, agent, UI
 ```
 
 - Review UI: <http://localhost:5173>
 - Gateway API docs: <http://localhost:8000/docs> · MCP endpoint: `http://localhost:8000/agent/mcp`
-- Extraction eval (free, replays recorded model calls): `make synth && make eval-dev` → `evals/reports/phase2a-extraction-dev.md`
+- Evals (free, replay recorded model calls): `make synth && make eval-reports` → `evals/reports/phase2b-*.md`
 
 ## Development
 
@@ -33,40 +34,63 @@ make sync && make test && make ui-test
 
 ```bash
 make synth              # rebuild data/synth/v2 (100 claims) from committed narratives and photos
+make eval-reports       # regenerate every eval report from recorded calls and runs (no API key)
 make eval-dev           # score extraction on the dev split from recorded calls (no API key)
-make eval-dev-record    # record any missing calls (needs GOOGLE_API_KEY)
+make eval-dev-record    # record any missing extraction calls (needs all three API keys)
+make eval-agent-dev-record   # one live agent pass over dev (needs GOOGLE_API_KEY and Docker)
+make eval-thresholds    # re-run the dev-only threshold sweep from recorded results
 ```
+
+Extraction votes once per document with each of `gemini-3.6-flash`, `claude-haiku-5-5` and
+`gpt-6-luna`; agreement is the share of the three that agree (ADR 0006).
 
 One-off generators, which need an API key and whose output is committed:
 `uv run synth-photos` (photo library) and `uv run synth-narratives` (fact-guarded narratives).
 
 ## Results
 
-| Measure | Target | Measured (Phase 2a, 50 held-out synthetic claims) |
-|---|---|---|
-| Extraction accuracy (critical fields, clean) | ≥95% | 99.4% on the held-out test split ([report](evals/reports/phase2a-extraction-test.md)) |
-| Extraction accuracy (critical fields, messy) | ≥90% | 98.5% on the held-out test split |
-| Calibration (ECE) | ≤0.05 | Phase 2b |
-| Auto-route share | ≥50% | Phase 2b |
-| Wrong auto-routes | ≤2% | Phase 2b |
-| Cost per claim | ≤$1.50 | $0.07 extraction only (3 runs x 6 docs + photos); agent tokens in Phase 2b |
-| Consistency (5 runs) | ≥95% | Phase 2b |
+Measured once on the held-out test split (50 synthetic claims) after every threshold was chosen
+on dev. Reports: [extraction](evals/reports/phase2b-extraction-test.md),
+[calibration](evals/reports/phase2b-calibration-test.md), [agent](evals/reports/phase2b-agent-test.md),
+[threshold sweep (dev)](evals/reports/phase2b-thresholds-dev.md).
 
-Every rule check matches its expected flags on the test split (0 false positives, 0 false negatives).
-All 10 test errors are one pattern: three generated photos labelled "water stain, no standing water"
-show a wet, glossy floor, and the model reads them as standing water, mostly with 3/3 agreement.
-That is label noise in the photo library, kept on purpose as a confidently-wrong case for Phase 2b's
-calibration work.
+| Measure | Target | Measured |
+|---|---|---|
+| Extraction accuracy (critical fields, clean) | ≥95% | 99.6% |
+| Extraction accuracy (critical fields, messy) | ≥90% | 100.0% |
+| Calibration (ECE) | ≤0.05 | 0.0037; all 976 fields with 3/3 agreement are correct |
+| Errors caught by the agreement gate | | 2 of 2, at the cost of flagging 15 of 991 correct fields (1.5%) |
+| Auto-route share | ≥50% | 26.0% (dataset ceiling 34.0%; see below) |
+| Wrong auto-routes | ≤2% | 0.0% |
+| Route and coverage accuracy (accepted set) | | 100.0% over 250 reviews |
+| Consistency (5 runs) | ≥95% identical, ≥90% agree with gold | 100.0% identical, 100.0% agree |
+| Cost per claim | ≤$1.50 | about $0.05: $0.028 extraction + $0.018 agent |
+
+- **Cross-model voting removed the confident errors.** In Phase 2a, three Gemini runs agreed 3/3
+  on 15 of 22 errors (mostly wet-looking photos labelled "water stain"), so the gate could not see
+  them. With one vote each from three model families, every 3/3 field on test is correct; Gemini
+  alone has 10 errors on the same fields.
+- **Auto-route share is capped by the dataset, not the gate.** Only 17 of the 50 test claims have a
+  FAST_TRACK gold route. 13 went straight through on every run. The other 4 had a gate-critical
+  fact removed by the mess transforms, and the agent sent them to DESK, which the accepted-set gold
+  counts as correct.
+- **Thresholds from dev.** The agreement gate stays at 3/3 (2/3 added no auto-routes on dev). The
+  estimate-support ratio moved from a 2.0 placeholder to 2.3, the midpoint between legitimate
+  estimates (up to 1.47x) and inflated ones (from 3.28x). The 10,000 USD limit is a business rule,
+  not tuned: the generator uses it to define the FAST_TRACK gold label.
+- Every rule check matches its expected flags on test (0 false positives, 0 false negatives).
 
 ## Known limitations
 
 - Static dev bearer tokens; real identity (OIDC / Workload Identity) arrives in Phase 7.
 - Coverage rules are in the agent prompt; retrieval over policy wording + a coverage specialist arrive in Phase 3.
 - No fraud model: the risk gate is disabled and says so in every recommendation's gate results (Phase 5).
-- Gate thresholds (agreement 3/3, $10,000) are placeholders until Phase 2 justifies them with data.
 - No OpenTelemetry tracing yet; logs are structured JSON per service.
-- The agent's model calls have no per-call timeout or retry: a stalled or dropped Gemini call
-  uses up the review budget and the claim fails closed to review (2 of 20 in the first run).
-- Gate thresholds and the `rule.estimate_supported` ratio (2.0x) are placeholders until Phase 2b.
-- The dataset is byte-reproducible per platform; recorded eval calls from macOS will not replay
-  against a dataset built on Linux (see ADR 0004).
+- The synthetic mix is stratified by scenario, not sampled like a freeze surge, so the auto-route
+  share cannot reach the 50% target on this dataset (ceiling 34% on test).
+- The thresholds were chosen on 50 dev claims where every legitimate estimate and every inflated
+  one sit far apart; real claims will overlap, and the ratio should be re-fitted on real data.
+- The PDF templates name fonts they do not embed, so rendering depends on each platform's fallback
+  font. The dataset is byte-reproducible per platform only: recorded eval calls from macOS will not
+  replay against a dataset built on Linux (see ADR 0004), and `make reset` keeps `data/synth` so
+  the Compose seed does not rebuild it inside Linux.

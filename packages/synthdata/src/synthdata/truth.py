@@ -6,6 +6,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from claims_core.domain.enums import CoveragePosition, DocType, Route
 from claims_core.domain.models import Policy
 from claims_core.trust.schemas import (
+    GATE_CRITICAL_KEYS,
     AdjusterNotesExtraction,
     DeclarationsExtraction,
     FnolExtraction,
@@ -14,6 +15,7 @@ from claims_core.trust.schemas import (
     PlumberInvoiceExtraction,
     RepairEstimateExtraction,
     doc_key,
+    field_key,
 )
 
 
@@ -127,3 +129,20 @@ class TruthClaim(_Frozen):
         if missing is not None:
             values[missing] = [] if isinstance(values[missing], list) else None
         return values
+
+    def mess_removed_gate_fact(self) -> bool:
+        """True if a missing_field transform blanked a fact the straight-through gate needs."""
+        return any(
+            m.missing_field is not None and field_key(key, m.missing_field) in GATE_CRITICAL_KEYS
+            for key, m in self.mess.items()
+        )
+
+    def accepted_routes(self) -> frozenset[Route]:
+        """Gold route, plus DESK when the mess removed a gate-critical fact."""
+        extra = {Route.DESK} if self.mess_removed_gate_fact() else set()
+        return frozenset({self.gold_route, *extra})
+
+    def accepted_coverages(self) -> frozenset[CoveragePosition]:
+        """Gold coverage, plus NEEDS_INFO when the mess removed a gate-critical fact."""
+        extra = {CoveragePosition.NEEDS_INFO} if self.mess_removed_gate_fact() else set()
+        return frozenset({self.gold_coverage, *extra})

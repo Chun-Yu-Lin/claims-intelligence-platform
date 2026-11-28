@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8955976\",\"insured_name\":\"Susan Mccall\",\"property_address\":\"3103 Wiley Ridges Apt. 165, Christopherbury, TX 77828\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"A pipe burst in the main bathroom during the freeze and water spread fast.\",\"affected_rooms\":[\"main bathroom\"]}",
+  "input_tokens": 1284,
+  "output_tokens": 122,
+  "latency_ms": 2799
+}

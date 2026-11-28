@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"MIT-90522\", \"vendor_name\": \"Hill Country Drying Co.\", \"start_date\": \"2026-02-16\", \"end_date\": \"2026-02-19\", \"cause_description\": \"A water supply pipe froze and burst suddenly during the hard freeze, releasing water under pressure. This sudden discharge caused standing water and structural saturation within the primary bedroom. Emergency water extraction and structural drying services were initiated immediately to mitigate secondary damage.\", \"total_amount\": 2435.69}",
+  "input_tokens": 2757,
+  "output_tokens": 176,
+  "latency_ms": 2475
+}

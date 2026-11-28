@@ -266,7 +266,8 @@ def main() -> None:
     args = parser.parse_args()
 
     settings = CoreSettings()
-    llm = build_llm_client(settings.model_copy(update={"llm_mode": "live"}))
+    model = settings.extraction_models[0].model  # narratives are written by the primary model
+    llm = build_llm_client(settings, mode="live", models=[model])
     store = load_narratives(args.out)
     todo = [  # resumable: rows already written for the same spec are skipped
         (truth.claim_id, slot, spec)
@@ -278,7 +279,7 @@ def main() -> None:
     failures = []
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         futures = {
-            pool.submit(write_narrative, llm, spec, model=settings.extraction_model): (
+            pool.submit(write_narrative, llm, spec, model=model): (
                 cid,
                 slot,
                 spec,

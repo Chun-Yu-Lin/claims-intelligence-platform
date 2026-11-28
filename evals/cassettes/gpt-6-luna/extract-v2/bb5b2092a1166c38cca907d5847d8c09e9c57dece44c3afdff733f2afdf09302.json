@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4360722\",\"insured_name\":\"Dorothy Williams\",\"property_address\":\"8965 Samantha Pine, Thomashaven, TX 77198\",\"term_start\":\"2025-07-13\",\"term_end\":\"2026-07-13\",\"coverage_a_limit\":325000,\"deductible\":null,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 1641,
+  "output_tokens": 170,
+  "latency_ms": 3554
+}

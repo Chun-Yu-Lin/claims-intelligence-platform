@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9721280\",\"insured_name\":\"Ryan Little\",\"property_address\":\"0615 Garrison Club, Davidton, TX 76107\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Noticed a warped floor and musty smell in the kitchen; water under cabinet.\",\"affected_rooms\":[\"kitchen\",\"main bathroom\"]}",
+  "input_tokens": 1282,
+  "output_tokens": 118,
+  "latency_ms": 2295
+}

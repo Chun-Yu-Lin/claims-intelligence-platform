@@ -33,7 +33,7 @@ def run(output, error=None):
     )
 
 
-def test_aggregate_votes_per_field_and_failed_runs_vote_none():
+def test_aggregate_votes_per_field_and_a_failed_run_counts_against_agreement():
     runs = [
         run({"total_amount": 950.0, "cause_category": "sudden_discharge"}),
         run({"total_amount": 950.0, "cause_category": "sudden_discharge"}),
@@ -46,7 +46,7 @@ def test_aggregate_votes_per_field_and_failed_runs_vote_none():
     assert by_name["plumber_invoice.total_amount"].value == 950.0
     assert by_name["plumber_invoice.total_amount"].agreement == pytest.approx(2 / 3)
     assert by_name["plumber_invoice.invoice_number"].value is None
-    assert len(by_name["plumber_invoice.total_amount"].run_ids) == 3
+    assert len(by_name["plumber_invoice.total_amount"].run_ids) == 2  # successful runs only
     assert len(fields) == 6  # one per PlumberInvoiceExtraction field
 
 
@@ -60,3 +60,79 @@ def test_aggregate_uses_the_doc_key_for_photos():
         "photo_2.damage_type",
         "photo_2.standing_water",
     }
+
+
+def model_run(model, output):
+    return ExtractionRun(
+        document_id=uuid4(),
+        model=model,
+        prompt_version="extract-v2",
+        run_index=1,
+        output=output,
+        error=None if output is not None else "LLM call failed",
+    )
+
+
+def voted(runs, name="total_amount"):
+    fields = aggregate_document_runs(
+        "C", DocType.PLUMBER_INVOICE, runs, created_by="system:test", planned=3
+    )
+    return next(f for f in fields if f.field_name == f"plumber_invoice.{name}")
+
+
+def test_two_of_three_models_agree():
+    f = voted(
+        [
+            model_run("g", {"total_amount": 5.0}),
+            model_run("c", {"total_amount": 9.0}),
+            model_run("o", {"total_amount": 9.0}),
+        ]
+    )
+    assert (f.value, f.agreement) == (9.0, 2 / 3)
+
+
+def test_three_way_split_keeps_gemini():
+    f = voted(
+        [
+            model_run("g", {"total_amount": 1.0}),
+            model_run("c", {"total_amount": 2.0}),
+            model_run("o", {"total_amount": 3.0}),
+        ]
+    )
+    assert (f.value, f.agreement) == (1.0, 1 / 3)
+
+
+def test_split_with_gemini_failed_keeps_claude():
+    f = voted(
+        [
+            model_run("g", None),
+            model_run("c", {"total_amount": 2.0}),
+            model_run("o", {"total_amount": 3.0}),
+        ]
+    )
+    assert (f.value, f.agreement) == (2.0, 1 / 3)
+
+
+def test_failed_call_is_a_disagreeing_vote_not_a_null_vote():
+    f = voted(
+        [
+            model_run("g", {"total_amount": None}),
+            model_run("c", None),
+            model_run("o", {"total_amount": None}),
+        ]
+    )
+    assert (f.value, f.agreement) == (None, 2 / 3)
+    f = voted(
+        [
+            model_run("g", {"total_amount": 4.0}),
+            model_run("c", None),
+            model_run("o", {"total_amount": 4.0}),
+        ]
+    )
+    assert f.agreement == 2 / 3
+    assert len(f.run_ids) == 2
+
+
+def test_majority_with_planned_votes():
+    assert majority([1, 1], planned=3) == (1, 2 / 3)
+    assert majority([], planned=3) == (None, 0.0)

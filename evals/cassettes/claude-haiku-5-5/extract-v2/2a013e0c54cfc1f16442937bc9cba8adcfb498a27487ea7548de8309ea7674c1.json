@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"MIT-49601\", \"vendor_name\": \"Hill Country Drying Co.\", \"start_date\": \"2026-02-16\", \"end_date\": \"2026-02-21\", \"cause_description\": \"On-site inspection revealed that a water supply line fitting in the laundry room failed due to age and long-term wear. The corroded component allowed water to escape into the area, damaging surrounding building materials. Emergency extraction and drying services were performed to mitigate secondary damage.\", \"total_amount\": 2623.63}",
+  "input_tokens": 2751,
+  "output_tokens": 172,
+  "latency_ms": 1371
+}

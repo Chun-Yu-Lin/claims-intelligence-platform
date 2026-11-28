@@ -11,7 +11,7 @@ from claims_gateway.service import ClaimsService
 
 class GatewaySettings(CoreSettings):
     gateway_tokens: str = "core_agent:dev-agent-token,reviewer:dev-reviewer-token"
-    gate_min_agreement: float = 1.0
+    gate_min_agreement: float = 1.0  # chosen on dev: evals/reports/phase2b-thresholds-dev.md
     gate_max_amount: float = 10_000.0
     gate_risk_enabled: bool = False
     qa_sample_rate: float = 0.1

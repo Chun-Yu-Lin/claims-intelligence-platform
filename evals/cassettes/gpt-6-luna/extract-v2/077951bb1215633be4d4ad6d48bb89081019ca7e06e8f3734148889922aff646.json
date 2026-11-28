@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9836539\",\"insured_name\":\"Robert Munoz DDS\",\"property_address\":\"0034 Garcia Track Suite 304, Lake Cynthiaview, TX 78451\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"A pipe burst in the basement during the freeze and water spread fast.\",\"affected_rooms\":[\"basement\",\"main bathroom\"]}",
+  "input_tokens": 1286,
+  "output_tokens": 138,
+  "latency_ms": 2359
+}

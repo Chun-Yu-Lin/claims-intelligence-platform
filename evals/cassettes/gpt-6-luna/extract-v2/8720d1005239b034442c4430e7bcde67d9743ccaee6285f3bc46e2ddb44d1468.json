@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4124007\",\"insured_name\":\"Steven Perez\",\"property_address\":\"45433 Rivas Flat, Michaelbury, TX 77939\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"A pipe burst in the primary bedroom during the freeze and water spread fast.\",\"affected_rooms\":[\"primary bedroom\",\"hallway\"]}",
+  "input_tokens": 1280,
+  "output_tokens": 112,
+  "latency_ms": 2219
+}

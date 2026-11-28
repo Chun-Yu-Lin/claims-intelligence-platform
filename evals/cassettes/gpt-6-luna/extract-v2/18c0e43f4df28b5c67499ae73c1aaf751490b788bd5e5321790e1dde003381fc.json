@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-1991616\",\"insured_name\":\"Ashley Webb\",\"property_address\":\"63184 Archer Mills Apt. 652, Christopherberg, TX 79660\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-16\",\"loss_description\":\"Dirty water came up through the floor drain in the laundry room.\",\"affected_rooms\":[\"laundry room\",\"basement\"]}",
+  "input_tokens": 1281,
+  "output_tokens": 127,
+  "latency_ms": 2426
+}

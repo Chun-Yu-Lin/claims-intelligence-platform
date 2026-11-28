@@ -13,8 +13,10 @@ class GeminiLLMClient:
         self._client = client
 
     @classmethod
-    def from_api_key(cls, api_key: str) -> "GeminiLLMClient":
-        return cls(genai.Client(api_key=api_key))
+    def from_api_key(cls, api_key: str, *, timeout_s: float = 120.0) -> "GeminiLLMClient":
+        # No SDK retries: extract_document already retries every call.
+        options = types.HttpOptions(timeout=int(timeout_s * 1000))
+        return cls(genai.Client(api_key=api_key, http_options=options))
 
     def generate_json(self, request: LLMRequest) -> LLMResponse:
         start = time.perf_counter()

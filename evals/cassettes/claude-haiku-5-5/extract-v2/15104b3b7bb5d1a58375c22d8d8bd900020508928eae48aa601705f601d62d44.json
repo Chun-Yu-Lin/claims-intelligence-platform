@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"INV-84038\", \"vendor_name\": \"Hill Country Plumbing\", \"service_date\": \"2026-02-19\", \"cause_category\": \"sudden_discharge\", \"leak_duration_days\": 0, \"total_amount\": 911.47}",
+  "input_tokens": 2939,
+  "output_tokens": 87,
+  "latency_ms": 2027
+}

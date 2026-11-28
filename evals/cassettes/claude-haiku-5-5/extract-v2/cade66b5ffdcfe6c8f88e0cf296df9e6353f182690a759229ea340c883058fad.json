@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6888765\",\"insured_name\":\"Michelle Barrett\",\"property_address\":\"85299 Kerr Pass Apt. 616, Diamondfurt, TX 77347\",\"term_start\":\"2025-11-30\",\"term_end\":\"2026-11-30\",\"coverage_a_limit\":435000,\"deductible\":2500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2970,
+  "output_tokens": 134,
+  "latency_ms": 1156
+}

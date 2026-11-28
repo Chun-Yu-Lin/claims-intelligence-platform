@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9232432\",\"insured_name\":\"Eric Blackburn\",\"property_address\":\"78659 Jose Wells, Rayberg, TX 75750\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the laundry room during the freeze and water spread fast.\",\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 2702,
+  "output_tokens": 134,
+  "latency_ms": 1281
+}

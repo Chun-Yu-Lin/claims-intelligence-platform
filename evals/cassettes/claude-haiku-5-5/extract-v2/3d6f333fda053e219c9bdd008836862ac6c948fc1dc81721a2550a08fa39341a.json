@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6537858\",\"insured_name\":\"Sarah Holden\",\"property_address\":\"68960 Timothy Freeway Suite 658, West Dennis, TX 76786\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the basement during the freeze and water spread fast.\",\"affected_rooms\":[\"basement\",\"laundry room\"]}",
+  "input_tokens": 2709,
+  "output_tokens": 141,
+  "latency_ms": 1392
+}

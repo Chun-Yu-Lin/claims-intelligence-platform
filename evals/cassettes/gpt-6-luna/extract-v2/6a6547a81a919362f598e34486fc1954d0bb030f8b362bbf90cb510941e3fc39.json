@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5855111\",\"insured_name\":\"Mark Kline\",\"property_address\":\"2294 Kelley Plaza Apt. 561, Lake Jeremyview, TX 77349\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"Water came into the laundry room from outside after the snow melted.\",\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 1281,
+  "output_tokens": 137,
+  "latency_ms": 3458
+}

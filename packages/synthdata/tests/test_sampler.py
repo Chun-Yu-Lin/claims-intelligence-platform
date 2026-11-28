@@ -154,3 +154,29 @@ def test_document_keys_and_photo_gold():
     ]
     assert keys[6] == ("photo_1", DocType.PHOTO)
     assert c.gold("photo_1") == c.photos[0].observation.model_dump(mode="json")
+
+
+def test_accepted_sets_add_escalation_only_when_mess_removed_a_gate_fact():
+    base = next(t for t in CLAIMS if t.gold_route == Route.FAST_TRACK)
+    clean = base.model_copy(update={"mess": {}})
+    assert clean.accepted_routes() == {Route.FAST_TRACK}
+    assert clean.accepted_coverages() == {CoveragePosition.COVERED}
+
+    harmless = base.model_copy(
+        update={"mess": {"plumber_invoice": DocMess(missing_field="invoice_number")}}
+    )
+    assert not harmless.mess_removed_gate_fact()
+    assert harmless.accepted_routes() == {Route.FAST_TRACK}
+
+    harmful = base.model_copy(
+        update={"mess": {"plumber_invoice": DocMess(missing_field="service_date")}}
+    )
+    assert harmful.mess_removed_gate_fact()
+    assert harmful.accepted_routes() == {Route.FAST_TRACK, Route.DESK}
+    assert harmful.accepted_coverages() == {CoveragePosition.COVERED, CoveragePosition.NEEDS_INFO}
+
+
+def test_dataset_has_claims_with_and_without_gate_facts_removed():
+    removed = [t.claim_id for t in CLAIMS if t.mess_removed_gate_fact()]
+    assert "CLM-00012" in removed  # the burst claim from the Phase 2a make-up run
+    assert 0 < len(removed) < 30

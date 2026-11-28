@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5719921\",\"insured_name\":\"Barbara Chang\",\"property_address\":\"5791 Bell Squares Suite 648, Ashleyberg, TX 77143\",\"term_start\":\"2025-11-22\",\"term_end\":\"2026-11-22\",\"coverage_a_limit\":475000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 2967,
+  "output_tokens": 131,
+  "latency_ms": 1732
+}

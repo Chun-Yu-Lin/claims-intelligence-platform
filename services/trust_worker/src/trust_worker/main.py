@@ -8,7 +8,7 @@ from claims_core.db.connection import create_pool
 from claims_core.db.trust_repo import TrustRepository
 from claims_core.logging import configure_logging
 from claims_core.settings import CoreSettings
-from claims_core.trust.extractor import ExtractionConfig, Pricing
+from claims_core.trust.extractor import ExtractionConfig
 from trust_worker.worker import WorkerDeps, run_once
 
 
@@ -27,12 +27,7 @@ def main() -> None:
         trust=TrustRepository(pool),
         store=LocalObjectStore(s.object_store_root),
         llm=build_llm_client(s),
-        config=ExtractionConfig(
-            model=s.extraction_model,
-            temperature=s.extraction_temperature,
-            pricing=Pricing(s.llm_input_usd_per_mtok, s.llm_output_usd_per_mtok),
-        ),
-        runs_per_doc=s.extraction_runs,
+        configs=[ExtractionConfig.from_plan(p) for p in s.extraction_models],
         owner=f"trust-worker@{socket.gethostname()}",
         concurrency=s.extraction_concurrency,
     )

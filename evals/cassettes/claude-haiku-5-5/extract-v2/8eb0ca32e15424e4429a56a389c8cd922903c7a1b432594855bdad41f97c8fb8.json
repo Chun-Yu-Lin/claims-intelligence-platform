@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"MIT-55029\", \"vendor_name\": \"Bluebonnet Water Removal\", \"start_date\": \"2026-02-19\", \"end_date\": \"2026-02-25\", \"cause_description\": \"During the recent hard freeze, a water supply pipe froze and burst suddenly, releasing water into the home. The accidental discharge caused direct physical damage to structural components within the primary bedroom. Mitigation technicians performed emergency water extraction and drying procedures to stabilize the property.\", \"total_amount\": 3419.46}",
+  "input_tokens": 2762,
+  "output_tokens": 179,
+  "latency_ms": 1784
+}

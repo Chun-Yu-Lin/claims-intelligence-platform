@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7356362\",\"insured_name\":\"Henry Powers\",\"property_address\":\"868 Kimberly Knoll, Lake April, TX 75865\",\"term_start\":\"2025-07-01\",\"term_end\":\"2026-07-01\",\"coverage_a_limit\":395000,\"deductible\":500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":25000}",
+  "input_tokens": 1696,
+  "output_tokens": 160,
+  "latency_ms": 2623
+}

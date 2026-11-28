@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2487743\",\"insured_name\":\"Robert Vasquez\",\"property_address\":\"619 Margaret Divide Apt. 020, Lake Cynthiamouth, TX 79618\",\"term_start\":\"2025-05-07\",\"term_end\":\"2026-05-07\",\"coverage_a_limit\":555000,\"deductible\":500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 3013,
+  "output_tokens": 164,
+  "latency_ms": 1600
+}

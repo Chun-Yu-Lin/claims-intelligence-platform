@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7071997\",\"insured_name\":\"Carla Walton\",\"property_address\":\"7533 Michael Underpass Apt. 241, Heatherburgh, TX 78029\",\"term_start\":\"2025-08-23\",\"term_end\":\"2026-08-23\",\"coverage_a_limit\":525000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 1590,
+  "output_tokens": 121,
+  "latency_ms": 2476
+}

@@ -1,15 +1,55 @@
+from collections.abc import Sequence
+from pathlib import Path
+from typing import Literal
+
 from claims_core.adapters.cassette_llm import CassetteLLMClient
+from claims_core.adapters.claude import ClaudeLLMClient
 from claims_core.adapters.gemini import GeminiLLMClient
+from claims_core.adapters.openai_llm import OpenAILLMClient
+from claims_core.adapters.routing import RoutingLLMClient
 from claims_core.ports import LLMClient
 from claims_core.settings import CoreSettings
+from claims_core.trust.prompts import PROMPT_VERSION
+
+_PROVIDERS = (
+    ("gemini-", "google_api_key", "GOOGLE_API_KEY", GeminiLLMClient),
+    ("claude-", "anthropic_api_key", "ANTHROPIC_API_KEY", ClaudeLLMClient),
+    ("gpt-", "openai_api_key", "OPENAI_API_KEY", OpenAILLMClient),
+)
 
 
-def build_llm_client(settings: CoreSettings) -> LLMClient:
-    if settings.llm_mode == "replay":
-        return CassetteLLMClient(settings.cassette_dir, mode="replay")
-    if not settings.google_api_key:
-        raise RuntimeError("GOOGLE_API_KEY is not set (needed for live or record mode)")
-    live = GeminiLLMClient.from_api_key(settings.google_api_key)
-    if settings.llm_mode == "record":
-        return CassetteLLMClient(settings.cassette_dir, mode="record", inner=live)
-    return live
+def cassette_dir_for(root: Path, model: str) -> Path:
+    return root / model / PROMPT_VERSION
+
+
+def live_client(model: str, settings: CoreSettings) -> LLMClient:
+    for prefix, attr, env, cls in _PROVIDERS:
+        if model.startswith(prefix):
+            key = getattr(settings, attr)
+            if not key:
+                raise RuntimeError(f"{env} is not set (needed for {model} in live or record mode)")
+            return cls.from_api_key(key, timeout_s=settings.extraction_timeout_s)
+    raise ValueError(f"no adapter for model {model!r}")
+
+
+def build_llm_client(
+    settings: CoreSettings,
+    *,
+    mode: Literal["live", "record", "replay"] | None = None,
+    models: Sequence[str] | None = None,
+) -> LLMClient:
+    """A router over one client per model: live, or wrapped in a per-model cassette."""
+    mode = mode or settings.llm_mode
+    names = list(models) if models is not None else [p.model for p in settings.extraction_models]
+    clients: dict[str, LLMClient] = {}
+    for name in names:
+        directory = cassette_dir_for(settings.cassette_dir, name)
+        if mode == "replay":
+            clients[name] = CassetteLLMClient(directory, mode="replay")
+        elif mode == "record":
+            clients[name] = CassetteLLMClient(
+                directory, mode="record", inner=live_client(name, settings)
+            )
+        else:
+            clients[name] = live_client(name, settings)
+    return RoutingLLMClient(clients)
