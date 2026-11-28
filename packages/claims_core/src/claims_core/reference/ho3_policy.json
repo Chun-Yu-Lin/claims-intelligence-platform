@@ -1,0 +1,242 @@
+[
+  {
+    "clause_id": "DEF-RESIDENCE-PREMISES",
+    "section": "Definitions",
+    "title": "Residence premises",
+    "text": "\"Residence premises\" means the one-family dwelling where you reside, the other structures and grounds at that location, and any part of a two-, three- or four-family dwelling where you reside, all as shown in the Declarations."
+  },
+  {
+    "clause_id": "DEF-OCCURRENCE",
+    "section": "Definitions",
+    "title": "Occurrence",
+    "text": "\"Occurrence\" means an accident, including continuous or repeated exposure to substantially the same general harmful conditions, which results during the policy period in bodily injury or property damage."
+  },
+  {
+    "clause_id": "DEF-INSURED",
+    "section": "Definitions",
+    "title": "Insured",
+    "text": "\"Insured\" means you and residents of your household who are your relatives, or other persons under the age of 21 in the care of any person named above. Each person named is a separate insured under this policy."
+  },
+  {
+    "clause_id": "DEF-PROPERTY-DAMAGE",
+    "section": "Definitions",
+    "title": "Property damage",
+    "text": "\"Property damage\" means physical injury to, destruction of, or loss of use of tangible property. It does not include the cost of repairing or replacing the system or appliance from which a loss originates."
+  },
+  {
+    "clause_id": "SEC1-COV-A",
+    "section": "Section I - Property Coverages",
+    "title": "Coverage A - Dwelling",
+    "text": "We cover the dwelling on the residence premises shown in the Declarations, including structures attached to the dwelling, against direct physical loss unless the loss is excluded in Section I - Exclusions or limited in Section I - Perils Insured Against."
+  },
+  {
+    "clause_id": "SEC1-COV-B",
+    "section": "Section I - Property Coverages",
+    "title": "Coverage B - Other structures",
+    "text": "We cover other structures on the residence premises set apart from the dwelling by clear space, such as a detached garage, shed or fence. Structures connected to the dwelling only by a fence, utility line or similar connection are covered here."
+  },
+  {
+    "clause_id": "SEC1-COV-C",
+    "section": "Section I - Property Coverages",
+    "title": "Coverage C - Personal property",
+    "text": "We cover personal property owned or used by an insured while it is anywhere in the world, including furniture, clothing and electronics. Limits apply to certain classes of property such as money, jewelry and firearms, as stated in the Declarations."
+  },
+  {
+    "clause_id": "SEC1-COV-D",
+    "section": "Section I - Property Coverages",
+    "title": "Coverage D - Loss of use",
+    "text": "If a loss covered under this Section makes the residence premises not fit to live in, we cover any necessary increase in living expenses you incur to maintain your normal standard of living, for the shortest time required to repair or replace the damage."
+  },
+  {
+    "clause_id": "SEC1-ADD-DEBRIS",
+    "section": "Section I - Property Coverages",
+    "title": "Debris removal (additional coverage)",
+    "text": "We will pay your reasonable expense for the removal of debris of covered property if a peril insured against that applies to the damaged property causes the loss. This expense is included in the limit of liability that applies to the damaged property."
+  },
+  {
+    "clause_id": "SEC1-ADD-REASONABLE-REPAIRS",
+    "section": "Section I - Property Coverages",
+    "title": "Reasonable repairs (additional coverage)",
+    "text": "In the event that covered property is damaged by a peril insured against, we will pay the reasonable cost you incur for necessary measures taken solely to protect covered property from further damage, such as water extraction, drying and temporary repairs."
+  },
+  {
+    "clause_id": "SEC1-PERIL-ACCIDENTAL-DISCHARGE",
+    "section": "Section I - Perils Insured Against",
+    "title": "Accidental discharge or overflow of water",
+    "text": "We insure against sudden and accidental discharge or overflow of water or steam from within a plumbing, heating, air conditioning or automatic fire protective sprinkler system, or from a household appliance, including loss caused by the freezing of such a system. This includes the cost to tear out and replace any part of the dwelling necessary to repair the system from which the water escaped."
+  },
+  {
+    "clause_id": "SEC1-FREEZING-CONDITION",
+    "section": "Section I - Perils Insured Against",
+    "title": "Freezing condition",
+    "text": "Loss caused by freezing of a plumbing, heating or air conditioning system is covered only if you used reasonable care to maintain heat in the building or to shut off the water supply and drain all systems and appliances of water."
+  },
+  {
+    "clause_id": "SEC1-PERIL-FIRE",
+    "section": "Section I - Perils Insured Against",
+    "title": "Fire or lightning",
+    "text": "We insure against direct physical loss to the dwelling and other structures caused by fire or lightning, including damage from smoke, heat and the water used to extinguish a covered fire."
+  },
+  {
+    "clause_id": "SEC1-PERIL-WINDSTORM",
+    "section": "Section I - Perils Insured Against",
+    "title": "Windstorm or hail",
+    "text": "We insure against loss caused by windstorm or hail. Loss to the interior of a building caused by rain, snow, sleet, sand or dust is covered only if the wind or hail first damages the building, causing an opening in a roof or wall through which the rain or snow enters."
+  },
+  {
+    "clause_id": "SEC1-PERIL-EXPLOSION",
+    "section": "Section I - Perils Insured Against",
+    "title": "Explosion",
+    "text": "We insure against direct physical loss caused by explosion, including the explosion of a furnace or water heater. Rupture or bursting of water pipes is not an explosion under this peril."
+  },
+  {
+    "clause_id": "SEC1-PERIL-THEFT",
+    "section": "Section I - Perils Insured Against",
+    "title": "Theft",
+    "text": "We insure against loss by theft, including attempted theft and loss of property from a known place when it is likely that the property has been stolen. Theft committed by an insured, or from a dwelling under construction, is not covered."
+  },
+  {
+    "clause_id": "SEC1-PERIL-FALLING-OBJECTS",
+    "section": "Section I - Perils Insured Against",
+    "title": "Falling objects",
+    "text": "We insure against loss caused by falling objects. Damage to the interior of a building or its contents is covered only if the roof or an outside wall of the building is first damaged by a falling object, such as a tree limb."
+  },
+  {
+    "clause_id": "SEC1-PERIL-ICE-SNOW",
+    "section": "Section I - Perils Insured Against",
+    "title": "Weight of ice, snow or sleet",
+    "text": "We insure against loss caused by the weight of ice, snow or sleet which causes damage to a building or property contained in a building. This peril does not include damage to awnings, fences, patios or swimming pools."
+  },
+  {
+    "clause_id": "SEC1-PERIL-COLLAPSE",
+    "section": "Section I - Perils Insured Against",
+    "title": "Collapse",
+    "text": "We insure against an abrupt falling down or caving in of a building or any part of a building, caused by decay or insect damage that was hidden from view, or by the weight of contents, people or rain collecting on a roof. Settling, cracking, bulging or sagging is not collapse."
+  },
+  {
+    "clause_id": "SEC1-PERIL-SMOKE",
+    "section": "Section I - Perils Insured Against",
+    "title": "Smoke",
+    "text": "We insure against sudden and accidental damage from smoke, including the emission or puffback of smoke, soot or fumes from a boiler, furnace or related equipment. Smoke from agricultural smudging or industrial operations is not covered."
+  },
+  {
+    "clause_id": "SEC1-EXCL-SEEPAGE",
+    "section": "Section I - Exclusions",
+    "title": "Constant or repeated seepage or leakage",
+    "text": "We do not insure loss caused by constant or repeated seepage or leakage of water or steam, over a period of 14 or more days, from within a plumbing, heating, air conditioning or automatic fire protective sprinkler system or from within a household appliance, including resulting rot, deterioration or mold."
+  },
+  {
+    "clause_id": "SEC1-EXCL-WATER",
+    "section": "Section I - Exclusions",
+    "title": "Water exclusion",
+    "text": "We do not insure loss caused by flood, surface water, waves, tidal water, overflow of a body of water, or spray from any of these, whether or not driven by wind; water which backs up through sewers or drains or which overflows or is discharged from a sump, sump pump or related equipment; or water below the surface of the ground that seeps through a foundation, wall, floor or other part of the building."
+  },
+  {
+    "clause_id": "SEC1-EXCL-WEAR",
+    "section": "Section I - Exclusions",
+    "title": "Wear and tear",
+    "text": "We do not insure loss caused by wear and tear, marring, deterioration, mechanical breakdown, latent defect, rust, corrosion or other gradual deterioration."
+  },
+  {
+    "clause_id": "SEC1-EXCL-MOLD",
+    "section": "Section I - Exclusions",
+    "title": "Mold, fungus or wet rot",
+    "text": "We do not insure loss caused by mold, fungus or wet rot. However, we do insure such loss if it is hidden within the walls, ceilings or floors and results from the accidental discharge or overflow of water or steam from a plumbing, heating or air conditioning system."
+  },
+  {
+    "clause_id": "SEC1-EXCL-EARTH-MOVEMENT",
+    "section": "Section I - Exclusions",
+    "title": "Earth movement",
+    "text": "We do not insure loss caused by earth movement, including earthquake, landslide, mudflow, subsidence or sinkhole, whether combined with water or not. Direct loss by fire or explosion that follows earth movement is covered."
+  },
+  {
+    "clause_id": "SEC1-EXCL-NEGLECT",
+    "section": "Section I - Exclusions",
+    "title": "Neglect",
+    "text": "We do not insure loss caused by neglect, meaning the failure of an insured to use all reasonable means to save and preserve property at and after the time of a loss, such as failing to stop a known leak or to dry out wet areas."
+  },
+  {
+    "clause_id": "SEC1-EXCL-ORDINANCE",
+    "section": "Section I - Exclusions",
+    "title": "Ordinance or law",
+    "text": "We do not insure loss caused by the enforcement of any ordinance or law regulating the construction, repair or demolition of a building, except as provided under the ordinance or law additional coverage shown in the Declarations."
+  },
+  {
+    "clause_id": "SEC1-EXCL-POWER-FAILURE",
+    "section": "Section I - Exclusions",
+    "title": "Power failure",
+    "text": "We do not insure loss caused by the failure of power or other utility service if the failure takes place off the residence premises. If a peril insured against ensues on the residence premises, we will pay only for that ensuing loss."
+  },
+  {
+    "clause_id": "SEC1-EXCL-INTENTIONAL",
+    "section": "Section I - Exclusions",
+    "title": "Intentional loss",
+    "text": "We do not insure any loss arising out of any act an insured commits or conspires to commit with the intent to cause a loss. No insured is entitled to coverage, even insureds who did not commit or conspire to commit the act."
+  },
+  {
+    "clause_id": "SEC1-EXCL-VACANCY",
+    "section": "Section I - Exclusions",
+    "title": "Vacancy",
+    "text": "We do not insure loss caused by freezing, or by discharge, leakage or overflow from a plumbing, heating or air conditioning system, while the dwelling has been vacant for more than 60 consecutive days immediately before the loss."
+  },
+  {
+    "clause_id": "SEC1-EXCL-SETTLING",
+    "section": "Section I - Exclusions",
+    "title": "Settling and cracking",
+    "text": "We do not insure loss caused by settling, shrinking, bulging or expansion, including resultant cracking, of foundations, walls, floors, roofs or ceilings, or of pavements and patios."
+  },
+  {
+    "clause_id": "COND-POLICY-PERIOD",
+    "section": "Section I - Conditions",
+    "title": "Policy period",
+    "text": "This policy applies only to loss which occurs during the policy period shown in the Declarations. Loss that occurs before the policy period begins or after it ends is not covered."
+  },
+  {
+    "clause_id": "COND-DUTIES-AFTER-LOSS",
+    "section": "Section I - Conditions",
+    "title": "Duties after loss",
+    "text": "In case of a loss to covered property, you must give prompt notice to us, protect the property from further damage, make reasonable and necessary repairs to protect it, keep records of repair expenses, and prepare an inventory of damaged personal property."
+  },
+  {
+    "clause_id": "COND-DEDUCTIBLE",
+    "section": "Section I - Conditions",
+    "title": "Deductible",
+    "text": "Unless otherwise noted in this policy, the following deductible provision applies: we will pay only that part of the total of all loss payable that exceeds the deductible amount shown in the Declarations, for each occurrence."
+  },
+  {
+    "clause_id": "COND-LOSS-SETTLEMENT",
+    "section": "Section I - Conditions",
+    "title": "Loss settlement",
+    "text": "Covered property losses to buildings are settled at replacement cost without deduction for depreciation, up to the limit of liability, once the damaged part is actually repaired or replaced. Until then we pay the actual cash value of the damage."
+  },
+  {
+    "clause_id": "COND-APPRAISAL",
+    "section": "Section I - Conditions",
+    "title": "Appraisal",
+    "text": "If you and we fail to agree on the amount of loss, either may demand an appraisal of the loss. Each party will choose a competent and impartial appraiser, and the appraisers will choose an umpire to settle any difference they cannot agree on."
+  },
+  {
+    "clause_id": "COND-OTHER-INSURANCE",
+    "section": "Section I - Conditions",
+    "title": "Other insurance and service agreement",
+    "text": "If a loss covered by this policy is also covered by other insurance, we will pay only the proportion of the loss that our limit of liability bears to the total amount of insurance covering the loss. A service agreement, such as a home warranty, pays first."
+  },
+  {
+    "clause_id": "COND-SUIT-AGAINST-US",
+    "section": "Section I - Conditions",
+    "title": "Suit against us",
+    "text": "No action can be brought against us unless there has been full compliance with all of the terms under this Section of the policy, and the action is started within two years after the date of loss."
+  },
+  {
+    "clause_id": "COND-CONCEALMENT-FRAUD",
+    "section": "Section I - Conditions",
+    "title": "Concealment or fraud",
+    "text": "We provide no coverage for an insured who, whether before or after a loss, has intentionally concealed or misrepresented any material fact or circumstance, engaged in fraudulent conduct, or made false statements relating to this insurance."
+  },
+  {
+    "clause_id": "END-WATER-BACKUP",
+    "section": "Endorsements",
+    "title": "Water Back-up and Sump Discharge or Overflow (endorsement)",
+    "text": "When this endorsement is shown in the Declarations, we cover direct physical loss caused by water which backs up through sewers or drains, or which overflows or is discharged from a sump, sump pump or related equipment, even if caused by the mechanical breakdown of a sump pump. The most we pay for this coverage is the water back-up sublimit shown in the Declarations; the amount above the sublimit is not covered."
+  }
+]
