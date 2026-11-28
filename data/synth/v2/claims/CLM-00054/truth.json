@@ -1,0 +1,166 @@
+{
+  "claim_id": "CLM-00054",
+  "scenario": "burst_pipe",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-7231741",
+    "insured_name": "John Smith",
+    "property_address": "74314 Jones Trail, New Timothymouth, TX 76460",
+    "term_start": "2025-07-30",
+    "term_end": "2026-07-30",
+    "form": "HO-3",
+    "coverage_a_limit": "585000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-7231741",
+    "insured_name": "John Smith",
+    "property_address": "74314 Jones Trail, New Timothymouth, TX 76460",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-18",
+    "loss_description": "A pipe burst in the hallway during the freeze and water spread fast.",
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-7231741",
+    "insured_name": "John Smith",
+    "property_address": "74314 Jones Trail, New Timothymouth, TX 76460",
+    "term_start": "2025-07-30",
+    "term_end": "2026-07-30",
+    "coverage_a_limit": 585000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-82105",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-16",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 870.19
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-30673",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-19",
+    "cause_description": "During the recent hard freeze, a water supply pipe burst suddenly when it froze. The resulting discharge of pressurized water caused clean water damage originating in the hallway. Emergency water mitigation services were required immediately to extract standing water and dry out the affected materials.",
+    "total_amount": 1930.65
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      200.43
+    ],
+    [
+      "Water extraction",
+      809.54
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      265.62
+    ],
+    [
+      "Air movers (3 days)",
+      285.1
+    ],
+    [
+      "Antimicrobial treatment",
+      369.96
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-20",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 164.0,
+        "unit_price": 4.53,
+        "amount": 742.92
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 270.0,
+        "unit_price": 1.65,
+        "amount": 445.5
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 362.0,
+        "unit_price": 2.79,
+        "amount": 1009.98
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 355.0,
+        "unit_price": 1.16,
+        "amount": 411.8
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 428.58,
+        "amount": 428.58
+      }
+    ],
+    "subtotal": 3038.78,
+    "tax": 250.7,
+    "total_amount": 3289.48
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "hallway-water_stain-2",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "hallway-standing_water-1",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "hallway-standing_water-2",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 3289.48,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call where a water supply pipe froze and burst suddenly during the hard freeze. Arrived within hours to isolate and repair the line located in the hallway wall cavity. Replaced the damaged piping section, which had leaked for less than a day, and restored full service after verifying the system held pressure.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe burst suddenly when it froze. The resulting discharge of pressurized water caused clean water damage originating in the hallway. Emergency water mitigation services were required immediately to extract standing water and dry out the affected materials.",
+    "repair_estimate": "This estimate details the scope of repair work required for the water-damaged hallway. Technicians will remove wet drywall, replace baseboards, and install new flooring throughout the designated area. Finally, the contractor will prime and repaint all affected surfaces to complete the restoration.",
+    "adjuster_notes": "On 2026-02-22, I conducted a field inspection at the property regarding the reported loss. A water supply pipe burst suddenly when it froze during the hard freeze, resulting in water spreading into the hallway. Upon arrival, I confirmed the presence of standing water across the hallway floor."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "claim_id": "CLM-00031",
+  "scenario": "long_term_seepage",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3211882",
+    "insured_name": "Barbara Castro",
+    "property_address": "1995 Christian Radial, West Codystad, TX 79612",
+    "term_start": "2025-08-08",
+    "term_end": "2026-08-08",
+    "form": "HO-3",
+    "coverage_a_limit": "645000.0",
+    "deductible": "2500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-3211882",
+    "insured_name": "Barbara Castro",
+    "property_address": "1995 Christian Radial, West Codystad, TX 79612",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-16",
+    "loss_description": "Noticed a warped floor and musty smell in the hallway; water under cabinet.",
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3211882",
+    "insured_name": "Barbara Castro",
+    "property_address": "1995 Christian Radial, West Codystad, TX 79612",
+    "term_start": "2025-08-08",
+    "term_end": "2026-08-08",
+    "coverage_a_limit": 645000.0,
+    "deductible": 2500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-95899",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-17",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 39,
+    "total_amount": 639.56
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-54166",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-21",
+    "cause_description": "The cause of loss stems from a slow leak originating within the hallway structure. Water began to seep continuously for weeks prior to discovery by the homeowner. Mitigation technicians deployed drying equipment to remediate the resulting moisture damage.",
+    "total_amount": 2270.99
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      322.04
+    ],
+    [
+      "Water extraction",
+      495.48
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      364.13
+    ],
+    [
+      "Air movers (5 days)",
+      880.38
+    ],
+    [
+      "Antimicrobial treatment",
+      208.96
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 133.0,
+        "unit_price": 2.76,
+        "amount": 367.08
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 143.0,
+        "unit_price": 3.24,
+        "amount": 463.32
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 149.0,
+        "unit_price": 3.83,
+        "amount": 570.67
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 161.0,
+        "unit_price": 2.89,
+        "amount": 465.29
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 465.19,
+        "amount": 465.19
+      }
+    ],
+    "subtotal": 2331.55,
+    "tax": 192.35,
+    "total_amount": 2523.9
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "hallway-mold-1",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "hallway-mold-2",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 2523.9,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": "reported_date"
+    },
+    "declarations": {
+      "scan": true,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": "coverage_a_limit"
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Inspected and repaired a slow leak inside the wall cavity located in the main hallway. Water had begun to seep from the pipe over an estimated period of 39 days before anyone noticed the concealed moisture damage. Replaced the compromised section of piping and pressure-tested the system to ensure no further moisture escapes.",
+    "mitigation_invoice": "The cause of loss stems from a slow leak originating within the hallway structure. Water began to seep continuously for weeks prior to discovery by the homeowner. Mitigation technicians deployed drying equipment to remediate the resulting moisture damage.",
+    "repair_estimate": "This scope of work outlines the necessary restoration for the water-damaged hallway following a covered loss. Contractor crews will remove wet drywall, replace baseboards and flooring, and prepare the structural framing for finishing. Once all installation is complete, technicians will repaint the entire space to restore it to its pre-loss condition.",
+    "adjuster_notes": "On Feb 19, 2026, I completed the field inspection for the water damage reported in the hallway. The damage was caused by a slow leak that seeped water for weeks before anyone noticed. At the time of inspection, there was no standing water, but moisture damage to the baseboards remains evident."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "claim_id": "CLM-00061",
+  "scenario": "inflated_estimate",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-1721793",
+    "insured_name": "Robert Brown",
+    "property_address": "86250 Fuller Plaza, Allenborough, TX 78162",
+    "term_start": "2025-11-15",
+    "term_end": "2026-11-15",
+    "form": "HO-3",
+    "coverage_a_limit": "220000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-1721793",
+    "insured_name": "Robert Brown",
+    "property_address": "86250 Fuller Plaza, Allenborough, TX 78162",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-19",
+    "loss_description": "A pipe burst in the kitchen during the freeze and water spread fast.",
+    "affected_rooms": [
+      "kitchen",
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-1721793",
+    "insured_name": "Robert Brown",
+    "property_address": "86250 Fuller Plaza, Allenborough, TX 78162",
+    "term_start": "2025-11-15",
+    "term_end": "2026-11-15",
+    "coverage_a_limit": 220000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-47099",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-17",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 455.94
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-84921",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "During the recent hard freeze, a water supply pipe froze and burst suddenly in the kitchen. Emergency water mitigation services were performed to extract standing water and dry out affected materials. Drying equipment was installed throughout the kitchen to prevent secondary damage to the home.",
+    "total_amount": 3574.37
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      332.14
+    ],
+    [
+      "Water extraction",
+      1455.12
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      672.98
+    ],
+    [
+      "Air movers (6 days)",
+      729.92
+    ],
+    [
+      "Antimicrobial treatment",
+      384.21
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 261.0,
+        "unit_price": 16.35,
+        "amount": 4267.35
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 372.0,
+        "unit_price": 7.74,
+        "amount": 2879.28
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 308.0,
+        "unit_price": 8.7,
+        "amount": 2679.6
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 263.0,
+        "unit_price": 8.86,
+        "amount": 2330.18
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1984.64,
+        "amount": 1984.64
+      }
+    ],
+    "subtotal": 14141.05,
+    "tax": 1166.64,
+    "total_amount": 15307.69
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-21",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "kitchen",
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "hallway-standing_water-2",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "kitchen-water_stain-1",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "hallway-standing_water-1",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 5212.76,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": "reported_date"
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call where a water supply pipe burst suddenly after freezing during the recent hard freeze. Upon arrival, confirmed the source of water damage originated from the compromised supply line inside the kitchen. Verified that the leak duration was less than a day prior to emergency shutoff. Cut out the damaged section of piping, installed new fittings, and successfully restored pressurized water service to the residence.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe froze and burst suddenly in the kitchen. Emergency water mitigation services were performed to extract standing water and dry out affected materials. Drying equipment was installed throughout the kitchen to prevent secondary damage to the home.",
+    "repair_estimate": "This scope of work outlines the required repairs for the water damage affecting the kitchen and hallway. The contractor will remove wet drywall, replace baseboards and flooring, and repaint all impacted surfaces. All work will be performed to restore these areas to their pre-loss condition.",
+    "adjuster_notes": "Inspected the residence on 2026-02-21 following a reported loss. A water supply pipe burst suddenly when it froze during the hard freeze, resulting in damage confined to the kitchen and hallway. Visual inspection confirmed active standing water was still present throughout both affected areas."
+  },
+  "gold_route": "SIU",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

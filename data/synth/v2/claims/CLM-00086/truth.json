@@ -1,0 +1,168 @@
+{
+  "claim_id": "CLM-00086",
+  "scenario": "burst_pipe",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-7881455",
+    "insured_name": "Evan Nelson",
+    "property_address": "342 Robbins Shoals Suite 600, Lake Danamouth, TX 77129",
+    "term_start": "2025-08-25",
+    "term_end": "2026-08-25",
+    "form": "HO-3",
+    "coverage_a_limit": "400000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-7881455",
+    "insured_name": "Evan Nelson",
+    "property_address": "342 Robbins Shoals Suite 600, Lake Danamouth, TX 77129",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-15",
+    "loss_description": "A pipe burst in the primary bedroom during the freeze and water spread fast.",
+    "affected_rooms": [
+      "primary bedroom",
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-7881455",
+    "insured_name": "Evan Nelson",
+    "property_address": "342 Robbins Shoals Suite 600, Lake Danamouth, TX 77129",
+    "term_start": "2025-08-25",
+    "term_end": "2026-08-25",
+    "coverage_a_limit": 400000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-69402",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-15",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 952.92
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-56048",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-21",
+    "cause_description": "A water supply pipe burst suddenly when it froze during the hard freeze. This sudden release of water caused severe damage to the primary bedroom. Emergency mitigation procedures were immediately initiated to extract water and dry the impacted materials.",
+    "total_amount": 2664.68
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      229.83
+    ],
+    [
+      "Water extraction",
+      400.23
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      467.84
+    ],
+    [
+      "Air movers (5 days)",
+      983.81
+    ],
+    [
+      "Antimicrobial treatment",
+      582.97
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-24",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 107.0,
+        "unit_price": 7.66,
+        "amount": 819.62
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 65.0,
+        "unit_price": 8.81,
+        "amount": 572.65
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 355.0,
+        "unit_price": 1.51,
+        "amount": 536.05
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 328.0,
+        "unit_price": 1.18,
+        "amount": 387.04
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 604.99,
+        "amount": 604.99
+      }
+    ],
+    "subtotal": 2920.35,
+    "tax": 240.93,
+    "total_amount": 3161.28
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "primary bedroom",
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "primary_bedroom-water_stain-2",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "primary_bedroom-standing_water-1",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "primary_bedroom-standing_water-2",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 3161.28,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "On-site emergency response was provided after a water supply pipe froze and burst suddenly during the recent hard freeze. The damaged piping located inside the wall of the primary bedroom was isolated and repaired, ensuring the active leak duration was less than a day. Plumbers replaced the damaged pipe section, installed insulation, and pressure-tested the system to confirm proper operation.",
+    "mitigation_invoice": "A water supply pipe burst suddenly when it froze during the hard freeze. This sudden release of water caused severe damage to the primary bedroom. Emergency mitigation procedures were immediately initiated to extract water and dry the impacted materials.",
+    "repair_estimate": "This scope of work outlines the necessary repairs for the homeowner's water-damage claim impacting the primary bedroom and main bathroom. Contractor technicians will remove wet drywall, replace baseboards and flooring, and repaint all affected walls and ceilings. All restoration procedures will be completed in accordance with industry standards to return both rooms to their pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, I completed the field inspection regarding a loss where a water supply pipe burst suddenly when it froze during the hard freeze. Heavy standing water was observed throughout the main bathroom and primary bedroom. Mitigation services were recommended immediately to extract moisture and dry out the affected structural materials."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

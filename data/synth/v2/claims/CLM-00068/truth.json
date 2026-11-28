@@ -1,0 +1,190 @@
+{
+  "claim_id": "CLM-00068",
+  "scenario": "inflated_estimate",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3793629",
+    "insured_name": "Tamara David",
+    "property_address": "811 Harris Island, Hallhaven, TX 78129",
+    "term_start": "2025-08-21",
+    "term_end": "2026-08-21",
+    "form": "HO-3",
+    "coverage_a_limit": "505000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-3793629",
+    "insured_name": "Tamara David",
+    "property_address": "811 Harris Island, Hallhaven, TX 78129",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-17",
+    "loss_description": "A pipe burst in the hallway during the freeze and water spread fast.",
+    "affected_rooms": [
+      "hallway",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3793629",
+    "insured_name": "Tamara David",
+    "property_address": "811 Harris Island, Hallhaven, TX 78129",
+    "term_start": "2025-08-21",
+    "term_end": "2026-08-21",
+    "coverage_a_limit": 505000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-68286",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-18",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1477.28
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-78608",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-20",
+    "cause_description": "A water supply pipe burst suddenly when it froze during the recent hard freeze. The resulting discharge of clean water flowed directly into the main hallway, affecting the subfloor and adjacent drywall. Emergency mitigation technicians extracted the standing water and installed drying equipment to stabilize the property.",
+    "total_amount": 2770.15
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      170.02
+    ],
+    [
+      "Water extraction",
+      1317.53
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      242.9
+    ],
+    [
+      "Air movers (3 days)",
+      595.87
+    ],
+    [
+      "Antimicrobial treatment",
+      443.83
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 241.0,
+        "unit_price": 13.32,
+        "amount": 3210.12
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 317.0,
+        "unit_price": 13.05,
+        "amount": 4136.85
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 324.0,
+        "unit_price": 8.63,
+        "amount": 2796.12
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 220.0,
+        "unit_price": 8.13,
+        "amount": 1788.6
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 3627.01,
+        "amount": 3627.01
+      }
+    ],
+    "subtotal": 15558.7,
+    "tax": 1283.59,
+    "total_amount": 16842.29
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-18",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "hallway",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-water_stain-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 6321.83,
+  "messy": true,
+  "mess": {
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "deductible"
+    },
+    "plumber_invoice": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "tax"
+    },
+    "adjuster_notes": {
+      "scan": true,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency call regarding a water supply pipe that froze and burst suddenly during the hard freeze in the hallway. The active leak duration was less than a day before the main water shut-off valve was engaged. Removed the damaged section of piping, installed new copper pipe and fittings, and pressure-tested the line to ensure full system integrity.",
+    "mitigation_invoice": "A water supply pipe burst suddenly when it froze during the recent hard freeze. The resulting discharge of clean water flowed directly into the main hallway, affecting the subfloor and adjacent drywall. Emergency mitigation technicians extracted the standing water and installed drying equipment to stabilize the property.",
+    "repair_estimate": "This scope of work details the required repairs for the water damage affecting the hallway and basement. The contractor will remove wet drywall, replace baseboards and flooring, and repaint all affected areas to restore the property to its pre-loss condition. All work will be performed in accordance with standard residential restoration procedures.",
+    "adjuster_notes": "On 2026-02-18, I inspected the hallway and basement to assess the reported interior damage. The loss occurred after a water supply pipe burst suddenly when it froze during the hard freeze. At the time of the inspection, there was no standing water observed in the affected areas."
+  },
+  "gold_route": "SIU",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

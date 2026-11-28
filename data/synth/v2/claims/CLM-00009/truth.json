@@ -1,0 +1,194 @@
+{
+  "claim_id": "CLM-00009",
+  "scenario": "wear_and_tear",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-2320733",
+    "insured_name": "Angela Phillips",
+    "property_address": "37711 Julie Valleys, New Alexandraton, TX 76382",
+    "term_start": "2025-06-17",
+    "term_end": "2026-06-17",
+    "form": "HO-3",
+    "coverage_a_limit": "210000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-2320733",
+    "insured_name": "Angela Phillips",
+    "property_address": "37711 Julie Valleys, New Alexandraton, TX 76382",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-20",
+    "loss_description": "An old fitting gave way under the sink in the primary bedroom and water leaked out.",
+    "affected_rooms": [
+      "primary bedroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-2320733",
+    "insured_name": "Angela Phillips",
+    "property_address": "37711 Julie Valleys, New Alexandraton, TX 76382",
+    "term_start": "2025-06-17",
+    "term_end": "2026-06-17",
+    "coverage_a_limit": 210000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-30323",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-19",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 3,
+    "total_amount": 789.91
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-42505",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-22",
+    "cause_description": "Water damage was sustained in the primary bedroom following a failure of an interior plumbing component. An old, corroded fitting finally failed from age and wear, causing water to escape into the surrounding area. Mitigation technicians performed water extraction, moisture mapping, and structural drying to remediate the affected space.",
+    "total_amount": 2028.97
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      298.19
+    ],
+    [
+      "Water extraction",
+      584.34
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      423.65
+    ],
+    [
+      "Air movers (4 days)",
+      465.96
+    ],
+    [
+      "Antimicrobial treatment",
+      256.83
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-23",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 97.0,
+        "unit_price": 6.84,
+        "amount": 663.48
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 68.0,
+        "unit_price": 8.27,
+        "amount": 562.36
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 53.0,
+        "unit_price": 18.89,
+        "amount": 1001.17
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 248.0,
+        "unit_price": 2.86,
+        "amount": 709.28
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 512.94,
+        "amount": 512.94
+      }
+    ],
+    "subtotal": 3449.23,
+    "tax": 284.56,
+    "total_amount": 3733.79
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-24",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "primary bedroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "primary_bedroom-water_stain-1",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "primary_bedroom-water_stain-2",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3733.79,
+  "messy": true,
+  "mess": {
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": true,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to the residence to address an active plumbing leak located in the primary bedroom. Upon inspection, found that an old, corroded fitting had failed due to normal age and wear, causing water to discharge over a period of 3 days. Removed the compromised fitting, installed a new plumbing line section, and pressure-tested the system to ensure no further leaks.",
+    "mitigation_invoice": "Water damage was sustained in the primary bedroom following a failure of an interior plumbing component. An old, corroded fitting finally failed from age and wear, causing water to escape into the surrounding area. Mitigation technicians performed water extraction, moisture mapping, and structural drying to remediate the affected space.",
+    "repair_estimate": "This scope of work outlines the necessary repairs for the water-damaged primary bedroom. Contractor will remove wet drywall, replace baseboards and flooring, and repaint the room to restore it to pre-loss condition. All mitigation and reconstruction work will adhere to standard residential restoration practices.",
+    "adjuster_notes": "On 2026-02-24, I completed an inspection of the primary bedroom following a reported leak. There was no standing water present at the time of the site visit. The damage was caused by an old, corroded fitting that finally failed from age and wear."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

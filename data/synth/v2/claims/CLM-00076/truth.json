@@ -1,0 +1,152 @@
+{
+  "claim_id": "CLM-00076",
+  "scenario": "burst_pipe",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-4619968",
+    "insured_name": "Brett Aguilar",
+    "property_address": "222 Sanders Stravenue, Kathrynside, TX 78317",
+    "term_start": "2025-06-21",
+    "term_end": "2026-06-21",
+    "form": "HO-3",
+    "coverage_a_limit": "245000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-4619968",
+    "insured_name": "Brett Aguilar",
+    "property_address": "222 Sanders Stravenue, Kathrynside, TX 78317",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-16",
+    "loss_description": "A pipe burst in the main bathroom during the freeze and water spread fast.",
+    "affected_rooms": [
+      "main bathroom",
+      "kitchen"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-4619968",
+    "insured_name": "Brett Aguilar",
+    "property_address": "222 Sanders Stravenue, Kathrynside, TX 78317",
+    "term_start": "2025-06-21",
+    "term_end": "2026-06-21",
+    "coverage_a_limit": 245000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-92830",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-16",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 778.57
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-54141",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-21",
+    "cause_description": "A water supply pipe burst suddenly when it froze during the hard freeze. The resulting water release caused structural damage originating in the main bathroom. Emergency mitigation technicians completed water extraction and installed drying equipment to prevent further secondary damage.",
+    "total_amount": 2243.86
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      342.7
+    ],
+    [
+      "Water extraction",
+      735.63
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      363.22
+    ],
+    [
+      "Air movers (5 days)",
+      517.61
+    ],
+    [
+      "Antimicrobial treatment",
+      284.7
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-23",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 50.0,
+        "unit_price": 8.58,
+        "amount": 429.0
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 158.0,
+        "unit_price": 4.15,
+        "amount": 655.7
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 352.0,
+        "unit_price": 2.89,
+        "amount": 1017.28
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 272.0,
+        "unit_price": 2.07,
+        "amount": 563.04
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 756.86,
+        "amount": 756.86
+      }
+    ],
+    "subtotal": 3421.88,
+    "tax": 282.31,
+    "total_amount": 3704.19
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "main bathroom",
+      "kitchen"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-standing_water-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 3704.19,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service request after a water supply pipe burst suddenly when it froze during the hard freeze. Isolated the damaged piping servicing the main bathroom and performed necessary copper pipe replacement. Replaced the damaged section, restored water service, and confirmed the active leak duration was less than a day. Pressure-tested all newly installed fittings to ensure system integrity.",
+    "mitigation_invoice": "A water supply pipe burst suddenly when it froze during the hard freeze. The resulting water release caused structural damage originating in the main bathroom. Emergency mitigation technicians completed water extraction and installed drying equipment to prevent further secondary damage.",
+    "repair_estimate": "This scope of work outlines the necessary restoration services for the homeowner's insurance claim affecting the main bathroom and kitchen. The contractor will remove wet drywall, replace baseboards and flooring, and repaint all impacted surfaces within both rooms. All repairs will be completed to restore the affected areas to their pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, an inspection was performed following a loss where a water supply pipe burst suddenly when it froze during the hard freeze. Visible damage was sustained in the main bathroom and kitchen, with standing water present throughout both affected areas."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

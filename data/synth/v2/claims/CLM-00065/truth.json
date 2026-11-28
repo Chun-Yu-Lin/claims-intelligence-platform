@@ -1,0 +1,149 @@
+{
+  "claim_id": "CLM-00065",
+  "scenario": "external_flood",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-5547205",
+    "insured_name": "Michael Brooks",
+    "property_address": "89514 Fox Manors, Stacyshire, TX 78700",
+    "term_start": "2025-10-28",
+    "term_end": "2026-10-28",
+    "form": "HO-3",
+    "coverage_a_limit": "335000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-5547205",
+    "insured_name": "Michael Brooks",
+    "property_address": "89514 Fox Manors, Stacyshire, TX 78700",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-17",
+    "loss_description": "Water came into the hallway from outside after the snow melted.",
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-5547205",
+    "insured_name": "Michael Brooks",
+    "property_address": "89514 Fox Manors, Stacyshire, TX 78700",
+    "term_start": "2025-10-28",
+    "term_end": "2026-10-28",
+    "coverage_a_limit": 335000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-19499",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-17",
+    "cause_category": "external_flood",
+    "leak_duration_days": null,
+    "total_amount": 434.86
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-22287",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-22",
+    "cause_description": "Water damage in the hallway occurred when surface water from heavy snowmelt runoff entered the property from the exterior. An inspection of the home confirmed that the plumbing system was functioning properly and was not the source of the water. Emergency mitigation services were completed to extract the water and dry the impacted materials.",
+    "total_amount": 3029.87
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      152.87
+    ],
+    [
+      "Water extraction",
+      1403.14
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      506.35
+    ],
+    [
+      "Air movers (5 days)",
+      584.91
+    ],
+    [
+      "Antimicrobial treatment",
+      382.6
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 197.0,
+        "unit_price": 3.73,
+        "amount": 734.81
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 115.0,
+        "unit_price": 2.2,
+        "amount": 253.0
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 348.0,
+        "unit_price": 1.79,
+        "amount": 622.92
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 141.0,
+        "unit_price": 2.03,
+        "amount": 286.23
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 559.32,
+        "amount": 559.32
+      }
+    ],
+    "subtotal": 2456.28,
+    "tax": 202.64,
+    "total_amount": 2658.92
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "external_flood",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "hallway-standing_water-1",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 2658.92,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Inspected the water intrusion affecting the hallway area to determine the source of the issue. A thorough diagnostic of all supply and drain lines confirmed that there was no plumbing failure within the home system. The damage was caused exclusively by external surface water from snowmelt runoff entering from outside.",
+    "mitigation_invoice": "Water damage in the hallway occurred when surface water from heavy snowmelt runoff entered the property from the exterior. An inspection of the home confirmed that the plumbing system was functioning properly and was not the source of the water. Emergency mitigation services were completed to extract the water and dry the impacted materials.",
+    "repair_estimate": "This repair estimate outlines the scope of work required to remediate water damage within the hallway. The project requires contractors to remove wet drywall, repaint all affected wall surfaces, and replace baseboards. Finally, technicians will replace the damaged flooring to complete the restoration.",
+    "adjuster_notes": "On 2026-02-20, an inspection was conducted at the property to evaluate water damage in the hallway. The intrusion occurred when surface water from snowmelt runoff entered from outside, while the home's plumbing system was tested and confirmed fine. Active standing water was observed across the hallway floor during the visit."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

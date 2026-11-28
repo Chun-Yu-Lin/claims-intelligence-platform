@@ -1,0 +1,196 @@
+{
+  "claim_id": "CLM-00016",
+  "scenario": "water_backup_endorsed",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-4221032",
+    "insured_name": "Victoria Kelly",
+    "property_address": "66721 Emily Light Apt. 263, Carlsontown, TX 79715",
+    "term_start": "2025-10-29",
+    "term_end": "2026-10-29",
+    "form": "HO-3",
+    "coverage_a_limit": "510000.0",
+    "deductible": "2500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-4221032",
+    "insured_name": "Victoria Kelly",
+    "property_address": "66721 Emily Light Apt. 263, Carlsontown, TX 79715",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-20",
+    "loss_description": "Dirty water came up through the floor drain in the basement.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-4221032",
+    "insured_name": "Victoria Kelly",
+    "property_address": "66721 Emily Light Apt. 263, Carlsontown, TX 79715",
+    "term_start": "2025-10-29",
+    "term_end": "2026-10-29",
+    "coverage_a_limit": 510000.0,
+    "deductible": 2500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-47558",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-20",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 1017.09
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-85838",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-23",
+    "cause_description": "Category 3 black water sewage backed up through the main floor drain in the basement due to a blockage in the municipal sewer line. Mitigation technicians performed emergency extraction of the standing wastewater and thoroughly sanitized all affected structural elements. This sewer backup resulted in severe contamination requiring immediate emergency response and structural drying.",
+    "total_amount": 3595.32
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      288.34
+    ],
+    [
+      "Water extraction",
+      1599.09
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      485.94
+    ],
+    [
+      "Air movers (5 days)",
+      679.75
+    ],
+    [
+      "Antimicrobial treatment",
+      542.2
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-28",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 331.0,
+        "unit_price": 1.51,
+        "amount": 499.81
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 238.0,
+        "unit_price": 3.43,
+        "amount": 816.34
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 348.0,
+        "unit_price": 2.27,
+        "amount": 789.96
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 68.0,
+        "unit_price": 6.38,
+        "amount": 433.84
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 739.86,
+        "amount": 739.86
+      }
+    ],
+    "subtotal": 3279.81,
+    "tax": 270.58,
+    "total_amount": 3550.39
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-21",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-sewage-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 3550.39,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "invoice_number"
+    },
+    "mitigation_invoice": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency call after sewage backed up through the basement floor drain due to a blockage in the municipal sewer line. Work performed included snaking the main drain line, clearing the obstruction, and cleaning the immediate site. The entire active event lasted less than a day, and repairs were successfully finished within hours of our arrival.",
+    "mitigation_invoice": "Category 3 black water sewage backed up through the main floor drain in the basement due to a blockage in the municipal sewer line. Mitigation technicians performed emergency extraction of the standing wastewater and thoroughly sanitized all affected structural elements. This sewer backup resulted in severe contamination requiring immediate emergency response and structural drying.",
+    "repair_estimate": "The scope of work for this homeowner water-damage claim focuses on restoring the affected basement. Technicians will remove wet drywall from the impacted walls to allow for thorough structural drying. Once the area is fully remediated, crews will replace baseboards and flooring, and finally repaint the space to return it to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-21, an onsite inspection was completed in the basement following an incident where sewage backed up through a floor drain from the municipal sewer line. Visual inspection confirmed active standing water covering the floor surface of the affected area. Mitigation steps are being initiated to manage the blackwater damage."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "END-WATER-BACKUP"
+  ]
+}

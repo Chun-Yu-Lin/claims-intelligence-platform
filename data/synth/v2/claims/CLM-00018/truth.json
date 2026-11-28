@@ -1,0 +1,161 @@
+{
+  "claim_id": "CLM-00018",
+  "scenario": "water_backup_endorsed",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-7539948",
+    "insured_name": "Steve Black",
+    "property_address": "785 Susan Harbors Suite 627, North Donaldfurt, TX 79870",
+    "term_start": "2026-01-06",
+    "term_end": "2027-01-06",
+    "form": "HO-3",
+    "coverage_a_limit": "610000.0",
+    "deductible": "2500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-7539948",
+    "insured_name": "Steve Black",
+    "property_address": "785 Susan Harbors Suite 627, North Donaldfurt, TX 79870",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-18",
+    "loss_description": "Dirty water came up through the floor drain in the basement.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-7539948",
+    "insured_name": "Steve Black",
+    "property_address": "785 Susan Harbors Suite 627, North Donaldfurt, TX 79870",
+    "term_start": "2026-01-06",
+    "term_end": "2027-01-06",
+    "coverage_a_limit": 610000.0,
+    "deductible": 2500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-81195",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-15",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 828.97
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-48316",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-21",
+    "cause_description": "Water damage occurred when sewage backed up through the floor drain from the municipal sewer line into the home. The affected area is localized to the basement floor and surrounding drywall. Emergency mitigation services were immediately initiated to extract black water and sanitize the basement.",
+    "total_amount": 2266.85
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      252.13
+    ],
+    [
+      "Water extraction",
+      453.75
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      444.23
+    ],
+    [
+      "Air movers (4 days)",
+      594.69
+    ],
+    [
+      "Antimicrobial treatment",
+      522.05
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 339.0,
+        "unit_price": 1.7,
+        "amount": 576.3
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 353.0,
+        "unit_price": 0.91,
+        "amount": 321.23
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 58.0,
+        "unit_price": 9.51,
+        "amount": 551.58
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 372.0,
+        "unit_price": 0.82,
+        "amount": 305.04
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 504.53,
+        "amount": 504.53
+      }
+    ],
+    "subtotal": 2258.68,
+    "tax": 186.34,
+    "total_amount": 2445.02
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-sewage-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "basement-sewage-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 2445.02,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Emergency plumbing service was performed after sewage backed up through the floor drain from the municipal sewer line into the customer's basement. The active discharge lasted less than a day prior to technician arrival and immediate containment. The technician cleared the main line obstruction, verified proper drainage flow, and sanitized the immediate area.",
+    "mitigation_invoice": "Water damage occurred when sewage backed up through the floor drain from the municipal sewer line into the home. The affected area is localized to the basement floor and surrounding drywall. Emergency mitigation services were immediately initiated to extract black water and sanitize the basement.",
+    "repair_estimate": "This scope of work outlines the required restoration services for the water damage claim in the basement. Technicians will remove wet drywall from the affected areas and prepare the space for reconstruction. Once prepped, the team will replace baseboards and flooring throughout the impacted zone. Finally, crew members will repaint the newly installed drywall to complete the restoration.",
+    "adjuster_notes": "On 2026-02-22, an inspection was conducted in the basement regarding reported water damage. Sewage backed up through the floor drain due to an issue with the municipal sewer line. Active standing water was present across the floor at the time of inspection."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "END-WATER-BACKUP"
+  ]
+}

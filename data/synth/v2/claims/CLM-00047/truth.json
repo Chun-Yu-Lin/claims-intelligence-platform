@@ -1,0 +1,191 @@
+{
+  "claim_id": "CLM-00047",
+  "scenario": "long_term_seepage",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-2248514",
+    "insured_name": "Brandon Smith",
+    "property_address": "72918 Brown Port, Port Daniel, TX 78784",
+    "term_start": "2025-06-20",
+    "term_end": "2026-06-20",
+    "form": "HO-3",
+    "coverage_a_limit": "520000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-2248514",
+    "insured_name": "Brandon Smith",
+    "property_address": "72918 Brown Port, Port Daniel, TX 78784",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-19",
+    "loss_description": "Noticed a warped floor and musty smell in the main bathroom; water under cabinet.",
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-2248514",
+    "insured_name": "Brandon Smith",
+    "property_address": "72918 Brown Port, Port Daniel, TX 78784",
+    "term_start": "2025-06-20",
+    "term_end": "2026-06-20",
+    "coverage_a_limit": 520000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-84680",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-18",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 115,
+    "total_amount": 297.39
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-68580",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "The cause of loss stems from a slow leak originating within the plumbing assembly of the main bathroom. Water continued to seep into the surrounding flooring and framing for weeks before the moisture was detected. Mitigation technicians were deployed to extract standing water and execute structural drying procedures.",
+    "total_amount": 3031.51
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      256.46
+    ],
+    [
+      "Water extraction",
+      924.35
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      654.09
+    ],
+    [
+      "Air movers (6 days)",
+      660.72
+    ],
+    [
+      "Antimicrobial treatment",
+      535.89
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-27",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 86.0,
+        "unit_price": 6.94,
+        "amount": 596.84
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 100.0,
+        "unit_price": 7.6,
+        "amount": 760.0
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 388.0,
+        "unit_price": 1.2,
+        "amount": 465.6
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 355.0,
+        "unit_price": 2.43,
+        "amount": 862.65
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 837.93,
+        "amount": 837.93
+      }
+    ],
+    "subtotal": 3523.02,
+    "tax": 290.65,
+    "total_amount": 3813.67
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-mold-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "main_bathroom-mold-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "basement-mold-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3813.67,
+  "messy": true,
+  "mess": {
+    "declarations": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "coverage_a_limit"
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "start_date"
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Upon inspection of the plumbing fixtures in the main bathroom, technicians located a slow leak originating behind the vanity supply line. Water continued to seep into the subfloor over an active duration of 115 days prior to customer discovery. The damaged piping was repaired, and pressure testing was completed to ensure proper system integrity.",
+    "mitigation_invoice": "The cause of loss stems from a slow leak originating within the plumbing assembly of the main bathroom. Water continued to seep into the surrounding flooring and framing for weeks before the moisture was detected. Mitigation technicians were deployed to extract standing water and execute structural drying procedures.",
+    "repair_estimate": "This scope of work details the necessary repairs for the water-damage restoration in the main bathroom and basement. The contractor will remove wet drywall, replace baseboards and flooring, and repaint the affected surfaces in both rooms. All work will be completed according to standard industry practices to fully restore the property.",
+    "adjuster_notes": "On 2026-02-20, I completed a field inspection for water damage affecting the main bathroom and basement. The insured reported that a slow leak went unnoticed for weeks, allowing moisture to seep through the subfloor into the lower level. Although damage to building materials was observed, there was no standing water at the time of the inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

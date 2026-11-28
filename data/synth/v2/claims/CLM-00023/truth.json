@@ -1,0 +1,161 @@
+{
+  "claim_id": "CLM-00023",
+  "scenario": "water_backup_endorsed",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-5483241",
+    "insured_name": "Shane Wiley",
+    "property_address": "87816 William Trace Apt. 834, North Kurt, TX 75538",
+    "term_start": "2025-12-06",
+    "term_end": "2026-12-06",
+    "form": "HO-3",
+    "coverage_a_limit": "540000.0",
+    "deductible": "500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-5483241",
+    "insured_name": "Shane Wiley",
+    "property_address": "87816 William Trace Apt. 834, North Kurt, TX 75538",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-21",
+    "loss_description": "Dirty water came up through the floor drain in the basement.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-5483241",
+    "insured_name": "Shane Wiley",
+    "property_address": "87816 William Trace Apt. 834, North Kurt, TX 75538",
+    "term_start": "2025-12-06",
+    "term_end": "2026-12-06",
+    "coverage_a_limit": 540000.0,
+    "deductible": 500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-34573",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-18",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 1202.26
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-75330",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-19",
+    "end_date": "2026-02-22",
+    "cause_description": "The cause of loss was determined to be raw sewage that backed up from the municipal sewer line through a floor drain. This overflow resulted in Category 3 water contamination throughout the basement. Emergency water extraction, structural drying, and decontamination procedures were initiated to mitigate further property damage.",
+    "total_amount": 2405.63
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      334.85
+    ],
+    [
+      "Water extraction",
+      1080.4
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      211.89
+    ],
+    [
+      "Air movers (3 days)",
+      317.73
+    ],
+    [
+      "Antimicrobial treatment",
+      460.76
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 203.0,
+        "unit_price": 2.26,
+        "amount": 458.78
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 214.0,
+        "unit_price": 3.14,
+        "amount": 671.96
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 229.0,
+        "unit_price": 2.95,
+        "amount": 675.55
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 200.0,
+        "unit_price": 3.22,
+        "amount": 644.0
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 667.11,
+        "amount": 667.11
+      }
+    ],
+    "subtotal": 3117.4,
+    "tax": 257.19,
+    "total_amount": 3374.59
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-24",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-sewage-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "basement-sewage-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 3374.59,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call where sewage backed up through a floor drain in the basement from the municipal sewer line. The active discharge lasted for less than a day prior to containment and line clearing. Technicians successfully cleared the obstruction to restore proper drainage flow and sanitized the immediate area.",
+    "mitigation_invoice": "The cause of loss was determined to be raw sewage that backed up from the municipal sewer line through a floor drain. This overflow resulted in Category 3 water contamination throughout the basement. Emergency water extraction, structural drying, and decontamination procedures were initiated to mitigate further property damage.",
+    "repair_estimate": "This scope of work details the necessary repairs for the water-damaged basement. Contractor will remove wet drywall, replace damaged baseboards and flooring, and repaint the affected areas. All work will be completed in a professional manner to restore the property to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-24, I conducted an inspection of the insured property's basement. Sewage backed up through a floor drain from the municipal sewer line, resulting in property damage. At the time of inspection, standing water was observed across the basement floor."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "END-WATER-BACKUP"
+  ]
+}

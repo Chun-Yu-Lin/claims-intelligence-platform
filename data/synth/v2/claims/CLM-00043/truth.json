@@ -1,0 +1,186 @@
+{
+  "claim_id": "CLM-00043",
+  "scenario": "inflated_estimate",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-7332596",
+    "insured_name": "Ashley Williams",
+    "property_address": "3286 Marsh Key Apt. 051, Brianport, TX 78788",
+    "term_start": "2025-06-25",
+    "term_end": "2026-06-25",
+    "form": "HO-3",
+    "coverage_a_limit": "275000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-7332596",
+    "insured_name": "Ashley Williams",
+    "property_address": "3286 Marsh Key Apt. 051, Brianport, TX 78788",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-16",
+    "loss_description": "A pipe burst in the basement during the freeze and water spread fast.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-7332596",
+    "insured_name": "Ashley Williams",
+    "property_address": "3286 Marsh Key Apt. 051, Brianport, TX 78788",
+    "term_start": "2025-06-25",
+    "term_end": "2026-06-25",
+    "coverage_a_limit": 275000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-80256",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-17",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 271.98
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-72754",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-22",
+    "cause_description": "During the recent hard freeze, a water supply pipe burst suddenly after freezing, releasing a large volume of clean water. The water rapidly filled the basement and affected structural materials, flooring, and drywall. Emergency mitigation technicians extracted the standing water and placed professional drying equipment throughout the basement to prevent secondary damage.",
+    "total_amount": 2447.19
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      267.85
+    ],
+    [
+      "Water extraction",
+      612.67
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      597.62
+    ],
+    [
+      "Air movers (6 days)",
+      810.09
+    ],
+    [
+      "Antimicrobial treatment",
+      158.96
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-27",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 198.0,
+        "unit_price": 10.69,
+        "amount": 2116.62
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 42.0,
+        "unit_price": 46.99,
+        "amount": 1973.58
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 222.0,
+        "unit_price": 9.53,
+        "amount": 2115.66
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 71.0,
+        "unit_price": 32.05,
+        "amount": 2275.55
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1367.06,
+        "amount": 1367.06
+      }
+    ],
+    "subtotal": 9848.47,
+    "tax": 812.5,
+    "total_amount": 10660.97
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-17",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-standing_water-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "basement-water_stain-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "basement-water_stain-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3181.72,
+  "messy": true,
+  "mess": {
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": "start_date"
+    },
+    "repair_estimate": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Dispatched for emergency plumbing service after a water supply pipe burst suddenly when it froze during the hard freeze. Technician isolated the system and replaced the damaged line located in the basement to restore full water service. Verified that total active leak duration was less than a day prior to main shutoff.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe burst suddenly after freezing, releasing a large volume of clean water. The water rapidly filled the basement and affected structural materials, flooring, and drywall. Emergency mitigation technicians extracted the standing water and placed professional drying equipment throughout the basement to prevent secondary damage.",
+    "repair_estimate": "The scope of work for this water damage restoration claim includes complete repairs to the basement area. Technicians will remove wet drywall, replace baseboards, and install new flooring throughout the impacted space. Once structural drying is finalized, crews will repaint the affected walls to restore the property to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-17, an inspection was conducted in the basement following a reported loss. A water supply pipe burst suddenly when it froze during the hard freeze, resulting in active damage to the interior finishes. Significant standing water remains present across the concrete floor of the basement requiring mitigation."
+  },
+  "gold_route": "SIU",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

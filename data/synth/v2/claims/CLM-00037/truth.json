@@ -1,0 +1,187 @@
+{
+  "claim_id": "CLM-00037",
+  "scenario": "long_term_seepage",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-9595728",
+    "insured_name": "Heather Martin",
+    "property_address": "577 May Lake Apt. 529, Davismouth, TX 78497",
+    "term_start": "2026-01-09",
+    "term_end": "2027-01-09",
+    "form": "HO-3",
+    "coverage_a_limit": "555000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-9595728",
+    "insured_name": "Heather Martin",
+    "property_address": "577 May Lake Apt. 529, Davismouth, TX 78497",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-17",
+    "loss_description": "Noticed a warped floor and musty smell in the hallway; water under cabinet.",
+    "affected_rooms": [
+      "hallway",
+      "kitchen"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-9595728",
+    "insured_name": "Heather Martin",
+    "property_address": "577 May Lake Apt. 529, Davismouth, TX 78497",
+    "term_start": "2026-01-09",
+    "term_end": "2027-01-09",
+    "coverage_a_limit": 555000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-56867",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-15",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 67,
+    "total_amount": 688.55
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-41781",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-23",
+    "cause_description": "Mitigation services were required due to a slow leak that went undetected for weeks before anyone noticed. Moisture continued to seep into the floorboards and surrounding structural materials over this extended timeframe. The damage was concentrated in the main hallway, requiring emergency drying and extraction procedures.",
+    "total_amount": 3612.21
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      272.34
+    ],
+    [
+      "Water extraction",
+      1123.61
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      471.25
+    ],
+    [
+      "Air movers (6 days)",
+      1153.73
+    ],
+    [
+      "Antimicrobial treatment",
+      591.28
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 367.0,
+        "unit_price": 1.74,
+        "amount": 638.58
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 74.0,
+        "unit_price": 14.51,
+        "amount": 1073.74
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 258.0,
+        "unit_price": 2.16,
+        "amount": 557.28
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 382.0,
+        "unit_price": 2.94,
+        "amount": 1123.08
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1020.13,
+        "amount": 1020.13
+      }
+    ],
+    "subtotal": 4412.81,
+    "tax": 364.06,
+    "total_amount": 4776.87
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "hallway",
+      "kitchen"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "hallway-mold-1",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "kitchen-mold-2",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 4776.87,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Upon arrival, inspected the plumbing assembly located within the hallway wall where a slow leak had gone unnoticed for weeks. Diagnostic testing indicated that moisture had continued to seep into the structural framing over an estimated duration of 67 days. Replaced the compromised pipe section, secured new brass fittings, and verified that the line holds pressure with zero remaining leaks.",
+    "mitigation_invoice": "Mitigation services were required due to a slow leak that went undetected for weeks before anyone noticed. Moisture continued to seep into the floorboards and surrounding structural materials over this extended timeframe. The damage was concentrated in the main hallway, requiring emergency drying and extraction procedures.",
+    "repair_estimate": "This scope of work details the required repairs for the hallway and kitchen following recent water damage. Contractors will remove wet drywall, replace baseboards and flooring, and repaint all affected surfaces within these specified areas. All work will be completed to restore the dwelling to its pre-loss condition.",
+    "adjuster_notes": "On Feb 20, 2026, an inspection was conducted in the hallway and kitchen following a reported water loss. Physical evidence indicates a slow leak seeped water for weeks before anyone noticed, causing moisture damage to surrounding materials. There was no standing water observed during the visit."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

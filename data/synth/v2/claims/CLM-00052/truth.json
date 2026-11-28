@@ -1,0 +1,157 @@
+{
+  "claim_id": "CLM-00052",
+  "scenario": "long_term_seepage",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-6968027",
+    "insured_name": "Chad Clark",
+    "property_address": "764 Miller Mission, Port Jessica, TX 76683",
+    "term_start": "2025-08-05",
+    "term_end": "2026-08-05",
+    "form": "HO-3",
+    "coverage_a_limit": "180000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-6968027",
+    "insured_name": "Chad Clark",
+    "property_address": "764 Miller Mission, Port Jessica, TX 76683",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-15",
+    "loss_description": "Noticed a warped floor and musty smell in the main bathroom; water under cabinet.",
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-6968027",
+    "insured_name": "Chad Clark",
+    "property_address": "764 Miller Mission, Port Jessica, TX 76683",
+    "term_start": "2025-08-05",
+    "term_end": "2026-08-05",
+    "coverage_a_limit": 180000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-81359",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-15",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 47,
+    "total_amount": 879.2
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-95820",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-19",
+    "cause_description": "This water mitigation claim results from a slow leak originating from the plumbing inside the main bathroom. Moisture continued to seep undetected behind the wall for weeks before the homeowner identified the issue. Emergency extraction and drying services were executed to stabilize the property and mitigate further structural damage.",
+    "total_amount": 2095.55
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      253.25
+    ],
+    [
+      "Water extraction",
+      736.83
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      353.82
+    ],
+    [
+      "Air movers (3 days)",
+      500.12
+    ],
+    [
+      "Antimicrobial treatment",
+      251.53
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-22",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 99.0,
+        "unit_price": 5.91,
+        "amount": 585.09
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 265.0,
+        "unit_price": 3.4,
+        "amount": 901.0
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 87.0,
+        "unit_price": 3.92,
+        "amount": 341.04
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 124.0,
+        "unit_price": 6.57,
+        "amount": 814.68
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 763.13,
+        "amount": 763.13
+      }
+    ],
+    "subtotal": 3404.94,
+    "tax": 280.91,
+    "total_amount": 3685.85
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-16",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-mold-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "main_bathroom-mold-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3685.85,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Upon inspection of the main bathroom, I located and repaired a slow leak that seeped water behind the wall fixture over an estimated period of 47 days before anyone noticed the issue. Replaced the degraded supply pipe section and secured all connections to prevent future moisture intrusion. Tested the system under normal operating pressure and verified that all repairs are complete and fully sealed.",
+    "mitigation_invoice": "This water mitigation claim results from a slow leak originating from the plumbing inside the main bathroom. Moisture continued to seep undetected behind the wall for weeks before the homeowner identified the issue. Emergency extraction and drying services were executed to stabilize the property and mitigate further structural damage.",
+    "repair_estimate": "This scope of work outlines the required repairs for the homeowner's water-damage claim in the main bathroom. The technician will remove wet drywall, prep the surfaces, and repaint the affected area. Finally, the crew will replace baseboards and flooring to restore the room to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-16, an inspection was performed in the main bathroom to assess reported damage. A slow leak seeped water for weeks before anyone noticed the issue. At the time of inspection, there was no standing water present."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

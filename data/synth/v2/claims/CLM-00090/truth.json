@@ -1,0 +1,154 @@
+{
+  "claim_id": "CLM-00090",
+  "scenario": "burst_pipe",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3924802",
+    "insured_name": "Deanna Tucker",
+    "property_address": "546 Hansen Square Suite 049, Michellehaven, TX 78550",
+    "term_start": "2025-04-15",
+    "term_end": "2026-04-15",
+    "form": "HO-3",
+    "coverage_a_limit": "475000.0",
+    "deductible": "2500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "25000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-3924802",
+    "insured_name": "Deanna Tucker",
+    "property_address": "546 Hansen Square Suite 049, Michellehaven, TX 78550",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-16",
+    "loss_description": "A pipe burst in the kitchen during the freeze and water spread fast.",
+    "affected_rooms": [
+      "kitchen"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3924802",
+    "insured_name": "Deanna Tucker",
+    "property_address": "546 Hansen Square Suite 049, Michellehaven, TX 78550",
+    "term_start": "2025-04-15",
+    "term_end": "2026-04-15",
+    "coverage_a_limit": 475000.0,
+    "deductible": 2500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 25000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-72839",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-15",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1238.12
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-92886",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-22",
+    "cause_description": "During a recent hard freeze, a water supply pipe froze and burst suddenly in the kitchen. This sudden release of clean water caused damage to surrounding structural components and building materials. Water mitigation equipment was deployed immediately to stabilize the environment and prevent further secondary damage.",
+    "total_amount": 4042.14
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      162.09
+    ],
+    [
+      "Water extraction",
+      1680.3
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      608.55
+    ],
+    [
+      "Air movers (6 days)",
+      1066.09
+    ],
+    [
+      "Antimicrobial treatment",
+      525.11
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 191.0,
+        "unit_price": 4.07,
+        "amount": 777.37
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 148.0,
+        "unit_price": 6.43,
+        "amount": 951.64
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 320.0,
+        "unit_price": 5.43,
+        "amount": 1737.6
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 167.0,
+        "unit_price": 5.76,
+        "amount": 961.92
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1689.07,
+        "amount": 1689.07
+      }
+    ],
+    "subtotal": 6117.6,
+    "tax": 504.7,
+    "total_amount": 6622.3
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "kitchen"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "kitchen-standing_water-2",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 6622.3,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency call regarding a water supply pipe that burst suddenly when it froze during the hard freeze in the kitchen. Plumber shut off the main valve, isolated the compromised line, and performed full pipe repairs and fitting replacements. The active leak occurred for less than a day prior to containment. All work was pressure-tested to code standards, and normal water service was successfully restored.",
+    "mitigation_invoice": "During a recent hard freeze, a water supply pipe froze and burst suddenly in the kitchen. This sudden release of clean water caused damage to surrounding structural components and building materials. Water mitigation equipment was deployed immediately to stabilize the environment and prevent further secondary damage.",
+    "repair_estimate": "This scope of work details the required restoration services for the homeowner's kitchen following a water damage incident. The contractor will carefully remove wet drywall, repaint the surrounding walls, and replace the damaged baseboards and flooring. All repairs will adhere to standard industry practices to restore the property to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, I conducted an inspection of the kitchen following a reported water loss. A water supply pipe burst suddenly when it froze during the hard freeze, releasing water into the interior. Upon my arrival, standing water remained present on the kitchen floor."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "claim_id": "CLM-00014",
+  "scenario": "external_flood",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-9866490",
+    "insured_name": "Elizabeth Sloan",
+    "property_address": "145 Christopher Mountains, Whiteburgh, TX 79307",
+    "term_start": "2025-08-30",
+    "term_end": "2026-08-30",
+    "form": "HO-3",
+    "coverage_a_limit": "595000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-9866490",
+    "insured_name": "Elizabeth Sloan",
+    "property_address": "145 Christopher Mountains, Whiteburgh, TX 79307",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-18",
+    "loss_description": "Water came into the basement from outside after the snow melted.",
+    "affected_rooms": [
+      "basement",
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-9866490",
+    "insured_name": "Elizabeth Sloan",
+    "property_address": "145 Christopher Mountains, Whiteburgh, TX 79307",
+    "term_start": "2025-08-30",
+    "term_end": "2026-08-30",
+    "coverage_a_limit": 595000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-15420",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-17",
+    "cause_category": "external_flood",
+    "leak_duration_days": null,
+    "total_amount": 295.68
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-61843",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-23",
+    "cause_description": "Water intrusion occurred in the basement due to surface water entering the property from outside as a result of snowmelt runoff. Comprehensive inspection confirmed that all plumbing lines were intact, fully functional, and not the source of the water. Mitigation services were executed to extract the exterior water and thoroughly dry the impacted area.",
+    "total_amount": 3695.95
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      308.31
+    ],
+    [
+      "Water extraction",
+      1181.09
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      709.59
+    ],
+    [
+      "Air movers (6 days)",
+      954.4
+    ],
+    [
+      "Antimicrobial treatment",
+      542.56
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 118.0,
+        "unit_price": 4.18,
+        "amount": 493.24
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 294.0,
+        "unit_price": 1.7,
+        "amount": 499.8
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 246.0,
+        "unit_price": 3.37,
+        "amount": 829.02
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 395.0,
+        "unit_price": 1.25,
+        "amount": 493.75
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 317.39,
+        "amount": 317.39
+      }
+    ],
+    "subtotal": 2633.2,
+    "tax": 217.24,
+    "total_amount": 2850.44
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "external_flood",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement",
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-standing_water-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 2850.44,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Inspected the basement area following reports of water entry into the home. The evaluation confirmed that external surface water from snowmelt runoff entered the structure while the plumbing system remained fully intact. Testing of all fixtures and lines revealed no plumbing failure or active domestic leak.",
+    "mitigation_invoice": "Water intrusion occurred in the basement due to surface water entering the property from outside as a result of snowmelt runoff. Comprehensive inspection confirmed that all plumbing lines were intact, fully functional, and not the source of the water. Mitigation services were executed to extract the exterior water and thoroughly dry the impacted area.",
+    "repair_estimate": "The scope of work for this water-damage restoration project includes necessary repairs to the basement and the main hallway. Technicians will remove wet drywall, replace baseboards, and put down new flooring throughout the impacted areas. Once installation is complete, crews will repaint all repaired surfaces to restore the home to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-22, the field inspection was completed for the basement and hallway. Surface water from snowmelt runoff entered the home from outside, while the plumbing was fine and unaffected. During the site visit, standing water was present in the impacted rooms."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

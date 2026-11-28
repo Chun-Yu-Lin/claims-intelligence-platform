@@ -1,0 +1,163 @@
+{
+  "claim_id": "CLM-00044",
+  "scenario": "long_term_seepage",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-5753425",
+    "insured_name": "Jeremy Rice",
+    "property_address": "310 Blake Courts, New Steven, TX 76964",
+    "term_start": "2025-06-07",
+    "term_end": "2026-06-07",
+    "form": "HO-3",
+    "coverage_a_limit": "390000.0",
+    "deductible": "2500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "25000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-5753425",
+    "insured_name": "Jeremy Rice",
+    "property_address": "310 Blake Courts, New Steven, TX 76964",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-16",
+    "loss_description": "Noticed a warped floor and musty smell in the main bathroom; water under cabinet.",
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-5753425",
+    "insured_name": "Jeremy Rice",
+    "property_address": "310 Blake Courts, New Steven, TX 76964",
+    "term_start": "2025-06-07",
+    "term_end": "2026-06-07",
+    "coverage_a_limit": 390000.0,
+    "deductible": 2500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 25000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-92211",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-17",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 106,
+    "total_amount": 798.95
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-85362",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-22",
+    "cause_description": "Water damage in the main bathroom occurred after a slow leak went undetected for weeks. The moisture began to seep into surrounding building materials, causing concealed structural damage. Emergency water mitigation services were performed to extract moisture and thoroughly dry the impacted area.",
+    "total_amount": 3515.93
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      229.88
+    ],
+    [
+      "Water extraction",
+      1583.59
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      412.62
+    ],
+    [
+      "Air movers (5 days)",
+      713.57
+    ],
+    [
+      "Antimicrobial treatment",
+      576.27
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 328.0,
+        "unit_price": 5.21,
+        "amount": 1708.88
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 387.0,
+        "unit_price": 1.82,
+        "amount": 704.34
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 149.0,
+        "unit_price": 9.38,
+        "amount": 1397.62
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 137.0,
+        "unit_price": 6.61,
+        "amount": 905.57
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 782.89,
+        "amount": 782.89
+      }
+    ],
+    "subtotal": 5499.3,
+    "tax": 453.69,
+    "total_amount": 5952.99
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-17",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-mold-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "main_bathroom-mold-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 5952.99,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Inspected and repaired a plumbing fixture underlying the main bathroom floor after a slow leak allowed moisture to seep into the subfloor for weeks. Based on physical damage patterns and plumbing evaluation, the leak persisted undetected for approximately 106 days. Removed compromised pipe sections, installed new fittings, and pressure-tested the line to ensure complete system integrity.",
+    "mitigation_invoice": "Water damage in the main bathroom occurred after a slow leak went undetected for weeks. The moisture began to seep into surrounding building materials, causing concealed structural damage. Emergency water mitigation services were performed to extract moisture and thoroughly dry the impacted area.",
+    "repair_estimate": "This estimate outlines the scope of work required to address water damage in the main bathroom and basement. Technicians will remove wet drywall, replace baseboards and flooring, and repaint all affected structural surfaces. All work will be completed to restore the specified areas to their pre-loss condition.",
+    "adjuster_notes": "On 2026-02-17, I performed a field inspection of the main bathroom and basement regarding reported water damage. Inspection findings indicate a slow leak seeped water for weeks before anyone noticed the issue. There was no standing water present in either room at the time of inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

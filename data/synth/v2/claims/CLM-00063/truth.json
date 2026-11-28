@@ -1,0 +1,191 @@
+{
+  "claim_id": "CLM-00063",
+  "scenario": "inflated_estimate",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3264545",
+    "insured_name": "Olivia Gomez",
+    "property_address": "91763 Nicole Road, Lake Williamburgh, TX 75616",
+    "term_start": "2025-09-04",
+    "term_end": "2026-09-04",
+    "form": "HO-3",
+    "coverage_a_limit": "530000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-3264545",
+    "insured_name": "Olivia Gomez",
+    "property_address": "91763 Nicole Road, Lake Williamburgh, TX 75616",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-18",
+    "loss_description": "A pipe burst in the laundry room during the freeze and water spread fast.",
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3264545",
+    "insured_name": "Olivia Gomez",
+    "property_address": "91763 Nicole Road, Lake Williamburgh, TX 75616",
+    "term_start": "2025-09-04",
+    "term_end": "2026-09-04",
+    "coverage_a_limit": 530000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-19308",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-18",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1130.88
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-47522",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-20",
+    "end_date": "2026-02-24",
+    "cause_description": "During the recent hard freeze, a water supply pipe froze and burst suddenly. This resulted in a sudden discharge of clean water that affected the floor and walls in the laundry room. Emergency mitigation services were promptly initiated to extract water and thoroughly dry out the impacted structural materials.",
+    "total_amount": 2169.73
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      277.73
+    ],
+    [
+      "Water extraction",
+      641.88
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      345.95
+    ],
+    [
+      "Air movers (4 days)",
+      748.88
+    ],
+    [
+      "Antimicrobial treatment",
+      155.29
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-03-01",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 356.0,
+        "unit_price": 5.68,
+        "amount": 2022.08
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 354.0,
+        "unit_price": 5.38,
+        "amount": 1904.52
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 221.0,
+        "unit_price": 11.93,
+        "amount": 2636.53
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 108.0,
+        "unit_price": 9.12,
+        "amount": 984.96
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 2766.35,
+        "amount": 2766.35
+      }
+    ],
+    "subtotal": 10314.44,
+    "tax": 850.94,
+    "total_amount": 11165.38
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "laundry_room-standing_water-2",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "laundry_room-standing_water-1",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 3299.93,
+  "messy": true,
+  "mess": {
+    "declarations": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "coverage_a_limit"
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "invoice_number"
+    },
+    "repair_estimate": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": "estimate_date"
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "On emergency response, our technician inspected and repaired a water supply pipe that burst suddenly when it froze during the recent hard freeze. The active line failure occurred in the laundry room and lasted for less than a day before the main shut-off valve was engaged. Repairs were completed on the same day to safely restore pressurized water service to the homeowner's residence.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe froze and burst suddenly. This resulted in a sudden discharge of clean water that affected the floor and walls in the laundry room. Emergency mitigation services were promptly initiated to extract water and thoroughly dry out the impacted structural materials.",
+    "repair_estimate": "This repair estimate outlines the scope of work required for the water-damage claim in the laundry room. Technicians will remove wet drywall and repaint the affected surfaces. Additionally, the contractor will replace baseboards and flooring.",
+    "adjuster_notes": "On 2026-02-19, I conducted a site inspection of the laundry room to assess the reported loss. A water supply pipe burst suddenly when it froze during the hard freeze, resulting in interior damage. Upon arrival, I confirmed standing water remained present across the floor."
+  },
+  "gold_route": "SIU",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

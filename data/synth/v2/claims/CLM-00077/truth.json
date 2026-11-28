@@ -1,0 +1,149 @@
+{
+  "claim_id": "CLM-00077",
+  "scenario": "external_flood",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-2091781",
+    "insured_name": "Diane Gomez",
+    "property_address": "936 Kathy Wall, South Walterhaven, TX 76827",
+    "term_start": "2026-01-11",
+    "term_end": "2027-01-11",
+    "form": "HO-3",
+    "coverage_a_limit": "330000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-2091781",
+    "insured_name": "Diane Gomez",
+    "property_address": "936 Kathy Wall, South Walterhaven, TX 76827",
+    "date_of_loss": "2026-02-14",
+    "reported_date": "2026-02-17",
+    "loss_description": "Water came into the hallway from outside after the snow melted.",
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-2091781",
+    "insured_name": "Diane Gomez",
+    "property_address": "936 Kathy Wall, South Walterhaven, TX 76827",
+    "term_start": "2026-01-11",
+    "term_end": "2027-01-11",
+    "coverage_a_limit": 330000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-99392",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-14",
+    "cause_category": "external_flood",
+    "leak_duration_days": null,
+    "total_amount": 363.1
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-10226",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-15",
+    "end_date": "2026-02-18",
+    "cause_description": "The primary cause of loss was surface water entering the home from the outside due to snowmelt runoff, affecting the main hallway. All interior plumbing lines were inspected and found to be fine and fully operational. Water mitigation procedures were immediately initiated to stabilize the structure and dry out the hallway.",
+    "total_amount": 1879.74
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      313.92
+    ],
+    [
+      "Water extraction",
+      423.57
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      293.31
+    ],
+    [
+      "Air movers (3 days)",
+      403.72
+    ],
+    [
+      "Antimicrobial treatment",
+      445.22
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-19",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 230.0,
+        "unit_price": 1.05,
+        "amount": 241.5
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 186.0,
+        "unit_price": 1.62,
+        "amount": 301.32
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 292.0,
+        "unit_price": 0.6,
+        "amount": 175.2
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 325.0,
+        "unit_price": 0.69,
+        "amount": 224.25
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 351.38,
+        "amount": 351.38
+      }
+    ],
+    "subtotal": 1293.65,
+    "tax": 106.73,
+    "total_amount": 1400.38
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "external_flood",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "hallway-standing_water-2",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 1400.38,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Inspected the property following reported moisture accumulation in the main hallway. Upon thorough evaluation of all supply lines and drains, I confirmed that no plumbing failure occurred. The water intrusion was caused solely by exterior surface water from snowmelt runoff entering from outside, and no leak was present in the plumbing system.",
+    "mitigation_invoice": "The primary cause of loss was surface water entering the home from the outside due to snowmelt runoff, affecting the main hallway. All interior plumbing lines were inspected and found to be fine and fully operational. Water mitigation procedures were immediately initiated to stabilize the structure and dry out the hallway.",
+    "repair_estimate": "This scope of work outlines the necessary restoration repairs for the water-damaged hallway following the initial mitigation process. Technicians will remove wet drywall and subsequently replace baseboards and flooring within the designated area. Once the structural repairs are complete, workers will repaint all affected wall surfaces to return the space to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, I inspected the damaged hallway following a water intrusion event. The loss occurred when surface water from snowmelt runoff entered the home from outside, while the home's plumbing was fine and undamaged. Active standing water was observed in the hallway during the inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

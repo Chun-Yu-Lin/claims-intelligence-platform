@@ -1,8 +1,12 @@
 .git
 .venv
 .idea
-data
+.env
 **/node_modules
 **/dist
 **/__pycache__
-.env
+data/object_store
+data/synth/v2-check
+evals/cassettes
+evals/results
+docs

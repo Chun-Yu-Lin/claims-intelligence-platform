@@ -1,0 +1,150 @@
+{
+  "claim_id": "CLM-00046",
+  "scenario": "burst_pipe",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3206176",
+    "insured_name": "Megan Garcia",
+    "property_address": "422 Jennifer Landing Apt. 506, East Dennismouth, TX 78305",
+    "term_start": "2025-11-05",
+    "term_end": "2026-11-05",
+    "form": "HO-3",
+    "coverage_a_limit": "590000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-3206176",
+    "insured_name": "Megan Garcia",
+    "property_address": "422 Jennifer Landing Apt. 506, East Dennismouth, TX 78305",
+    "date_of_loss": "2026-02-14",
+    "reported_date": "2026-02-14",
+    "loss_description": "A pipe burst in the laundry room during the freeze and water spread fast.",
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3206176",
+    "insured_name": "Megan Garcia",
+    "property_address": "422 Jennifer Landing Apt. 506, East Dennismouth, TX 78305",
+    "term_start": "2025-11-05",
+    "term_end": "2026-11-05",
+    "coverage_a_limit": 590000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-84946",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-16",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 308.68
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-59853",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-20",
+    "cause_description": "A water supply pipe burst suddenly in the laundry room when it froze during the hard freeze. This sudden discharge of clean water inundated the surrounding walls and flooring. Emergency mitigation services were dispatched to extract water and begin the structural drying process.",
+    "total_amount": 2369.51
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      330.83
+    ],
+    [
+      "Water extraction",
+      542.03
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      353.55
+    ],
+    [
+      "Air movers (4 days)",
+      730.71
+    ],
+    [
+      "Antimicrobial treatment",
+      412.39
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-22",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 374.0,
+        "unit_price": 1.86,
+        "amount": 695.64
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 178.0,
+        "unit_price": 3.38,
+        "amount": 601.64
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 214.0,
+        "unit_price": 2.64,
+        "amount": 564.96
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 255.0,
+        "unit_price": 2.0,
+        "amount": 510.0
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1212.19,
+        "amount": 1212.19
+      }
+    ],
+    "subtotal": 3584.43,
+    "tax": 295.72,
+    "total_amount": 3880.15
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-16",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "laundry_room-water_stain-1",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3880.15,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call regarding a water supply pipe that froze and burst suddenly during the hard freeze inside the laundry room. The leak was active for less than a day before the water main was shut off to prevent further damage. Extracted the damaged pipe section, installed new piping, and verified full system integrity.",
+    "mitigation_invoice": "A water supply pipe burst suddenly in the laundry room when it froze during the hard freeze. This sudden discharge of clean water inundated the surrounding walls and flooring. Emergency mitigation services were dispatched to extract water and begin the structural drying process.",
+    "repair_estimate": "This scope of work outlines the necessary repairs for the water-damaged laundry room following the reported property loss. Technicians will remove wet drywall and affected materials from the impacted area. Following proper structural drying, contractors will replace baseboards and flooring to restore the space. Finally, the crew will repaint all affected surfaces to return the room to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-16, I performed a site inspection in the laundry room following a reported loss. The damage occurred when a water supply pipe burst suddenly after freezing during the hard freeze. There was no standing water observed at the time of inspection, but water damage to the surrounding walls and baseboards was confirmed."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

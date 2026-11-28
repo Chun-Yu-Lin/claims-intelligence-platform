@@ -1,0 +1,152 @@
+{
+  "claim_id": "CLM-00015",
+  "scenario": "burst_pipe",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-6537858",
+    "insured_name": "Sarah Holden",
+    "property_address": "68960 Timothy Freeway Suite 658, West Dennis, TX 76786",
+    "term_start": "2025-12-12",
+    "term_end": "2026-12-12",
+    "form": "HO-3",
+    "coverage_a_limit": "200000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-6537858",
+    "insured_name": "Sarah Holden",
+    "property_address": "68960 Timothy Freeway Suite 658, West Dennis, TX 76786",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-17",
+    "loss_description": "A pipe burst in the basement during the freeze and water spread fast.",
+    "affected_rooms": [
+      "basement",
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-6537858",
+    "insured_name": "Sarah Holden",
+    "property_address": "68960 Timothy Freeway Suite 658, West Dennis, TX 76786",
+    "term_start": "2025-12-12",
+    "term_end": "2026-12-12",
+    "coverage_a_limit": 200000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-95800",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-18",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1165.44
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-98959",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "During the recent hard freeze, a water supply pipe froze and burst suddenly inside the property. The resulting water discharge affected the basement, causing damage to structural materials and contents. Emergency water mitigation equipment was installed promptly to stabilize the environment and prevent secondary damage.",
+    "total_amount": 3522.13
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      276.72
+    ],
+    [
+      "Water extraction",
+      1549.5
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      507.03
+    ],
+    [
+      "Air movers (6 days)",
+      852.52
+    ],
+    [
+      "Antimicrobial treatment",
+      336.36
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-27",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 371.0,
+        "unit_price": 1.61,
+        "amount": 597.31
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 245.0,
+        "unit_price": 2.49,
+        "amount": 610.05
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 340.0,
+        "unit_price": 1.72,
+        "amount": 584.8
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 300.0,
+        "unit_price": 2.25,
+        "amount": 675.0
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 827.44,
+        "amount": 827.44
+      }
+    ],
+    "subtotal": 3294.6,
+    "tax": 271.8,
+    "total_amount": 3566.4
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-21",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement",
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-standing_water-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 3566.4,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call after a water supply pipe froze and burst suddenly during the hard freeze. The active leak was located in the basement and was completely contained after running for less than a day. Plumbers isolated the main water shutoff valve, removed the damaged pipe section, and installed new copper piping to restore proper function.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe froze and burst suddenly inside the property. The resulting water discharge affected the basement, causing damage to structural materials and contents. Emergency water mitigation equipment was installed promptly to stabilize the environment and prevent secondary damage.",
+    "repair_estimate": "This scope of work outlines the required restoration services for the laundry room and basement following recent water damage. Technicians will remove wet drywall, repaint affected walls, and replace baseboards and flooring. All work will be completed according to standard practices to restore both areas to their pre-loss condition.",
+    "adjuster_notes": "On 2026-02-21, I inspected the insured property following an emergency claim. A water supply pipe burst suddenly when it froze during the hard freeze, affecting the laundry room and basement. Active standing water was observed throughout both rooms at the time of inspection."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

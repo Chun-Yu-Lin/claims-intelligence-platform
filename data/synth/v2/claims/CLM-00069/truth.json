@@ -1,0 +1,193 @@
+{
+  "claim_id": "CLM-00069",
+  "scenario": "burst_pipe",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-6043814",
+    "insured_name": "Corey Wallace",
+    "property_address": "12018 Graham Ridge Suite 568, South Larryville, TX 77224",
+    "term_start": "2025-09-10",
+    "term_end": "2026-09-10",
+    "form": "HO-3",
+    "coverage_a_limit": "545000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-6043814",
+    "insured_name": "Corey Wallace",
+    "property_address": "12018 Graham Ridge Suite 568, South Larryville, TX 77224",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-16",
+    "loss_description": "A pipe burst in the primary bedroom during the freeze and water spread fast.",
+    "affected_rooms": [
+      "primary bedroom",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-6043814",
+    "insured_name": "Corey Wallace",
+    "property_address": "12018 Graham Ridge Suite 568, South Larryville, TX 77224",
+    "term_start": "2025-09-10",
+    "term_end": "2026-09-10",
+    "coverage_a_limit": 545000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-11302",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-15",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1498.58
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-23681",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-20",
+    "cause_description": "During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging pressurized water into the residence. The clean water spread directly into the primary bedroom, causing damage to structural materials and building contents. Mitigation technicians performed emergency water extraction and set up drying equipment to stabilize the affected area.",
+    "total_amount": 1875.62
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      201.37
+    ],
+    [
+      "Water extraction",
+      657.55
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      353.07
+    ],
+    [
+      "Air movers (3 days)",
+      341.92
+    ],
+    [
+      "Antimicrobial treatment",
+      321.71
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 174.0,
+        "unit_price": 3.43,
+        "amount": 596.82
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 276.0,
+        "unit_price": 1.85,
+        "amount": 510.6
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 388.0,
+        "unit_price": 1.6,
+        "amount": 620.8
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 240.0,
+        "unit_price": 2.8,
+        "amount": 672.0
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 502.9,
+        "amount": 502.9
+      }
+    ],
+    "subtotal": 2903.12,
+    "tax": 239.51,
+    "total_amount": 3142.63
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-18",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "primary bedroom",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-standing_water-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "basement-water_stain-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3142.63,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "reported_date"
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call regarding a water supply pipe that froze and burst suddenly during the hard freeze. Inspected the active leak originating from the supply line inside the primary bedroom wall cavity. Confirmed the active leak duration was less than a day, isolated the line, replaced the damaged piping section, and pressure-tested the system to ensure full restoration.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging pressurized water into the residence. The clean water spread directly into the primary bedroom, causing damage to structural materials and building contents. Mitigation technicians performed emergency water extraction and set up drying equipment to stabilize the affected area.",
+    "repair_estimate": "This scope of work outlines the necessary restoration services for water damage affecting the primary bedroom and basement. Technicians will remove wet drywall, replace baseboards and flooring, and repaint all impacted areas to return the home to pre-loss condition. All repairs will be performed in accordance with standard residential construction practices.",
+    "adjuster_notes": "On 2026-02-18, the adjuster conducted a site inspection following a loss where a water supply pipe burst suddenly when it froze during the hard freeze. Significant water damage was noted in both the primary bedroom and the basement, where standing water was still present. Immediate extraction and drying services were advised for the affected areas."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

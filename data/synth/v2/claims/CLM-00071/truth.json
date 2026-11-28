@@ -1,0 +1,182 @@
+{
+  "claim_id": "CLM-00071",
+  "scenario": "lapsed_policy",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-7516562",
+    "insured_name": "Dylan Young",
+    "property_address": "826 Carol Grove Apt. 412, Elizabethland, TX 79565",
+    "term_start": "2024-12-18",
+    "term_end": "2025-12-18",
+    "form": "HO-3",
+    "coverage_a_limit": "335000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-7516562",
+    "insured_name": "Dylan Young",
+    "property_address": "826 Carol Grove Apt. 412, Elizabethland, TX 79565",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-19",
+    "loss_description": "A pipe burst in the kitchen during the freeze and water spread fast.",
+    "affected_rooms": [
+      "kitchen"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-7516562",
+    "insured_name": "Dylan Young",
+    "property_address": "826 Carol Grove Apt. 412, Elizabethland, TX 79565",
+    "term_start": "2024-12-18",
+    "term_end": "2025-12-18",
+    "coverage_a_limit": 335000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-24954",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-18",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1397.17
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-17344",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "During the recent hard freeze, a water supply pipe in the kitchen burst suddenly when it froze. Emergency water mitigation equipment was deployed to extract clean water and dry out the damaged structural materials. This sudden loss was caused directly by the pipe that split under freezing conditions.",
+    "total_amount": 2633.34
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      260.9
+    ],
+    [
+      "Water extraction",
+      517.47
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      607.88
+    ],
+    [
+      "Air movers (6 days)",
+      929.47
+    ],
+    [
+      "Antimicrobial treatment",
+      317.62
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-03-01",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 306.0,
+        "unit_price": 3.22,
+        "amount": 985.32
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 237.0,
+        "unit_price": 3.82,
+        "amount": 905.34
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 179.0,
+        "unit_price": 3.27,
+        "amount": 585.33
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 148.0,
+        "unit_price": 6.63,
+        "amount": 981.24
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 958.63,
+        "amount": 958.63
+      }
+    ],
+    "subtotal": 4415.86,
+    "tax": 364.31,
+    "total_amount": 4780.17
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "kitchen"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "kitchen-standing_water-2",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 4780.17,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "reported_date"
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "deductible"
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Emergency plumbing response completed for a water supply pipe that burst suddenly after freezing during the hard freeze. The affected plumbing line was localized under the sink in the kitchen. Technicians replaced the damaged piping and restored main water service, fully resolving the incident after a leak duration of less than a day. The entire system was subsequently pressure-tested to verify proper operation with no additional leaks detected.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe in the kitchen burst suddenly when it froze. Emergency water mitigation equipment was deployed to extract clean water and dry out the damaged structural materials. This sudden loss was caused directly by the pipe that split under freezing conditions.",
+    "repair_estimate": "This scope of work details the required repairs for the water damage located in the kitchen. Our crew will remove wet drywall, repaint all affected wall surfaces, and replace baseboards to ensure quality. Finally, technicians will replace flooring across the impacted area to complete the restoration.",
+    "adjuster_notes": "On 2026-02-20, an inspection was conducted in the kitchen to assess the reported loss. The damage was caused when a water supply pipe burst suddenly when it froze during the hard freeze. Significant standing water was confirmed present on the floor during the site visit."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "COND-POLICY-PERIOD"
+  ]
+}

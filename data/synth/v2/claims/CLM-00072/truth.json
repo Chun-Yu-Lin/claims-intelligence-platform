@@ -1,0 +1,157 @@
+{
+  "claim_id": "CLM-00072",
+  "scenario": "lapsed_policy",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3373111",
+    "insured_name": "Jon Mitchell",
+    "property_address": "956 Scott Ferry, Lake Saraview, TX 76458",
+    "term_start": "2024-12-28",
+    "term_end": "2025-12-28",
+    "form": "HO-3",
+    "coverage_a_limit": "580000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-3373111",
+    "insured_name": "Jon Mitchell",
+    "property_address": "956 Scott Ferry, Lake Saraview, TX 76458",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-17",
+    "loss_description": "A pipe burst in the laundry room during the freeze and water spread fast.",
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3373111",
+    "insured_name": "Jon Mitchell",
+    "property_address": "956 Scott Ferry, Lake Saraview, TX 76458",
+    "term_start": "2024-12-28",
+    "term_end": "2025-12-28",
+    "coverage_a_limit": 580000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-60780",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-16",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 745.57
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-58412",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-22",
+    "cause_description": "During a recent hard freeze, a water supply pipe in the laundry room froze and burst suddenly. The resulting discharge caused extensive water damage to the surrounding walls, flooring, and structural materials. Emergency mitigation services were promptly performed to extract standing water and initiate structural drying.",
+    "total_amount": 3105.82
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      306.12
+    ],
+    [
+      "Water extraction",
+      1305.8
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      455.11
+    ],
+    [
+      "Air movers (4 days)",
+      539.5
+    ],
+    [
+      "Antimicrobial treatment",
+      499.29
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 100.0,
+        "unit_price": 5.58,
+        "amount": 558.0
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 208.0,
+        "unit_price": 1.88,
+        "amount": 391.04
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 191.0,
+        "unit_price": 2.92,
+        "amount": 557.72
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 331.0,
+        "unit_price": 1.14,
+        "amount": 377.34
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 647.63,
+        "amount": 647.63
+      }
+    ],
+    "subtotal": 2531.73,
+    "tax": 208.87,
+    "total_amount": 2740.6
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "laundry_room-standing_water-1",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "laundry_room-water_stain-2",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 2740.6,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "On emergency dispatch, technician responded to the property following a hard freeze where a water supply pipe burst suddenly in the laundry room. The leak duration was less than a day, as the main valve was shut off promptly upon discovery. Technician removed the damaged section of pipe, installed replacement fittings, pressure-tested the line, and restored clean water service.",
+    "mitigation_invoice": "During a recent hard freeze, a water supply pipe in the laundry room froze and burst suddenly. The resulting discharge caused extensive water damage to the surrounding walls, flooring, and structural materials. Emergency mitigation services were promptly performed to extract standing water and initiate structural drying.",
+    "repair_estimate": "This scope of work outlines the necessary restoration services for the water-damaged laundry room. Technicians will remove wet drywall, replace baseboards and flooring, and ensure the structure is properly prepped. To conclude the project, workers will repaint all affected wall surfaces to restore the room to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, I performed an on-site inspection of the laundry room to evaluate the reported property damage. The insured stated that a water supply pipe burst suddenly when it froze during the hard freeze. Upon arrival, I confirmed active standing water across the floor of the affected area."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "COND-POLICY-PERIOD"
+  ]
+}

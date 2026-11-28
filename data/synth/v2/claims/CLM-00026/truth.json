@@ -1,0 +1,171 @@
+{
+  "claim_id": "CLM-00026",
+  "scenario": "water_backup_endorsed",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-8272091",
+    "insured_name": "Dr. Gina Clark MD",
+    "property_address": "972 Wilson Estates, Port Chad, TX 76199",
+    "term_start": "2025-04-10",
+    "term_end": "2026-04-10",
+    "form": "HO-3",
+    "coverage_a_limit": "530000.0",
+    "deductible": "500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "25000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-8272091",
+    "insured_name": "Dr. Gina Clark MD",
+    "property_address": "972 Wilson Estates, Port Chad, TX 76199",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-18",
+    "loss_description": "Dirty water came up through the floor drain in the main bathroom.",
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-8272091",
+    "insured_name": "Dr. Gina Clark MD",
+    "property_address": "972 Wilson Estates, Port Chad, TX 76199",
+    "term_start": "2025-04-10",
+    "term_end": "2026-04-10",
+    "coverage_a_limit": 530000.0,
+    "deductible": 500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 25000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-82411",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-17",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 954.57
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-41328",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-15",
+    "end_date": "2026-02-19",
+    "cause_description": "On the date of loss, raw sewage backed up through the floor drain due to an issue originating in the municipal sewer line. This blackwater intrusion severely impacted the main bathroom, requiring immediate emergency response. Mitigation technicians performed blackwater extraction, structural drying, and antimicrobial sanitation throughout the affected space.",
+    "total_amount": 1869.0
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      288.4
+    ],
+    [
+      "Water extraction",
+      421.56
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      360.97
+    ],
+    [
+      "Air movers (4 days)",
+      524.98
+    ],
+    [
+      "Antimicrobial treatment",
+      273.09
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-24",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 69.0,
+        "unit_price": 8.7,
+        "amount": 600.3
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 381.0,
+        "unit_price": 1.43,
+        "amount": 544.83
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 47.0,
+        "unit_price": 6.53,
+        "amount": 306.91
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 361.0,
+        "unit_price": 1.46,
+        "amount": 527.06
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 544.24,
+        "amount": 544.24
+      }
+    ],
+    "subtotal": 2523.34,
+    "tax": 208.18,
+    "total_amount": 2731.52
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-sewage-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "basement-sewage-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "main_bathroom-sewage-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 2731.52,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Emergency plumbing services were performed after sewage backed up through a floor drain from the municipal sewer line into the main bathroom. The active event lasted for less than a day before technicians arrived to clear the obstruction. Plumbers successfully restored proper flow, sanitized the affected area, and verified that all fixtures were draining correctly.",
+    "mitigation_invoice": "On the date of loss, raw sewage backed up through the floor drain due to an issue originating in the municipal sewer line. This blackwater intrusion severely impacted the main bathroom, requiring immediate emergency response. Mitigation technicians performed blackwater extraction, structural drying, and antimicrobial sanitation throughout the affected space.",
+    "repair_estimate": "The scope of work encompasses necessary repairs for the main bathroom and the basement due to water damage. Technicians will carefully remove wet drywall, replace baseboards and flooring, and repaint all impacted surfaces. This comprehensive restoration will return both affected rooms to their pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, I completed the field inspection for the loss where sewage backed up through a floor drain from the municipal sewer line. The damage affects the main bathroom and the basement. During the inspection, standing water remained present in the lower level."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "END-WATER-BACKUP"
+  ]
+}

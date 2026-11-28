@@ -1,0 +1,167 @@
+{
+  "claim_id": "CLM-00049",
+  "scenario": "water_backup_unendorsed",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-7430940",
+    "insured_name": "Charles Kim",
+    "property_address": "020 Sanchez Land, North Mark, TX 76343",
+    "term_start": "2025-12-26",
+    "term_end": "2026-12-26",
+    "form": "HO-3",
+    "coverage_a_limit": "315000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-7430940",
+    "insured_name": "Charles Kim",
+    "property_address": "020 Sanchez Land, North Mark, TX 76343",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-19",
+    "loss_description": "Dirty water came up through the floor drain in the main bathroom.",
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-7430940",
+    "insured_name": "Charles Kim",
+    "property_address": "020 Sanchez Land, North Mark, TX 76343",
+    "term_start": "2025-12-26",
+    "term_end": "2026-12-26",
+    "coverage_a_limit": 315000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-21322",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-18",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 257.0
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-24777",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "Untreated sewage backed up through a floor drain into the main bathroom after a blockage occurred in the municipal sewer line. This sewer backup caused Category 3 black water contamination across the affected flooring and lower wall assemblies. Emergency mitigation technicians extracted the standing wastewater, removed non-salvageable porous building materials, and completed thorough sanitization of the space.",
+    "total_amount": 3294.78
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      323.02
+    ],
+    [
+      "Water extraction",
+      803.93
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      557.48
+    ],
+    [
+      "Air movers (6 days)",
+      1164.42
+    ],
+    [
+      "Antimicrobial treatment",
+      445.93
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-03-01",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 128.0,
+        "unit_price": 5.6,
+        "amount": 716.8
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 278.0,
+        "unit_price": 3.99,
+        "amount": 1109.22
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 208.0,
+        "unit_price": 3.52,
+        "amount": 732.16
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 372.0,
+        "unit_price": 2.69,
+        "amount": 1000.68
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1156.51,
+        "amount": 1156.51
+      }
+    ],
+    "subtotal": 4715.37,
+    "tax": 389.02,
+    "total_amount": 5104.39
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-21",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-sewage-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "main_bathroom-sewage-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "basement-sewage-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 5104.39,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call where sewage backed up through the floor drain in the main bathroom due to an issue originating from the municipal sewer line. The active discharge lasted for less than a day before the line was cleared and proper flow was restored. Inspected the system, cleared the main line obstruction, and verified that all drains are functioning properly.",
+    "mitigation_invoice": "Untreated sewage backed up through a floor drain into the main bathroom after a blockage occurred in the municipal sewer line. This sewer backup caused Category 3 black water contamination across the affected flooring and lower wall assemblies. Emergency mitigation technicians extracted the standing wastewater, removed non-salvageable porous building materials, and completed thorough sanitization of the space.",
+    "repair_estimate": "This scope of work outlines the necessary restoration repairs for the water damage sustained in the basement and the main bathroom. Technicians will remove wet drywall, replace baseboards and flooring, and repaint all impacted surfaces to return the home to pre-loss condition. All materials and labor will comply with standard residential reconstruction guidelines.",
+    "adjuster_notes": "On 2026-02-21, an inspection was performed following an incident where sewage backed up through a floor drain from the municipal sewer line. The affected areas include the main bathroom and the basement. Active standing water was present in both locations during the site visit, requiring immediate Category 3 mitigation."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

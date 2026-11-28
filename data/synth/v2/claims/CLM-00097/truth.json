@@ -1,0 +1,199 @@
+{
+  "claim_id": "CLM-00097",
+  "scenario": "wear_and_tear",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-5211151",
+    "insured_name": "Mr. Christopher Henson MD",
+    "property_address": "26357 Lopez Ramp Suite 348, North Jack, TX 78595",
+    "term_start": "2025-06-21",
+    "term_end": "2026-06-21",
+    "form": "HO-3",
+    "coverage_a_limit": "605000.0",
+    "deductible": "1000.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "5000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-5211151",
+    "insured_name": "Mr. Christopher Henson MD",
+    "property_address": "26357 Lopez Ramp Suite 348, North Jack, TX 78595",
+    "date_of_loss": "2026-02-14",
+    "reported_date": "2026-02-15",
+    "loss_description": "An old fitting gave way under the sink in the laundry room and water leaked out.",
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-5211151",
+    "insured_name": "Mr. Christopher Henson MD",
+    "property_address": "26357 Lopez Ramp Suite 348, North Jack, TX 78595",
+    "term_start": "2025-06-21",
+    "term_end": "2026-06-21",
+    "coverage_a_limit": 605000.0,
+    "deductible": 1000.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 5000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-29290",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-15",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 10,
+    "total_amount": 1210.94
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-58333",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-15",
+    "end_date": "2026-02-20",
+    "cause_description": "On-site inspection revealed that an aged pipe fitting in the laundry room failed due to normal wear and long-term use. The corroded fitting allowed water to escape, causing moisture damage to the surrounding floor and drywall. Emergency water mitigation services were rendered to extract water and dry the impacted area.",
+    "total_amount": 2981.94
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      272.39
+    ],
+    [
+      "Water extraction",
+      1121.35
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      411.52
+    ],
+    [
+      "Air movers (5 days)",
+      648.7
+    ],
+    [
+      "Antimicrobial treatment",
+      527.98
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-22",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 303.0,
+        "unit_price": 2.77,
+        "amount": 839.31
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 56.0,
+        "unit_price": 7.94,
+        "amount": 444.64
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 381.0,
+        "unit_price": 1.86,
+        "amount": 708.66
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 338.0,
+        "unit_price": 2.18,
+        "amount": 736.84
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 616.96,
+        "amount": 616.96
+      }
+    ],
+    "subtotal": 3346.41,
+    "tax": 276.08,
+    "total_amount": 3622.49
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-18",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "laundry_room-water_stain-2",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "laundry_room-water_stain-1",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3622.49,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "date_of_loss"
+    },
+    "declarations": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "invoice_number"
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to a service call in the laundry room to inspect a persistent water leak. Upon inspection, found that an old, corroded fitting had failed due to age and normal wear, releasing water continuously for approximately 10 days. Replaced the compromised fitting with a new brass pipe connection and verified that the system is fully sealed and operational.",
+    "mitigation_invoice": "On-site inspection revealed that an aged pipe fitting in the laundry room failed due to normal wear and long-term use. The corroded fitting allowed water to escape, causing moisture damage to the surrounding floor and drywall. Emergency water mitigation services were rendered to extract water and dry the impacted area.",
+    "repair_estimate": "This estimate details the scope of work required to repair the water-damaged laundry room. Contractors will remove wet drywall, replace baseboards and flooring, and repaint the affected surfaces to restore the space to its pre-loss condition. All work will be performed in accordance with standard residential restoration guidelines.",
+    "adjuster_notes": "On 2026-02-18, I inspected the laundry room following a reported water issue. The inspection revealed that an old, corroded fitting failed from age and wear over time. There was no standing water present at the time of the site visit."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "claim_id": "CLM-00098",
+  "scenario": "water_backup_endorsed",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-8452947",
+    "insured_name": "Denise Collins",
+    "property_address": "7999 Johnson Bypass Apt. 541, Soniafurt, TX 77998",
+    "term_start": "2025-09-13",
+    "term_end": "2026-09-13",
+    "form": "HO-3",
+    "coverage_a_limit": "495000.0",
+    "deductible": "500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-8452947",
+    "insured_name": "Denise Collins",
+    "property_address": "7999 Johnson Bypass Apt. 541, Soniafurt, TX 77998",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-17",
+    "loss_description": "Dirty water came up through the floor drain in the basement.",
+    "affected_rooms": [
+      "basement",
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-8452947",
+    "insured_name": "Denise Collins",
+    "property_address": "7999 Johnson Bypass Apt. 541, Soniafurt, TX 77998",
+    "term_start": "2025-09-13",
+    "term_end": "2026-09-13",
+    "coverage_a_limit": 495000.0,
+    "deductible": 500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-98489",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-16",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 847.67
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-75059",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-21",
+    "cause_description": "The cause of loss was raw sewage that backed up through the basement floor drain from the main municipal sewer line. This Category 3 water contamination affected the flooring and lower walls throughout the finished basement area. Emergency water mitigation procedures were initiated immediately to extract the water, sanitize the space, and dry out the structure.",
+    "total_amount": 3538.87
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      343.13
+    ],
+    [
+      "Water extraction",
+      1675.32
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      429.15
+    ],
+    [
+      "Air movers (4 days)",
+      788.65
+    ],
+    [
+      "Antimicrobial treatment",
+      302.62
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 255.0,
+        "unit_price": 2.67,
+        "amount": 680.85
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 80.0,
+        "unit_price": 12.31,
+        "amount": 984.8
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 307.0,
+        "unit_price": 3.31,
+        "amount": 1016.17
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 266.0,
+        "unit_price": 3.07,
+        "amount": 816.62
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 528.33,
+        "amount": 528.33
+      }
+    ],
+    "subtotal": 4026.77,
+    "tax": 332.21,
+    "total_amount": 4358.98
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-18",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement",
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-sewage-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "basement-sewage-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "basement-sewage-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 4358.98,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": true,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "tax"
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call where raw sewage backed up through the floor drain in the client's basement from the municipal sewer line. The active discharge lasted less than a day and was quickly contained upon arrival. Plumber cleared the main line obstruction, disinfected the affected floor drain area, and restored standard waste flow.",
+    "mitigation_invoice": "The cause of loss was raw sewage that backed up through the basement floor drain from the main municipal sewer line. This Category 3 water contamination affected the flooring and lower walls throughout the finished basement area. Emergency water mitigation procedures were initiated immediately to extract the water, sanitize the space, and dry out the structure.",
+    "repair_estimate": "This repair estimate outlines the scope of work to address water damage within the basement and main bathroom. Contractor services include the removal of wet drywall, replacing damaged baseboards, and installing new flooring in the impacted areas. Finally, technicians will repaint all repaired surfaces to restore the home to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-18, an inspection was conducted for a loss where sewage backed up through a floor drain from the municipal sewer line. The affected areas include the basement and the main bathroom. Active standing water was observed in the basement during the site visit."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "END-WATER-BACKUP"
+  ]
+}

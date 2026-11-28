@@ -1,0 +1,209 @@
+{
+  "claim_id": "CLM-00055",
+  "scenario": "lapsed_policy",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-1684771",
+    "insured_name": "Lauren Shelton",
+    "property_address": "902 Barnett Isle, New Stephanie, TX 79859",
+    "term_start": "2025-01-30",
+    "term_end": "2026-01-30",
+    "form": "HO-3",
+    "coverage_a_limit": "265000.0",
+    "deductible": "2500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "25000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-1684771",
+    "insured_name": "Lauren Shelton",
+    "property_address": "902 Barnett Isle, New Stephanie, TX 79859",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-20",
+    "loss_description": "A pipe burst in the main bathroom during the freeze and water spread fast.",
+    "affected_rooms": [
+      "main bathroom",
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-1684771",
+    "insured_name": "Lauren Shelton",
+    "property_address": "902 Barnett Isle, New Stephanie, TX 79859",
+    "term_start": "2025-01-30",
+    "term_end": "2026-01-30",
+    "coverage_a_limit": 265000.0,
+    "deductible": 2500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 25000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-37206",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-19",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 771.25
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-71931",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "A water supply pipe burst suddenly when it froze during the recent hard freeze. This resulted in immediate water damage originating from the main bathroom. Emergency water mitigation technicians were dispatched to extract water and begin structural drying.",
+    "total_amount": 3328.48
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      232.56
+    ],
+    [
+      "Water extraction",
+      1356.85
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      634.91
+    ],
+    [
+      "Air movers (6 days)",
+      579.47
+    ],
+    [
+      "Antimicrobial treatment",
+      524.69
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-27",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 280.0,
+        "unit_price": 2.85,
+        "amount": 798.0
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 219.0,
+        "unit_price": 2.72,
+        "amount": 595.68
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 108.0,
+        "unit_price": 5.22,
+        "amount": 563.76
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 56.0,
+        "unit_price": 8.97,
+        "amount": 502.32
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 324.6,
+        "amount": 324.6
+      }
+    ],
+    "subtotal": 2784.36,
+    "tax": 229.71,
+    "total_amount": 3014.07
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-23",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "main bathroom",
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-standing_water-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "main_bathroom-water_stain-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3014.07,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "reported_date"
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": "coverage_a_limit"
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "On-site emergency service was rendered for a water supply pipe that burst suddenly when it froze during the hard freeze. The incident occurred in the main bathroom, with active leakage lasting less than a day before the main shutoff valve was secured. Technicians isolated the line, cut out the damaged section, soldered new copper piping, and pressure-tested the system to ensure full restoration.",
+    "mitigation_invoice": "A water supply pipe burst suddenly when it froze during the recent hard freeze. This resulted in immediate water damage originating from the main bathroom. Emergency water mitigation technicians were dispatched to extract water and begin structural drying.",
+    "repair_estimate": "This scope of work covers the necessary interior repairs for the water-damage claim affecting the main bathroom and adjacent hallway. Contractors will remove wet drywall from the designated areas to prepare the structure for reconstruction. Afterwards, crews will replace baseboards and flooring, and finish by repainting the affected walls to restore the property.",
+    "adjuster_notes": "On 2026-02-23, I completed the site inspection for the reported water damage. A water supply pipe burst suddenly when it froze during the hard freeze, causing severe saturation to the main bathroom and hallway. Significant standing water was present throughout both rooms at the time of inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "COND-POLICY-PERIOD"
+  ]
+}

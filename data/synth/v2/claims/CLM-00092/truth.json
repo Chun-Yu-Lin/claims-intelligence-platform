@@ -1,0 +1,155 @@
+{
+  "claim_id": "CLM-00092",
+  "scenario": "water_backup_endorsed",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-6318713",
+    "insured_name": "Christopher Martin",
+    "property_address": "76267 Kennedy Stravenue Suite 431, Davisburgh, TX 77979",
+    "term_start": "2025-12-14",
+    "term_end": "2026-12-14",
+    "form": "HO-3",
+    "coverage_a_limit": "505000.0",
+    "deductible": "2500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "25000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-6318713",
+    "insured_name": "Christopher Martin",
+    "property_address": "76267 Kennedy Stravenue Suite 431, Davisburgh, TX 77979",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-19",
+    "loss_description": "Dirty water came up through the floor drain in the main bathroom.",
+    "affected_rooms": [
+      "main bathroom",
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-6318713",
+    "insured_name": "Christopher Martin",
+    "property_address": "76267 Kennedy Stravenue Suite 431, Davisburgh, TX 77979",
+    "term_start": "2025-12-14",
+    "term_end": "2026-12-14",
+    "coverage_a_limit": 505000.0,
+    "deductible": 2500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 25000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-70187",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-19",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 369.08
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-82946",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-19",
+    "end_date": "2026-02-23",
+    "cause_description": "Loss occurred when sewage backed up through the floor drain from the municipal sewer line into the residence. The black water discharge heavily impacted the main bathroom, requiring immediate emergency extraction and structural drying. All affected materials were sanitized and disposed of per industry protocols for Category 3 water contamination.",
+    "total_amount": 2154.67
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      213.27
+    ],
+    [
+      "Water extraction",
+      942.56
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      350.84
+    ],
+    [
+      "Air movers (4 days)",
+      495.7
+    ],
+    [
+      "Antimicrobial treatment",
+      152.3
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-24",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 338.0,
+        "unit_price": 0.99,
+        "amount": 334.62
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 305.0,
+        "unit_price": 1.73,
+        "amount": 527.65
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 116.0,
+        "unit_price": 2.41,
+        "amount": 279.56
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 290.0,
+        "unit_price": 1.39,
+        "amount": 403.1
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 516.0,
+        "amount": 516.0
+      }
+    ],
+    "subtotal": 2060.93,
+    "tax": 170.03,
+    "total_amount": 2230.96
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "main bathroom",
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-sewage-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 2230.96,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency call at the residence where wastewater backed up through the floor drain into the main bathroom due to a blockage in the municipal sewer line. Performed mechanical snaking to clear the obstruction, restored proper drainage, and verified system flow. The duration of the discharge event was less than a day prior to our arrival and containment.",
+    "mitigation_invoice": "Loss occurred when sewage backed up through the floor drain from the municipal sewer line into the residence. The black water discharge heavily impacted the main bathroom, requiring immediate emergency extraction and structural drying. All affected materials were sanitized and disposed of per industry protocols for Category 3 water contamination.",
+    "repair_estimate": "This scope of work outlines the necessary restoration services for the homeowner's water-damage claim. Repairs will take place in the main bathroom and the laundry room. The contractor will remove wet drywall, replace baseboards and flooring, and repaint the affected areas to restore them to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-22, the field adjuster inspected the property following a reported water damage loss in the main bathroom and laundry room. Sewage backed up through a floor drain from the municipal sewer line, resulting in Category 3 contamination. Standing water remained present on the flooring throughout both affected rooms at the time of inspection."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "END-WATER-BACKUP"
+  ]
+}

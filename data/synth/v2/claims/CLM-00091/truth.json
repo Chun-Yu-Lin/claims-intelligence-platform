@@ -1,0 +1,163 @@
+{
+  "claim_id": "CLM-00091",
+  "scenario": "external_flood",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-4322944",
+    "insured_name": "Dylan Lopez",
+    "property_address": "977 Matthew Trail, Sandovalmouth, TX 78509",
+    "term_start": "2025-04-04",
+    "term_end": "2026-04-04",
+    "form": "HO-3",
+    "coverage_a_limit": "460000.0",
+    "deductible": "2500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-4322944",
+    "insured_name": "Dylan Lopez",
+    "property_address": "977 Matthew Trail, Sandovalmouth, TX 78509",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-17",
+    "loss_description": "Water came into the laundry room from outside after the snow melted.",
+    "affected_rooms": [
+      "laundry room",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-4322944",
+    "insured_name": "Dylan Lopez",
+    "property_address": "977 Matthew Trail, Sandovalmouth, TX 78509",
+    "term_start": "2025-04-04",
+    "term_end": "2026-04-04",
+    "coverage_a_limit": 460000.0,
+    "deductible": 2500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-10256",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-16",
+    "cause_category": "external_flood",
+    "leak_duration_days": null,
+    "total_amount": 505.99
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-32439",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-22",
+    "cause_description": "Water damage in the laundry room resulted from heavy snowmelt runoff entering the structure from the exterior. Inspection confirmed that surface water accumulated outside and breached the home, while all interior plumbing was fine and fully functional. Mitigation services were completed to extract the water and dry the affected structural materials.",
+    "total_amount": 2315.25
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      167.02
+    ],
+    [
+      "Water extraction",
+      493.79
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      439.06
+    ],
+    [
+      "Air movers (5 days)",
+      947.84
+    ],
+    [
+      "Antimicrobial treatment",
+      267.54
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-23",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 353.0,
+        "unit_price": 2.18,
+        "amount": 769.54
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 268.0,
+        "unit_price": 1.9,
+        "amount": 509.2
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 215.0,
+        "unit_price": 2.23,
+        "amount": 479.45
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 315.0,
+        "unit_price": 1.89,
+        "amount": 595.35
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 355.32,
+        "amount": 355.32
+      }
+    ],
+    "subtotal": 2708.86,
+    "tax": 223.48,
+    "total_amount": 2932.34
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-18",
+    "observed_cause_category": "external_flood",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "laundry room",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-standing_water-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "laundry_room-standing_water-2",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 2932.34,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Conducted a thorough inspection of all supply and drain lines located in the laundry room following a water intrusion event. The investigation confirmed that the water originated from exterior snowmelt runoff and surface water entering the home from the outside. Pressure testing verified that all household systems were fully intact with no plumbing failure and no leak detected.",
+    "mitigation_invoice": "Water damage in the laundry room resulted from heavy snowmelt runoff entering the structure from the exterior. Inspection confirmed that surface water accumulated outside and breached the home, while all interior plumbing was fine and fully functional. Mitigation services were completed to extract the water and dry the affected structural materials.",
+    "repair_estimate": "This scope of work outlines the required restoration services for the water-damage claim in the basement and laundry room. Contractors will carefully remove wet drywall, replace baseboards, and install new flooring throughout the affected spaces. Finally, all newly installed materials and repaired surfaces will be repainted to return the home to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-18, I performed an inspection following a report of water damage caused by exterior surface water from snowmelt runoff. The plumbing was fine upon testing, but the intrusion impacted both the laundry room and basement. Standing water was observed in these areas during the site visit."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

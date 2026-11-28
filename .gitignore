@@ -20,7 +20,10 @@ build/
 # OS
 .DS_Store
 
-# Generated data and local object store
-data/
+# Generated data and local object store. The evaluation dataset is committed (ADR 0009).
+data/*
+!data/synth/
+data/synth/*
+!data/synth/v2/
 node_modules/
 services/review_ui/dist/

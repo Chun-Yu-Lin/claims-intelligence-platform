@@ -1,0 +1,218 @@
+{
+  "claim_id": "CLM-00004",
+  "scenario": "wear_and_tear",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-8312111",
+    "insured_name": "Mario Lewis",
+    "property_address": "260 Butler Extensions, Hobbschester, TX 77820",
+    "term_start": "2025-04-18",
+    "term_end": "2026-04-18",
+    "form": "HO-3",
+    "coverage_a_limit": "440000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-8312111",
+    "insured_name": "Mario Lewis",
+    "property_address": "260 Butler Extensions, Hobbschester, TX 77820",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-18",
+    "loss_description": "An old fitting gave way under the sink in the basement and water leaked out.",
+    "affected_rooms": [
+      "basement",
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-8312111",
+    "insured_name": "Mario Lewis",
+    "property_address": "260 Butler Extensions, Hobbschester, TX 77820",
+    "term_start": "2025-04-18",
+    "term_end": "2026-04-18",
+    "coverage_a_limit": 440000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-61158",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-17",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 9,
+    "total_amount": 360.01
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-38029",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-21",
+    "cause_description": "Water damage occurred in the basement following a plumbing failure. Upon inspection, an old, corroded pipe fitting failed due to age and long-term wear. Mitigation services were performed to extract water and thoroughly dry the affected building materials.",
+    "total_amount": 3364.13
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      172.06
+    ],
+    [
+      "Water extraction",
+      1754.67
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      439.64
+    ],
+    [
+      "Air movers (4 days)",
+      456.81
+    ],
+    [
+      "Antimicrobial treatment",
+      540.95
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-24",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 235.0,
+        "unit_price": 2.81,
+        "amount": 660.35
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 257.0,
+        "unit_price": 3.39,
+        "amount": 871.23
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 237.0,
+        "unit_price": 2.93,
+        "amount": 694.41
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 153.0,
+        "unit_price": 7.96,
+        "amount": 1217.88
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1180.45,
+        "amount": 1180.45
+      }
+    ],
+    "subtotal": 4624.32,
+    "tax": 381.51,
+    "total_amount": 5005.83
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "basement",
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "hallway-water_stain-2",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "basement-water_stain-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "hallway-water_stain-1",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 5005.83,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": true,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": "invoice_number"
+    },
+    "repair_estimate": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Upon arrival, inspected the plumbing system in the basement and identified a leak originating from an old pipe fitting that failed due to age and wear. The corroded component had been weeping continuously for approximately 9 days prior to shutoff. Removed the degraded connection, installed new code-compliant piping, and pressure-tested the line to verify proper function.",
+    "mitigation_invoice": "Water damage occurred in the basement following a plumbing failure. Upon inspection, an old, corroded pipe fitting failed due to age and long-term wear. Mitigation services were performed to extract water and thoroughly dry the affected building materials.",
+    "repair_estimate": "This scope of work details the restoration services required for the affected basement and hallway following recent water damage. Contractors will remove wet drywall, repaint all impacted surfaces, and replace baseboards and flooring to ensure complete restoration. All work performed in the basement and hallway will adhere to standard residential construction guidelines.",
+    "adjuster_notes": "On 2026-02-22, an inspection was conducted regarding water damage affecting the basement and hallway. The damage occurred when an old, corroded fitting failed from age and wear. There was no standing water present at the time of the inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

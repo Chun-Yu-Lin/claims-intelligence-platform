@@ -1,0 +1,202 @@
+{
+  "claim_id": "CLM-00025",
+  "scenario": "burst_pipe",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-6768411",
+    "insured_name": "Laurie Butler",
+    "property_address": "42624 Galloway Estate Apt. 373, North Zacharyburgh, TX 75759",
+    "term_start": "2025-04-13",
+    "term_end": "2026-04-13",
+    "form": "HO-3",
+    "coverage_a_limit": "200000.0",
+    "deductible": "1000.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "25000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-6768411",
+    "insured_name": "Laurie Butler",
+    "property_address": "42624 Galloway Estate Apt. 373, North Zacharyburgh, TX 75759",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-17",
+    "loss_description": "A pipe burst in the laundry room during the freeze and water spread fast.",
+    "affected_rooms": [
+      "laundry room",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-6768411",
+    "insured_name": "Laurie Butler",
+    "property_address": "42624 Galloway Estate Apt. 373, North Zacharyburgh, TX 75759",
+    "term_start": "2025-04-13",
+    "term_end": "2026-04-13",
+    "coverage_a_limit": 200000.0,
+    "deductible": 1000.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 25000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-97114",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-17",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1181.92
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-83798",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-23",
+    "cause_description": "During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging water into the laundry room. This sudden discharge caused moisture damage to surrounding drywall and flooring in the area. Water mitigation technicians extracted the water and set up drying equipment to stabilize the affected structural components.",
+    "total_amount": 3112.72
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      342.4
+    ],
+    [
+      "Water extraction",
+      1265.61
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      432.28
+    ],
+    [
+      "Air movers (6 days)",
+      889.02
+    ],
+    [
+      "Antimicrobial treatment",
+      183.41
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 348.0,
+        "unit_price": 2.23,
+        "amount": 776.04
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 237.0,
+        "unit_price": 2.04,
+        "amount": 483.48
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 228.0,
+        "unit_price": 4.44,
+        "amount": 1012.32
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 98.0,
+        "unit_price": 7.53,
+        "amount": 737.94
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 844.0,
+        "amount": 844.0
+      }
+    ],
+    "subtotal": 3853.78,
+    "tax": 317.94,
+    "total_amount": 4171.72
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-18",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "laundry room",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-water_stain-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "basement-water_stain-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 4171.72,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "invoice_number"
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": true,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call regarding a water supply pipe that burst suddenly when it froze during the hard freeze. Upon arrival at the laundry room, technicians isolated the main valve and replaced the damaged section of pipe. The active leak duration was less than a day before containment and repair were completed. The piping system was subsequently pressure tested to ensure proper operation without further leaks.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging water into the laundry room. This sudden discharge caused moisture damage to surrounding drywall and flooring in the area. Water mitigation technicians extracted the water and set up drying equipment to stabilize the affected structural components.",
+    "repair_estimate": "This scope of work outlines the required restoration services for the water-damaged basement and laundry room. Contractors will remove wet drywall, replace baseboards and flooring, and repaint all affected surfaces. All work will be performed efficiently to restore the impacted areas to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-18, I conducted an inspection of the property where a water supply pipe burst suddenly when it froze during the hard freeze. The resulting water damage was localized to the laundry room and basement. There was no standing water present at the time of the inspection."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}
