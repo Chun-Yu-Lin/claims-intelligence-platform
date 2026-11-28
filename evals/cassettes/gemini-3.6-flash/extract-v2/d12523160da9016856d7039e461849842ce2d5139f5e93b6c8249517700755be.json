@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-48387\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-15\",\"end_date\":\"2026-02-19\",\"cause_description\":\"Extraneous water intrusion occurred when surface water from exterior snowmelt runoff entered the structure from outside. The resulting water damage was confined to the laundry room. A thorough inspection confirmed that all plumbing systems were fully intact and were not the source of the loss.\",\"total_amount\":2354.16}",
+  "input_tokens": 724,
+  "output_tokens": 527,
+  "latency_ms": 3867
+}

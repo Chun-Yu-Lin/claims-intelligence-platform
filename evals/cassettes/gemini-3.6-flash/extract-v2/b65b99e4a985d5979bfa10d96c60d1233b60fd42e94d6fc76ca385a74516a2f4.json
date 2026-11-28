@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-99213\",\"vendor_name\":\"Hill Country Plumbing\",\"service_date\":\"2026-02-16\",\"cause_category\":\"sewer_backup\",\"leak_duration_days\":0,\"total_amount\":945.07}",
+  "input_tokens": 824,
+  "output_tokens": 588,
+  "latency_ms": 4696
+}

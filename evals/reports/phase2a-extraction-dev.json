@@ -1,0 +1,275 @@
+{
+  "n_claims": 50,
+  "critical": {
+    "clean": {
+      "n": 635,
+      "accuracy": 0.9921
+    },
+    "messy": {
+      "n": 359,
+      "accuracy": 0.9916
+    },
+    "all": {
+      "n": 994,
+      "accuracy": 0.992
+    }
+  },
+  "by_field": {
+    "declarations.coverage_a_limit": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "declarations.deductible": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "declarations.policy_number": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "declarations.term_end": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "declarations.term_start": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "declarations.water_backup_sublimit": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "fnol.date_of_loss": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "fnol.policy_number": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "fnol.reported_date": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "mitigation_invoice.start_date": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "mitigation_invoice.total_amount": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "photo.standing_water": {
+      "n": 94,
+      "accuracy": 0.9255
+    },
+    "plumber_invoice.cause_category": {
+      "n": 50,
+      "accuracy": 0.98
+    },
+    "plumber_invoice.leak_duration_days": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "plumber_invoice.service_date": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "plumber_invoice.total_amount": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "repair_estimate.subtotal": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "repair_estimate.tax": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "repair_estimate.total_amount": {
+      "n": 50,
+      "accuracy": 1.0
+    }
+  },
+  "by_doc_type": {
+    "declarations": {
+      "n": 300,
+      "accuracy": 1.0
+    },
+    "fnol": {
+      "n": 150,
+      "accuracy": 1.0
+    },
+    "mitigation_invoice": {
+      "n": 100,
+      "accuracy": 1.0
+    },
+    "photo": {
+      "n": 94,
+      "accuracy": 0.9255
+    },
+    "plumber_invoice": {
+      "n": 200,
+      "accuracy": 0.995
+    },
+    "repair_estimate": {
+      "n": 150,
+      "accuracy": 1.0
+    }
+  },
+  "by_mess": {
+    "format_variation": {
+      "n": 174,
+      "accuracy": 0.9943
+    },
+    "missing_field": {
+      "n": 61,
+      "accuracy": 1.0
+    },
+    "none": {
+      "n": 758,
+      "accuracy": 0.9908
+    },
+    "scan": {
+      "n": 85,
+      "accuracy": 0.9882
+    }
+  },
+  "by_scenario": {
+    "burst_pipe": {
+      "n": 297,
+      "accuracy": 0.9899
+    },
+    "external_flood": {
+      "n": 97,
+      "accuracy": 1.0
+    },
+    "inflated_estimate": {
+      "n": 138,
+      "accuracy": 0.9855
+    },
+    "lapsed_policy": {
+      "n": 99,
+      "accuracy": 1.0
+    },
+    "long_term_seepage": {
+      "n": 120,
+      "accuracy": 1.0
+    },
+    "water_backup_endorsed": {
+      "n": 100,
+      "accuracy": 1.0
+    },
+    "water_backup_unendorsed": {
+      "n": 41,
+      "accuracy": 1.0
+    },
+    "wear_and_tear": {
+      "n": 102,
+      "accuracy": 0.9706
+    }
+  },
+  "checks": {
+    "rule.dates_in_order": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "tn": 44
+    },
+    "rule.estimate_arithmetic": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 49
+    },
+    "rule.estimate_supported": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "tn": 43
+    },
+    "rule.loss_within_policy_term": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 45
+    },
+    "rule.photos_match_fnol": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 50
+    },
+    "rule.policy_number_consistent": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 50
+    }
+  },
+  "check_flags_by_scenario": {
+    "rule.dates_in_order": {
+      "burst_pipe": 0.0667,
+      "external_flood": 0.0,
+      "inflated_estimate": 0.1429,
+      "lapsed_policy": 0.4,
+      "long_term_seepage": 0.3333,
+      "water_backup_endorsed": 0.0,
+      "water_backup_unendorsed": 0.0,
+      "wear_and_tear": 0.0
+    },
+    "rule.estimate_arithmetic": {
+      "burst_pipe": 0.0,
+      "external_flood": 0.0,
+      "inflated_estimate": 0.0,
+      "lapsed_policy": 0.0,
+      "long_term_seepage": 0.0,
+      "water_backup_endorsed": 0.2,
+      "water_backup_unendorsed": 0.0,
+      "wear_and_tear": 0.0
+    },
+    "rule.estimate_supported": {
+      "burst_pipe": 0.0,
+      "external_flood": 0.0,
+      "inflated_estimate": 1.0,
+      "lapsed_policy": 0.0,
+      "long_term_seepage": 0.0,
+      "water_backup_endorsed": 0.0,
+      "water_backup_unendorsed": 0.0,
+      "wear_and_tear": 0.0
+    },
+    "rule.loss_within_policy_term": {
+      "burst_pipe": 0.0,
+      "external_flood": 0.0,
+      "inflated_estimate": 0.0,
+      "lapsed_policy": 1.0,
+      "long_term_seepage": 0.0,
+      "water_backup_endorsed": 0.0,
+      "water_backup_unendorsed": 0.0,
+      "wear_and_tear": 0.0
+    },
+    "rule.photos_match_fnol": {
+      "burst_pipe": 0.0,
+      "external_flood": 0.0,
+      "inflated_estimate": 0.0,
+      "lapsed_policy": 0.0,
+      "long_term_seepage": 0.0,
+      "water_backup_endorsed": 0.0,
+      "water_backup_unendorsed": 0.0,
+      "wear_and_tear": 0.0
+    },
+    "rule.policy_number_consistent": {
+      "burst_pipe": 0.0,
+      "external_flood": 0.0,
+      "inflated_estimate": 0.0,
+      "lapsed_policy": 0.0,
+      "long_term_seepage": 0.0,
+      "water_backup_endorsed": 0.0,
+      "water_backup_unendorsed": 0.0,
+      "wear_and_tear": 0.0
+    }
+  },
+  "cost_per_claim_usd": 0.0711,
+  "latency_ms_per_claim": 118144
+}

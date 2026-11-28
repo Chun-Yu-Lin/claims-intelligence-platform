@@ -18,12 +18,14 @@ class GeminiLLMClient:
 
     def generate_json(self, request: LLMRequest) -> LLMResponse:
         start = time.perf_counter()
+        contents: list = [request.prompt]
+        if request.document:  # text-only requests (e.g. narrative writing) send no document
+            contents.insert(
+                0, types.Part.from_bytes(data=request.document, mime_type=request.mime_type)
+            )
         response = self._client.models.generate_content(
             model=request.model,
-            contents=[
-                types.Part.from_bytes(data=request.document, mime_type=request.mime_type),
-                request.prompt,
-            ],
+            contents=contents,
             config=types.GenerateContentConfig(
                 temperature=request.temperature,
                 response_mime_type="application/json",

@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-47654\",\"vendor_name\":\"Pecan Street Restoration\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-20\",\"cause_description\":\"Raw sewage backed up through the floor drain in the main bathroom due to an issue with the municipal sewer line. The resulting blackwater contamination required immediate emergency water mitigation, extraction, and sanitization services to prevent secondary structural damage. All affected porous materials were removed and the area was thoroughly disinfected according to IICRC S500 standards.\",\"total_amount\":2667.01}",
+  "input_tokens": 724,
+  "output_tokens": 734,
+  "latency_ms": 5264
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"room\": \"primary bedroom\",\n  \"damage_type\": \"mold\",\n  \"standing_water\": false\n}",
+  "input_tokens": 1199,
+  "output_tokens": 414,
+  "latency_ms": 4588
+}

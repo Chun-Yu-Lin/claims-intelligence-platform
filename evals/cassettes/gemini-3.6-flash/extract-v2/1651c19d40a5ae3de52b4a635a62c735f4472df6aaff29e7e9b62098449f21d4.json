@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6975651\",\"insured_name\":\"Shelly Russell\",\"property_address\":\"53170 Nicholas Prairie Suite 147, New David, TX 77468\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"A pipe burst in the basement during the freeze and water spread fast.\",\"affected_rooms\":[\"basement\",\"primary bedroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 785,
+  "latency_ms": 5364
+}

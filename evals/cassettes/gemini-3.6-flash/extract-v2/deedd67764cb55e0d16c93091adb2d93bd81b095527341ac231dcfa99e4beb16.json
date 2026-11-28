@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"room\": \"main bathroom\",\n  \"damage_type\": \"sewage\",\n  \"standing_water\": true\n}",
+  "input_tokens": 1199,
+  "output_tokens": 318,
+  "latency_ms": 4045
+}

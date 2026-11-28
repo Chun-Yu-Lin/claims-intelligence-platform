@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-1684771\",\"insured_name\":\"Lauren Shelton\",\"property_address\":\"902 Barnett Isle, New Stephanie, TX 79859\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":null,\"loss_description\":\"A pipe burst in the main bathroom during the freeze and water spread fast.\",\"affected_rooms\":[\"main bathroom\",\"hallway\"]}",
+  "input_tokens": 724,
+  "output_tokens": 572,
+  "latency_ms": 3998
+}

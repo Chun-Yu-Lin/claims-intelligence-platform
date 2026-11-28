@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-81195\",\"vendor_name\":\"Lone Oak Plumbing & Drain\",\"service_date\":\"2026-02-15\",\"cause_category\":\"sewer_backup\",\"leak_duration_days\":0,\"total_amount\":828.97}",
+  "input_tokens": 824,
+  "output_tokens": 710,
+  "latency_ms": 4784
+}

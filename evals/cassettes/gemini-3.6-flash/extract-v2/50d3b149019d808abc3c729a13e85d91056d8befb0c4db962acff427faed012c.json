@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4206484\",\"insured_name\":\"Michelle Hansen\",\"property_address\":\"9661 Pamela Light Apt. 850, New John, TX 79069\",\"term_start\":\"2025-11-19\",\"term_end\":\"2026-11-19\",\"coverage_a_limit\":400000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 639,
+  "latency_ms": 5095
+}

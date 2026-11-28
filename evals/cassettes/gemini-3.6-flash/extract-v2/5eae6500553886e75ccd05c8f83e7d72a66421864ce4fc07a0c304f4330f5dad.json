@@ -1,0 +1,6 @@
+{
+  "text": "{\"inspection_date\":\"2026-02-17\",\"observed_cause_category\":\"gradual_seepage\",\"standing_water_observed\":false,\"affected_rooms\":[\"hallway\",\"primary bedroom\"]}",
+  "input_tokens": 841,
+  "output_tokens": 378,
+  "latency_ms": 3702
+}

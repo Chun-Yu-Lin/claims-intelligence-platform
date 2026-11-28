@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8173453\",\"insured_name\":\"Jennifer Wood\",\"property_address\":\"621 Ashley Walk Suite 342, East Crystalchester, TX 78953\",\"term_start\":\"2026-01-10\",\"term_end\":\"2027-01-10\",\"coverage_a_limit\":350000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 790,
+  "latency_ms": 5628
+}

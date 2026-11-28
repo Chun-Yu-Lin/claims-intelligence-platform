@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-10226\",\"vendor_name\":\"Pecan Street Restoration\",\"start_date\":\"2026-02-15\",\"end_date\":\"2026-02-18\",\"cause_description\":\"The primary cause of loss was surface water entering the home from the outside due to snowmelt runoff, affecting the main hallway. All interior plumbing lines were inspected and found to be fine and fully operational. Water mitigation procedures were immediately initiated to stabilize the structure and dry out the hallway.\",\"total_amount\":1879.74}",
+  "input_tokens": 724,
+  "output_tokens": 494,
+  "latency_ms": 4024
+}

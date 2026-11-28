@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7881455\",\"insured_name\":\"Evan Nelson\",\"property_address\":\"342 Robbins Shoals Suite 600, Lake Danamouth, TX 77129\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"A pipe burst in the primary bedroom during the freeze and water spread fast.\",\"affected_rooms\":[\"primary bedroom\",\"main bathroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 705,
+  "latency_ms": 4770
+}

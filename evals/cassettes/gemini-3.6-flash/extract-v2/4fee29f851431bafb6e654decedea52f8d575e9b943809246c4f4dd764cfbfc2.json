@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-98959\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-18\",\"end_date\":\"2026-02-24\",\"cause_description\":\"During the recent hard freeze, a water supply pipe froze and burst suddenly inside the property. The resulting water discharge affected the basement, causing damage to structural materials and contents. Emergency water mitigation equipment was installed promptly to stabilize the environment and prevent secondary damage.\",\"total_amount\":3522.13}",
+  "input_tokens": 724,
+  "output_tokens": 594,
+  "latency_ms": 4754
+}

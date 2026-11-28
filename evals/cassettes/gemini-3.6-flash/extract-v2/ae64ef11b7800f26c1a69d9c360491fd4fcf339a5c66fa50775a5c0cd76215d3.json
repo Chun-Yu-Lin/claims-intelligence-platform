@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2790874\",\"insured_name\":\"Erika Acosta\",\"property_address\":\"604 Michael Plains, Stephanieton, TX 79486\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"A pipe burst in the primary bedroom during the freeze and water spread fast.\",\"affected_rooms\":[\"primary bedroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 680,
+  "latency_ms": 4873
+}

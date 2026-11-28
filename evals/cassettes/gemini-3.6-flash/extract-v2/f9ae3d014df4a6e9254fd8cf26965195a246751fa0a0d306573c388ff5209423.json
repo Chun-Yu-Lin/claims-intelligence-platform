@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-75330\",\"vendor_name\":\"Dry Creek Restoration\",\"start_date\":\"2026-02-19\",\"end_date\":\"2026-02-22\",\"cause_description\":\"The cause of loss was determined to be raw sewage that backed up from the municipal sewer line through a floor drain. This overflow resulted in Category 3 water contamination throughout the basement. Emergency water extraction, structural drying, and decontamination procedures were initiated to mitigate further property damage.\",\"total_amount\":2405.63}",
+  "input_tokens": 724,
+  "output_tokens": 824,
+  "latency_ms": 5304
+}

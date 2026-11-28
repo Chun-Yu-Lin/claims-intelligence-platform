@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-80466\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-20\",\"end_date\":\"2026-02-25\",\"cause_description\":\"On the date of loss, sewage backed up through the main floor drain due to a failure in the municipal sewer line. The resulting black water contaminated the basement, requiring specialized extraction and sanitization protocols. Emergency mitigation services were executed immediately to prevent further structural damage.\",\"total_amount\":2361.81}",
+  "input_tokens": 724,
+  "output_tokens": 594,
+  "latency_ms": 4381
+}

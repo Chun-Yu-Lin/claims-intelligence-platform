@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\": \"HO3-7683265\", \"insured_name\": \"Dana Howard\", \"property_address\": \"07003 Andrea Forks Apt. 012, Brucemouth, TX 79593\", \"term_start\": \"2025-11-30\", \"term_end\": \"2026-11-30\", \"coverage_a_limit\": 240000, \"deductible\": 500, \"endorsements\": [\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"], \"water_backup_sublimit\": 5000}",
+  "input_tokens": 754,
+  "output_tokens": 621,
+  "latency_ms": 4587
+}

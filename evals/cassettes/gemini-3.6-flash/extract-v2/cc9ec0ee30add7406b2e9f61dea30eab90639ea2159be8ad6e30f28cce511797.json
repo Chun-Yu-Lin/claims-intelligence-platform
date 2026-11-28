@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9638331\",\"insured_name\":\"William Wilkinson\",\"property_address\":\"844 Matthews Extensions Suite 839, New Eric, TX 76239\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-16\",\"loss_description\":\"A pipe burst in the laundry room during the freeze and water spread fast.\",\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 724,
+  "output_tokens": 564,
+  "latency_ms": 3428
+}

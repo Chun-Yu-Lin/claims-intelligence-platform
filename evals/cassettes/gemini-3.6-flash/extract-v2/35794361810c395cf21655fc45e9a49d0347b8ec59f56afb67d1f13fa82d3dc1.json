@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3371505\",\"insured_name\":\"April Neal\",\"property_address\":\"88424 Bianca Freeway, South Gary, TX 75653\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"A pipe burst in the laundry room during the freeze and water spread fast.\",\"affected_rooms\":[\"laundry room\",\"primary bedroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 535,
+  "latency_ms": 4209
+}

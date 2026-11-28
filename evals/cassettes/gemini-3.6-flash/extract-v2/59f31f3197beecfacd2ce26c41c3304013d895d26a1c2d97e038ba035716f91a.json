@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4206484\",\"insured_name\":\"Michelle Hansen\",\"property_address\":\"9661 Pamela Light Apt. 850, New John, TX 79069\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-16\",\"loss_description\":\"Noticed a warped floor and musty smell in the hallway; water under cabinet.\",\"affected_rooms\":[\"hallway\",\"primary bedroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 733,
+  "latency_ms": 6119
+}

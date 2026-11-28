@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-75059\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-21\",\"cause_description\":\"The cause of loss was raw sewage that backed up through the basement floor drain from the main municipal sewer line. This Category 3 water contamination affected the flooring and lower walls throughout the finished basement area. Emergency water mitigation procedures were initiated immediately to extract the water, sanitize the space, and dry out the structure.\",\"total_amount\":3538.87}",
+  "input_tokens": 724,
+  "output_tokens": 521,
+  "latency_ms": 4203
+}

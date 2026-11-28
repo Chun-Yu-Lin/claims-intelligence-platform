@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>{{ css }}</style></head>
+<body>
+<header><h1>{{ t.estimate_vendor }}</h1><h2>Repair Estimate</h2></header>
+<table class="kv">
+  {% if d.estimate_date is not none %}<tr><th>Estimate date</th><td>{{ d.estimate_date | date(s) }}</td></tr>{% endif %}
+  <tr><th>Owner</th><td>{{ t.policy.insured_name }}</td></tr>
+  <tr><th>Property</th><td>{{ t.policy.property_address }}</td></tr>
+  <tr><th>Insurer reference</th><td>{{ t.claim_id }}</td></tr>
+</table>
+<h3>Scope of work</h3>
+<p>{{ narrative }}</p>
+<table class="grid">
+  <tr><th>Description</th><th>Qty</th><th>Unit price</th><th>Amount</th></tr>
+  {% for item in d.line_items %}
+  <tr><td>{{ item.description }}</td><td>{{ "%g" | format(item.quantity) }}</td><td>{{ item.unit_price | money(s) }}</td><td>{{ item.amount | money(s) }}</td></tr>
+  {% endfor %}
+  <tr><td colspan="3">Subtotal</td><td>{{ d.subtotal | money(s) }}</td></tr>
+  {% if d.tax is not none %}<tr><td colspan="3">Sales tax (8.25%)</td><td>{{ d.tax | money(s) }}</td></tr>{% endif %}
+  <tr class="total"><td colspan="3">Total</td><td>{{ d.total_amount | money(s) }}</td></tr>
+</table>
+</body></html>

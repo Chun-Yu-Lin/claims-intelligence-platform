@@ -1,0 +1,6 @@
+{
+  "text": "{\"estimate_date\":\"2026-02-26\",\"line_items\":[{\"description\":\"Remove and replace drywall (SF)\",\"quantity\":313,\"unit_price\":1.16,\"amount\":363.08},{\"description\":\"Paint walls and ceiling (SF)\",\"quantity\":66,\"unit_price\":12.26,\"amount\":809.16},{\"description\":\"Replace baseboard (LF)\",\"quantity\":134,\"unit_price\":3.77,\"amount\":505.18},{\"description\":\"Replace flooring (SF)\",\"quantity\":113,\"unit_price\":7.32,\"amount\":827.16},{\"description\":\"Debris removal and haul-off (EA)\",\"quantity\":1,\"unit_price\":627.06,\"amount\":627.06}],\"subtotal\":3131.64,\"tax\":258.36,\"total_amount\":3390.0}",
+  "input_tokens": 725,
+  "output_tokens": 548,
+  "latency_ms": 3704
+}

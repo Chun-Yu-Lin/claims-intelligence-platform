@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9503202\",\"insured_name\":\"Gary Mathis\",\"property_address\":\"3092 Roger Viaduct Suite 748, East Peter, TX 76081\",\"term_start\":\"2025-07-09\",\"term_end\":\"2026-07-09\",\"coverage_a_limit\":295000,\"deductible\":2500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":5000}",
+  "input_tokens": 754,
+  "output_tokens": 952,
+  "latency_ms": 7371
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-68781\",\"vendor_name\":\"Pecan Street Restoration\",\"start_date\":null,\"end_date\":\"2026-02-21\",\"cause_description\":\"Category 3 water backed up through the floor drain in the laundry room due to a blockage in the municipal sewer line. The sewage affected the structural materials and surrounding contents in the space. Emergency mitigation services were performed to extract the standing waste and sanitize the property.\",\"total_amount\":1855.78}",
+  "input_tokens": 724,
+  "output_tokens": 936,
+  "latency_ms": 6570
+}

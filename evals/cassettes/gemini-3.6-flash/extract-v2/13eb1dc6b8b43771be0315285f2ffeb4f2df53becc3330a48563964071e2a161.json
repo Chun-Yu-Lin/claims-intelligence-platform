@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"inspection_date\": \"2026-02-21\",\n  \"observed_cause_category\": \"sewer_backup\",\n  \"standing_water_observed\": true,\n  \"affected_rooms\": [\n    \"main bathroom\",\n    \"basement\"\n  ]\n}",
+  "input_tokens": 841,
+  "output_tokens": 409,
+  "latency_ms": 3481
+}

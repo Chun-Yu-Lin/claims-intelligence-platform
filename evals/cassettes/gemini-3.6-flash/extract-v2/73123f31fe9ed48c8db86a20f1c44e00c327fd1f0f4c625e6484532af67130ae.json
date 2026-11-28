@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3371505\",\"insured_name\":\"April Neal\",\"property_address\":\"88424 Bianca Freeway, South Gary, TX 75653\",\"term_start\":\"2025-04-25\",\"term_end\":\"2026-04-25\",\"coverage_a_limit\":265000,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 495,
+  "latency_ms": 4361
+}

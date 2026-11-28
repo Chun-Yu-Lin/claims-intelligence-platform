@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-5218109\",\n  \"insured_name\": \"Eileen Garcia\",\n  \"property_address\": \"0591 Ashley Points Suite 255, Chanmouth, TX 78810\",\n  \"date_of_loss\": \"2026-02-15\",\n  \"reported_date\": \"2026-02-17\",\n  \"loss_description\": \"A pipe burst in the laundry room during the freeze and water spread fast.\",\n  \"affected_rooms\": [\n    \"laundry room\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 554,
+  "latency_ms": 4454
+}

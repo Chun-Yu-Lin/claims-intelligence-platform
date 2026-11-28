@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4594430\",\"insured_name\":\"Jamie Morgan\",\"property_address\":\"228 Candace Locks, Stephensberg, TX 77827\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"A pipe burst in the primary bedroom during the freeze and water spread fast.\",\"affected_rooms\":[\"primary bedroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 521,
+  "latency_ms": 3660
+}

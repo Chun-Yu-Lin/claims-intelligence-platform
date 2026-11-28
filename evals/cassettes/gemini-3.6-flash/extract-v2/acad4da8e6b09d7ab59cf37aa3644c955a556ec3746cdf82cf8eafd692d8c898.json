@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7071997\",\"insured_name\":\"Carla Walton\",\"property_address\":\"7533 Michael Underpass Apt. 241, Heatherburgh, TX 78029\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-20\",\"loss_description\":\"An old fitting gave way under the sink in the hallway and water leaked out.\",\"affected_rooms\":[\"hallway\"]}",
+  "input_tokens": 724,
+  "output_tokens": 517,
+  "latency_ms": 5009
+}

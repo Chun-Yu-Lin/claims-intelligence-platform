@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3190587\",\"insured_name\":\"Mason Baker\",\"property_address\":\"7306 Burnett Port, Saundersstad, TX 77969\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"Dirty water came up through the floor drain in the laundry room.\",\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 724,
+  "output_tokens": 711,
+  "latency_ms": 5970
+}

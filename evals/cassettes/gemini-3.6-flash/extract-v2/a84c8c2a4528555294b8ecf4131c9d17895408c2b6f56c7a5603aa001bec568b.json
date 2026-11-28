@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"MIT-32439\",\n  \"vendor_name\": \"Dry Creek Restoration\",\n  \"start_date\": \"2026-02-17\",\n  \"end_date\": \"2026-02-22\",\n  \"cause_description\": \"Water damage in the laundry room resulted from heavy snowmelt runoff entering the structure from the exterior. Inspection confirmed that surface water accumulated outside and breached the home, while all interior plumbing was fine and fully functional. Mitigation services were completed to extract the water and dry the affected structural materials.\",\n  \"total_amount\": 2315.25\n}",
+  "input_tokens": 724,
+  "output_tokens": 601,
+  "latency_ms": 4214
+}

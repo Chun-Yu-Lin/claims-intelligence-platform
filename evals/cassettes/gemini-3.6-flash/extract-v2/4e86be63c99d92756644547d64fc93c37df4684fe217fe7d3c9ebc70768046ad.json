@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7356362\",\"insured_name\":\"Henry Powers\",\"property_address\":\"868 Kimberly Knoll, Lake April, TX 75865\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":null,\"loss_description\":\"A pipe burst in the primary bedroom during the freeze and water spread fast.\",\"affected_rooms\":[\"primary bedroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 770,
+  "latency_ms": 5413
+}

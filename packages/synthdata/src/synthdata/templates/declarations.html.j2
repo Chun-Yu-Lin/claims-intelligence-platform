@@ -3,19 +3,22 @@
 <body>
 <header><h1>Lone Star Mutual Insurance</h1><h2>Homeowners Policy Declarations - Form HO-3</h2></header>
 <table class="kv">
-  <tr><th>Policy number</th><td>{{ d.policy_number }}</td></tr>
+  <tr><th>Policy number</th><td>{{ d.policy_number | policy(s) }}</td></tr>
   <tr><th>Named insured</th><td>{{ d.insured_name }}</td></tr>
   <tr><th>Residence premises</th><td>{{ d.property_address }}</td></tr>
-  <tr><th>Policy period</th><td>{{ d.term_start | us_date }} to {{ d.term_end | us_date }}, 12:01 a.m. standard time</td></tr>
+  <tr><th>Policy period</th><td>{{ d.term_start | date(s) }} to {{ d.term_end | date(s) }}, 12:01 a.m. standard time</td></tr>
 </table>
+{% if d.coverage_a_limit is not none %}
 <h3>Section I coverages</h3>
 <table class="grid">
   <tr><th>Coverage</th><th>Limit of liability</th></tr>
-  <tr><td>A - Dwelling</td><td>{{ d.coverage_a_limit | money }}</td></tr>
-  <tr><td>B - Other structures</td><td>{{ (d.coverage_a_limit * 0.10) | money }}</td></tr>
-  <tr><td>C - Personal property</td><td>{{ (d.coverage_a_limit * 0.50) | money }}</td></tr>
-  <tr><td>D - Loss of use</td><td>{{ (d.coverage_a_limit * 0.20) | money }}</td></tr>
+  <tr><td>A - Dwelling</td><td>{{ d.coverage_a_limit | money(s) }}</td></tr>
+  <tr><td>B - Other structures</td><td>{{ (d.coverage_a_limit * 0.10) | money(s) }}</td></tr>
+  <tr><td>C - Personal property</td><td>{{ (d.coverage_a_limit * 0.50) | money(s) }}</td></tr>
+  <tr><td>D - Loss of use</td><td>{{ (d.coverage_a_limit * 0.20) | money(s) }}</td></tr>
 </table>
-<p><strong>Deductible (all perils):</strong> {{ d.deductible | money }}</p>
+{% endif %}
+{% if d.deductible is not none %}<p><strong>Deductible (all perils):</strong> {{ d.deductible | money(s) }}</p>{% endif %}
 <p><strong>Endorsements:</strong> {% if d.endorsements %}{{ d.endorsements | join(", ") }}{% else %}None{% endif %}</p>
+{% if d.water_backup_sublimit is not none %}<p><strong>Water back-up sublimit:</strong> {{ d.water_backup_sublimit | money(s) }}</p>{% endif %}
 </body></html>

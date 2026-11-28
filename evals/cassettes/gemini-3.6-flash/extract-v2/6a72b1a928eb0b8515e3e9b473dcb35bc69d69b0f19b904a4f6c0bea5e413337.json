@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3206176\",\"insured_name\":\"Megan Garcia\",\"property_address\":\"422 Jennifer Landing Apt. 506, East Dennismouth, TX 78305\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-14\",\"loss_description\":\"A pipe burst in the laundry room during the freeze and water spread fast.\",\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 724,
+  "output_tokens": 570,
+  "latency_ms": 4909
+}

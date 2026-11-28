@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-1422207\",\"insured_name\":\"Richard Martin\",\"property_address\":\"76413 Alexandra Points, Evansmouth, TX 79476\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the hallway during the freeze and water spread fast.\",\"affected_rooms\":[\"hallway\",\"main bathroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 888,
+  "latency_ms": 5928
+}

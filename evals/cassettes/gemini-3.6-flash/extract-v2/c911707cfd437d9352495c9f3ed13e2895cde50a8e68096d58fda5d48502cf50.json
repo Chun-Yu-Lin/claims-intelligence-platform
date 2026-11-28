@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8146187\",\"insured_name\":\"Alan Wilson\",\"property_address\":\"25863 Thompson Hill Apt. 786, South Danielview, TX 77186\",\"term_start\":\"2025-05-17\",\"term_end\":\"2026-05-17\",\"coverage_a_limit\":395000.0,\"deductible\":500.0,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":25000.0}",
+  "input_tokens": 754,
+  "output_tokens": 682,
+  "latency_ms": 4147
+}

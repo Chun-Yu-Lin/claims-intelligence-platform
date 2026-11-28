@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-23736\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-20\",\"cause_description\":\"A water supply pipe burst suddenly when it froze during the hard freeze, releasing water into the basement. Emergency mitigation technicians were dispatched to extract standing water and initiate structural drying procedures. The cause of loss is confirmed to be a sudden and accidental freeze-induced pipe failure.\",\"total_amount\":2902.5}",
+  "input_tokens": 724,
+  "output_tokens": 670,
+  "latency_ms": 4967
+}

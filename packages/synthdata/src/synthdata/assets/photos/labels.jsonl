@@ -1,0 +1,48 @@
+{"library_id": "kitchen-water_stain-1", "room": "kitchen", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "kitchen-water_stain-2", "room": "kitchen", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "kitchen-standing_water-1", "room": "kitchen", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "kitchen-standing_water-2", "room": "kitchen", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "kitchen-mold-1", "room": "kitchen", "damage_type": "mold", "standing_water": false}
+{"library_id": "kitchen-mold-2", "room": "kitchen", "damage_type": "mold", "standing_water": false}
+{"library_id": "kitchen-sewage-1", "room": "kitchen", "damage_type": "sewage", "standing_water": true}
+{"library_id": "kitchen-sewage-2", "room": "kitchen", "damage_type": "sewage", "standing_water": true}
+{"library_id": "main_bathroom-water_stain-1", "room": "main bathroom", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "main_bathroom-water_stain-2", "room": "main bathroom", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "main_bathroom-standing_water-1", "room": "main bathroom", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "main_bathroom-standing_water-2", "room": "main bathroom", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "main_bathroom-mold-1", "room": "main bathroom", "damage_type": "mold", "standing_water": false}
+{"library_id": "main_bathroom-mold-2", "room": "main bathroom", "damage_type": "mold", "standing_water": false}
+{"library_id": "main_bathroom-sewage-1", "room": "main bathroom", "damage_type": "sewage", "standing_water": true}
+{"library_id": "main_bathroom-sewage-2", "room": "main bathroom", "damage_type": "sewage", "standing_water": true}
+{"library_id": "laundry_room-water_stain-1", "room": "laundry room", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "laundry_room-water_stain-2", "room": "laundry room", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "laundry_room-standing_water-1", "room": "laundry room", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "laundry_room-standing_water-2", "room": "laundry room", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "laundry_room-mold-1", "room": "laundry room", "damage_type": "mold", "standing_water": false}
+{"library_id": "laundry_room-mold-2", "room": "laundry room", "damage_type": "mold", "standing_water": false}
+{"library_id": "laundry_room-sewage-1", "room": "laundry room", "damage_type": "sewage", "standing_water": true}
+{"library_id": "laundry_room-sewage-2", "room": "laundry room", "damage_type": "sewage", "standing_water": true}
+{"library_id": "basement-water_stain-1", "room": "basement", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "basement-water_stain-2", "room": "basement", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "basement-standing_water-1", "room": "basement", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "basement-standing_water-2", "room": "basement", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "basement-mold-1", "room": "basement", "damage_type": "mold", "standing_water": false}
+{"library_id": "basement-mold-2", "room": "basement", "damage_type": "mold", "standing_water": false}
+{"library_id": "basement-sewage-1", "room": "basement", "damage_type": "sewage", "standing_water": true}
+{"library_id": "basement-sewage-2", "room": "basement", "damage_type": "sewage", "standing_water": true}
+{"library_id": "hallway-water_stain-1", "room": "hallway", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "hallway-water_stain-2", "room": "hallway", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "hallway-standing_water-1", "room": "hallway", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "hallway-standing_water-2", "room": "hallway", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "hallway-mold-1", "room": "hallway", "damage_type": "mold", "standing_water": false}
+{"library_id": "hallway-mold-2", "room": "hallway", "damage_type": "mold", "standing_water": false}
+{"library_id": "hallway-sewage-1", "room": "hallway", "damage_type": "sewage", "standing_water": true}
+{"library_id": "hallway-sewage-2", "room": "hallway", "damage_type": "sewage", "standing_water": true}
+{"library_id": "primary_bedroom-water_stain-1", "room": "primary bedroom", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "primary_bedroom-water_stain-2", "room": "primary bedroom", "damage_type": "water_stain", "standing_water": false}
+{"library_id": "primary_bedroom-standing_water-1", "room": "primary bedroom", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "primary_bedroom-standing_water-2", "room": "primary bedroom", "damage_type": "standing_water", "standing_water": true}
+{"library_id": "primary_bedroom-mold-1", "room": "primary bedroom", "damage_type": "mold", "standing_water": false}
+{"library_id": "primary_bedroom-mold-2", "room": "primary bedroom", "damage_type": "mold", "standing_water": false}
+{"library_id": "primary_bedroom-sewage-1", "room": "primary bedroom", "damage_type": "sewage", "standing_water": true}
+{"library_id": "primary_bedroom-sewage-2", "room": "primary bedroom", "damage_type": "sewage", "standing_water": true}

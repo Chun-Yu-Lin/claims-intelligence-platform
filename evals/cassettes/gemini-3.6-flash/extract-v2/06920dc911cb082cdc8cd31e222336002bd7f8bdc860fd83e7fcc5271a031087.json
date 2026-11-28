@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5483241\",\"insured_name\":\"Shane Wiley\",\"property_address\":\"87816 William Trace Apt. 834, North Kurt, TX 75538\",\"term_start\":\"2025-12-06\",\"term_end\":\"2026-12-06\",\"coverage_a_limit\":540000,\"deductible\":500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 754,
+  "output_tokens": 770,
+  "latency_ms": 4688
+}

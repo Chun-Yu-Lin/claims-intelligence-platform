@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"INV-17815\",\n  \"vendor_name\": \"Capitol Rooter Co.\",\n  \"service_date\": \"2026-02-17\",\n  \"cause_category\": \"sudden_discharge\",\n  \"leak_duration_days\": 0,\n  \"total_amount\": 320.19\n}",
+  "input_tokens": 824,
+  "output_tokens": 609,
+  "latency_ms": 4206
+}

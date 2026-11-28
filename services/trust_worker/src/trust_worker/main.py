@@ -14,6 +14,7 @@ from trust_worker.worker import WorkerDeps, run_once
 
 class TrustWorkerSettings(CoreSettings):
     poll_seconds: float = 2.0
+    extraction_concurrency: int = 8
 
 
 def main() -> None:
@@ -33,6 +34,7 @@ def main() -> None:
         ),
         runs_per_doc=s.extraction_runs,
         owner=f"trust-worker@{socket.gethostname()}",
+        concurrency=s.extraction_concurrency,
     )
     while True:
         if not run_once(deps):

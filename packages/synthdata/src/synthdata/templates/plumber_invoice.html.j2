@@ -1,12 +1,12 @@
 <!doctype html>
 <html><head><meta charset="utf-8"><style>{{ css }}</style></head>
 <body>
-<header><h1>{{ p.vendor_name }}</h1><h2>Licensed Master Plumber - Invoice</h2></header>
+<header><h1>{{ d.vendor_name }}</h1><h2>Licensed Master Plumber - Invoice</h2></header>
 <table class="kv">
-  <tr><th>Invoice number</th><td>{{ p.invoice_number }}</td></tr>
-  <tr><th>Service date</th><td>{{ p.service_date | us_date }}</td></tr>
-  <tr><th>Customer</th><td>{{ customer_name }}</td></tr>
-  <tr><th>Service address</th><td>{{ address }}</td></tr>
+  {% if d.invoice_number is not none %}<tr><th>Invoice number</th><td>{{ d.invoice_number }}</td></tr>{% endif %}
+  {% if d.service_date is not none %}<tr><th>Service date</th><td>{{ d.service_date | date(s) }}</td></tr>{% endif %}
+  <tr><th>Customer</th><td>{{ t.policy.insured_name }}</td></tr>
+  <tr><th>Service address</th><td>{{ t.policy.property_address }}</td></tr>
 </table>
 <h3>Work performed</h3>
 <p>{{ narrative }}</p>
@@ -14,8 +14,8 @@
 <table class="grid">
   <tr><th>Item</th><th>Amount</th></tr>
   {% for description, amount in line_items %}
-  <tr><td>{{ description }}</td><td>{{ amount | money }}</td></tr>
+  <tr><td>{{ description }}</td><td>{{ amount | money(s) }}</td></tr>
   {% endfor %}
-  <tr class="total"><td>Total due</td><td>{{ p.total_amount | money }}</td></tr>
+  <tr class="total"><td>Total due</td><td>{{ d.total_amount | money(s) }}</td></tr>
 </table>
 </body></html>

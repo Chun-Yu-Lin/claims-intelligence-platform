@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3519571\",\"insured_name\":\"Steven Rodriguez\",\"property_address\":\"489 Flynn Course, Boydland, TX 76731\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"An old fitting gave way under the sink in the basement and water leaked out.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 547,
+  "latency_ms": 4102
+}

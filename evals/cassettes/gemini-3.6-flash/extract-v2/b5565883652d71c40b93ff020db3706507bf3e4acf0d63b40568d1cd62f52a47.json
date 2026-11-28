@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-5855111\",\n  \"insured_name\": \"Mark Kline\",\n  \"property_address\": \"2294 Kelley Plaza Apt. 561, Lake Jeremyview, TX 77349\",\n  \"term_start\": \"2025-10-31\",\n  \"term_end\": \"2026-10-31\",\n  \"coverage_a_limit\": 445000,\n  \"deductible\": 1000,\n  \"endorsements\": [],\n  \"water_backup_sublimit\": null\n}",
+  "input_tokens": 754,
+  "output_tokens": 641,
+  "latency_ms": 4672
+}

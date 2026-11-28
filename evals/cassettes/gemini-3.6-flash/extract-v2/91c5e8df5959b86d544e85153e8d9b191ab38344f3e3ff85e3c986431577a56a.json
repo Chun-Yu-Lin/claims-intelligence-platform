@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-3373111\",\n  \"insured_name\": \"Jon Mitchell\",\n  \"property_address\": \"956 Scott Ferry, Lake Saraview, TX 76458\",\n  \"term_start\": \"2024-12-28\",\n  \"term_end\": \"2025-12-28\",\n  \"coverage_a_limit\": 580000,\n  \"deductible\": 2500,\n  \"endorsements\": [],\n  \"water_backup_sublimit\": null\n}",
+  "input_tokens": 754,
+  "output_tokens": 471,
+  "latency_ms": 3087
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-6888765\",\"insured_name\":\"Michelle Barrett\",\"property_address\":\"85299 Kerr Pass Apt. 616, Diamondfurt, TX 77347\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-16\",\"loss_description\":\"Water came into the basement from outside after the snow melted.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 493,
+  "latency_ms": 4180
+}

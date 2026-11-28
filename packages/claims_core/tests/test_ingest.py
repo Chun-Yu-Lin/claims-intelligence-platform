@@ -68,3 +68,18 @@ def test_ingest_creates_policies_claims_and_documents_once(pool, tmp_path):
 
     again = ingest(data, pool=pool, store=store)
     assert again.created == [] and again.skipped == ["CLM-00001"]
+
+
+def test_ingest_filters_by_split_and_limit(pool, tmp_path):
+    data = make_dataset(tmp_path / "v2")
+    first = json.loads((data / "manifest.jsonl").read_text())
+    entries = [
+        {**first, "claim_id": "CLM-00001", "split": "dev"},
+        {**first, "claim_id": "CLM-00002", "split": "dev"},
+        {**first, "claim_id": "CLM-00003", "split": "test"},
+    ]
+    (data / "manifest.jsonl").write_text("".join(json.dumps(e) + "\n" for e in entries))
+    store = LocalObjectStore(tmp_path / "store")
+    report = ingest(data, pool=pool, store=store, split="dev", limit=1)
+    assert report.created == ["CLM-00001"]
+    assert ClaimRepository(pool).get_claim("CLM-00003") is None

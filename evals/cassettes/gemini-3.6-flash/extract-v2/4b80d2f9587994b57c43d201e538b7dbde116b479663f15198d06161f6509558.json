@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"inspection_date\": \"2026-02-15\",\n  \"observed_cause_category\": \"sudden_discharge\",\n  \"standing_water_observed\": false,\n  \"affected_rooms\": [\n    \"hallway\"\n  ]\n}",
+  "input_tokens": 841,
+  "output_tokens": 692,
+  "latency_ms": 4501
+}

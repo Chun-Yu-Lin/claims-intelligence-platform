@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-67558\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":null,\"end_date\":\"2026-02-23\",\"cause_description\":\"The cause of loss stems from a slow leak that seeped water into the surrounding structure for weeks prior to discovery. This hidden moisture accumulation caused significant damage throughout the main hallway. Emergency mitigation procedures were initiated to dry out the impacted flooring and framing.\",\"total_amount\":2553.58}",
+  "input_tokens": 724,
+  "output_tokens": 850,
+  "latency_ms": 5546
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-34573\",\"vendor_name\":\"Bluebonnet Pipe Works\",\"service_date\":\"2026-02-18\",\"cause_category\":\"sewer_backup\",\"leak_duration_days\":0,\"total_amount\":1202.26}",
+  "input_tokens": 824,
+  "output_tokens": 422,
+  "latency_ms": 3083
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9641641\",\"insured_name\":\"Derrick Chavez\",\"property_address\":\"412 Stephanie Prairie, Matthewmouth, TX 77498\",\"term_start\":\"2025-09-07\",\"term_end\":\"2026-09-07\",\"coverage_a_limit\":355000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 659,
+  "latency_ms": 4557
+}

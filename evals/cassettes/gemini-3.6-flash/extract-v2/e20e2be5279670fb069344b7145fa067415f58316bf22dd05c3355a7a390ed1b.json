@@ -1,0 +1,6 @@
+{
+  "text": "{\"room\":\"kitchen\",\"damage_type\":\"standing_water\",\"standing_water\":true}",
+  "input_tokens": 1199,
+  "output_tokens": 661,
+  "latency_ms": 12009
+}

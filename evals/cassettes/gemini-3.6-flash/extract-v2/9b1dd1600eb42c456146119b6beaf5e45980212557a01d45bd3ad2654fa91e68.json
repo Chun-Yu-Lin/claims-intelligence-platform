@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"room\": \"basement\",\n  \"damage_type\": \"standing_water\",\n  \"standing_water\": true\n}",
+  "input_tokens": 1199,
+  "output_tokens": 696,
+  "latency_ms": 6766
+}

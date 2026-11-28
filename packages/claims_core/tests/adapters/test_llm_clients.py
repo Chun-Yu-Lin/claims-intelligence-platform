@@ -62,3 +62,32 @@ def test_gemini_adapter_sends_pdf_schema_and_reads_usage():
     assert config.response_json_schema == {"type": "object"}
     assert config.temperature == 1.0
     assert captured["contents"][0].inline_data.mime_type == "application/pdf"
+
+
+def test_gemini_adapter_sends_text_only_when_document_is_empty():
+    captured = {}
+
+    def generate_content(**kwargs):
+        captured.update(kwargs)
+        return SimpleNamespace(text='{"text": "hi"}', usage_metadata=None)
+
+    client = SimpleNamespace(models=SimpleNamespace(generate_content=generate_content))
+    req = LLMRequest(
+        model="m",
+        prompt="write",
+        document=b"",
+        mime_type="text/plain",
+        json_schema={"type": "object"},
+        temperature=1.0,
+    )
+    assert GeminiLLMClient(client).generate_json(req).text == '{"text": "hi"}'
+    assert captured["contents"] == ["write"]
+
+
+def test_record_mode_reuses_existing_recordings(tmp_path):
+    CassetteLLMClient(
+        tmp_path, mode="record", inner=FakeLLMClient(lambda req: '{"run": 1}')
+    ).generate_json(request(1))
+    second = FakeLLMClient(lambda req: '{"run": 2}')
+    resp = CassetteLLMClient(tmp_path, mode="record", inner=second).generate_json(request(1))
+    assert resp.text == '{"run": 1}' and second.requests == []

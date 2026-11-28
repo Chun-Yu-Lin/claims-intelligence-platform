@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8272091\",\"insured_name\":\"Dr. Gina Clark MD\",\"property_address\":\"972 Wilson Estates, Port Chad, TX 76199\",\"date_of_loss\":\"2026-02-15\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"Dirty water came up through the floor drain in the main bathroom.\",\"affected_rooms\":[\"main bathroom\",\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 556,
+  "latency_ms": 4071
+}

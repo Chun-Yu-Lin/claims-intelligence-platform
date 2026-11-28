@@ -44,8 +44,8 @@ services:
       - sh
       - -c
       - >-
-        test -f /data/synth/v1/manifest.jsonl || synth-generate --out /data/synth/v1 --n 20 --seed 7;
-        claims-ingest --data-dir /data/synth/v1
+        test -f /data/synth/v2/manifest.jsonl || synth-generate --out /data/synth/v2 --n 100 --seed 7;
+        claims-ingest --data-dir /data/synth/v2 --split dev --limit $${SEED_LIMIT:-20}
     depends_on:
       migrate: { condition: service_completed_successfully }
 

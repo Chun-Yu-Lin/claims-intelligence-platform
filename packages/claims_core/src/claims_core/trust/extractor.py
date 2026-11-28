@@ -2,13 +2,27 @@ import time
 from collections.abc import Callable
 from dataclasses import dataclass, replace
 from decimal import Decimal
+from pathlib import PurePosixPath
+from urllib.parse import urlparse
 
 from pydantic import BaseModel, ValidationError
 
 from claims_core.domain.models import Document, ExtractionRun
 from claims_core.ports import LLMClient, LLMRequest, LLMResponse
 from claims_core.trust.prompts import PROMPT_VERSION, PROMPTS, REPAIR_SUFFIX
-from claims_core.trust.schemas import EXTRACTION_SCHEMAS
+from claims_core.trust.schemas import EXTRACTION_SCHEMAS, json_schema
+
+MIME_BY_SUFFIX = {
+    ".pdf": "application/pdf",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+    ".png": "image/png",
+}
+
+
+def mime_type_for(uri: str) -> str:
+    suffix = PurePosixPath(urlparse(uri).path).suffix.lower()
+    return MIME_BY_SUFFIX.get(suffix, "application/pdf")
 
 
 @dataclass(frozen=True)
@@ -72,8 +86,8 @@ def extract_document(
         model=config.model,
         prompt=PROMPTS[document.doc_type],
         document=data,
-        mime_type="application/pdf",
-        json_schema=schema.model_json_schema(),
+        mime_type=mime_type_for(document.uri),
+        json_schema=json_schema(schema),
         temperature=config.temperature,
         run_index=run_index,
     )

@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7683265\",\"insured_name\":\"Dana Howard\",\"property_address\":\"07003 Andrea Forks Apt. 012, Brucemouth, TX 79593\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"Noticed a warped floor and musty smell in the hallway; water under cabinet.\",\"affected_rooms\":[\"hallway\"]}",
+  "input_tokens": 724,
+  "output_tokens": 796,
+  "latency_ms": 5002
+}

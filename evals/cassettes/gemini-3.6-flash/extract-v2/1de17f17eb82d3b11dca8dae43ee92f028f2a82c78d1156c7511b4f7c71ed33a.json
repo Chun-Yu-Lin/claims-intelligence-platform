@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-87954\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-17\",\"end_date\":\"2026-02-22\",\"cause_description\":\"The property sustained water damage due to a slow leak originating behind the fixtures in the main bathroom. Water continued to seep into the surrounding building materials for weeks before anyone noticed the issue. Emergency mitigation services were required to dry out the impacted area and stabilize the structure.\",\"total_amount\":2901.25}",
+  "input_tokens": 724,
+  "output_tokens": 1087,
+  "latency_ms": 6839
+}

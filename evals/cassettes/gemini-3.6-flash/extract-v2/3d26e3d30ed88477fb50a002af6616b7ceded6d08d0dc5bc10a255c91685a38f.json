@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\": \"MIT-17449\", \"vendor_name\": \"Hill Country Drying Co.\", \"start_date\": \"2026-02-17\", \"end_date\": \"2026-02-20\", \"cause_description\": \"During a recent hard freeze, a water supply pipe in the kitchen froze and suddenly burst. This sudden and accidental event resulted in water damage to the surrounding cabinetry and flooring. Emergency mitigation services were deployed to extract standing water and stabilize the property.\", \"total_amount\": 1989.66}",
+  "input_tokens": 724,
+  "output_tokens": 793,
+  "latency_ms": 6510
+}

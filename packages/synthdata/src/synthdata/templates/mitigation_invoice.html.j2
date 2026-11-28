@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>{{ css }}</style></head>
+<body>
+<header><h1>{{ d.vendor_name }}</h1><h2>Water Mitigation and Drying - Invoice</h2></header>
+<table class="kv">
+  {% if d.invoice_number is not none %}<tr><th>Invoice number</th><td>{{ d.invoice_number }}</td></tr>{% endif %}
+  <tr><th>Customer</th><td>{{ t.policy.insured_name }}</td></tr>
+  <tr><th>Property</th><td>{{ t.policy.property_address }}</td></tr>
+  {% if d.start_date is not none %}<tr><th>Work started</th><td>{{ d.start_date | date(s) }}</td></tr>{% endif %}
+  <tr><th>Work completed</th><td>{{ d.end_date | date(s) }}</td></tr>
+</table>
+<h3>Cause of loss</h3>
+<p>{{ narrative }}</p>
+<table class="grid">
+  <tr><th>Service</th><th>Amount</th></tr>
+  {% for description, amount in t.mitigation_line_items %}
+  <tr><td>{{ description }}</td><td>{{ amount | money(s) }}</td></tr>
+  {% endfor %}
+  <tr class="total"><td>Total due</td><td>{{ d.total_amount | money(s) }}</td></tr>
+</table>
+</body></html>

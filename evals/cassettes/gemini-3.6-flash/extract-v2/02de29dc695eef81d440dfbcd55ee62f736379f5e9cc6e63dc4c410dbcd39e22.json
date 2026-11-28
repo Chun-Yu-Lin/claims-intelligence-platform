@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-1134168\",\n  \"insured_name\": \"Luis Fuentes\",\n  \"property_address\": \"1631 John Ranch Apt. 823, Andrewbury, TX 76563\",\n  \"term_start\": \"2025-04-02\",\n  \"term_end\": \"2026-04-02\",\n  \"coverage_a_limit\": 260000,\n  \"deductible\": 2500,\n  \"endorsements\": [],\n  \"water_backup_sublimit\": null\n}",
+  "input_tokens": 754,
+  "output_tokens": 807,
+  "latency_ms": 6121
+}

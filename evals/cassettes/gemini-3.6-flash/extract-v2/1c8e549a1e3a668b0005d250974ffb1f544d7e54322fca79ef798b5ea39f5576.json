@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5942855\",\"insured_name\":\"Angel Kim\",\"property_address\":\"201 Smith Causeway, Jeremyberg, TX 77700\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-19\",\"loss_description\":\"A pipe burst in the laundry room during the freeze and water spread fast.\",\"affected_rooms\":[\"laundry room\"]}",
+  "input_tokens": 724,
+  "output_tokens": 526,
+  "latency_ms": 3940
+}

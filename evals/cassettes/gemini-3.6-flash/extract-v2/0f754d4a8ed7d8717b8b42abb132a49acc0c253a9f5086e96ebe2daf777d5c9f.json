@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4360722\",\"insured_name\":\"Dorothy Williams\",\"property_address\":\"8965 Samantha Pine, Thomashaven, TX 77198\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"A pipe burst in the primary bedroom during the freeze and water spread fast.\",\"affected_rooms\":[\"primary bedroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 702,
+  "latency_ms": 4530
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-4619968\",\n  \"insured_name\": \"Brett Aguilar\",\n  \"property_address\": \"222 Sanders Stravenue, Kathrynside, TX 78317\",\n  \"date_of_loss\": \"2026-02-15\",\n  \"reported_date\": \"2026-02-16\",\n  \"loss_description\": \"A pipe burst in the main bathroom during the freeze and water spread fast.\",\n  \"affected_rooms\": [\n    \"main bathroom\",\n    \"kitchen\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 645,
+  "latency_ms": 4427
+}

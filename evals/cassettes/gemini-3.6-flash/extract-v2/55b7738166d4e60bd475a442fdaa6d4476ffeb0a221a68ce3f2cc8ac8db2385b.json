@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-73748\",\"vendor_name\":\"Bluebonnet Water Removal\",\"start_date\":\"2026-02-18\",\"end_date\":\"2026-02-24\",\"cause_description\":\"The cause of loss was a municipal sewer issue where raw sewage backed up through the floor drain. This incident caused severe water damage and contamination concentrated in the main bathroom. Water mitigation services were immediately initiated to extract the sewage and decontaminate the affected areas.\",\"total_amount\":3430.92}",
+  "input_tokens": 724,
+  "output_tokens": 702,
+  "latency_ms": 4295
+}

@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-27116\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":\"2026-02-18\",\"end_date\":\"2026-02-24\",\"cause_description\":\"Water damage was identified in the main bathroom following a plumbing component failure. An old fixture fitting had become severely corroded over time and finally failed due to age and normal wear. Mitigation technicians extracted standing water and installed drying equipment to stabilize the affected area.\",\"total_amount\":4142.55}",
+  "input_tokens": 724,
+  "output_tokens": 618,
+  "latency_ms": 5754
+}

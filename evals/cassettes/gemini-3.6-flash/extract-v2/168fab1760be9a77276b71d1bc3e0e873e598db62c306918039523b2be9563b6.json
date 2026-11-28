@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-5137261\",\n  \"insured_name\": \"David Howard\",\n  \"property_address\": \"8610 Park Throughway, New Juliabury, TX 79678\",\n  \"date_of_loss\": \"2026-02-14\",\n  \"reported_date\": \"2026-02-17\",\n  \"loss_description\": \"Dirty water came up through the floor drain in the basement.\",\n  \"affected_rooms\": [\n    \"basement\",\n    \"main bathroom\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 661,
+  "latency_ms": 4521
+}

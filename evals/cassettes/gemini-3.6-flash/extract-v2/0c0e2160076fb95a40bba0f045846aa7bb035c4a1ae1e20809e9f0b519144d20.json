@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3793629\",\"insured_name\":\"Tamara David\",\"property_address\":\"811 Harris Island, Hallhaven, TX 78129\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"A pipe burst in the hallway during the freeze and water spread fast.\",\"affected_rooms\":[\"hallway\",\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 656,
+  "latency_ms": 4815
+}

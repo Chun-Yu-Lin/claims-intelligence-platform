@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"invoice_number\": \"INV-15420\",\n  \"vendor_name\": \"Hill Country Plumbing\",\n  \"service_date\": \"2026-02-17\",\n  \"cause_category\": \"external_flood\",\n  \"leak_duration_days\": null,\n  \"total_amount\": 295.68\n}",
+  "input_tokens": 824,
+  "output_tokens": 559,
+  "latency_ms": 4456
+}

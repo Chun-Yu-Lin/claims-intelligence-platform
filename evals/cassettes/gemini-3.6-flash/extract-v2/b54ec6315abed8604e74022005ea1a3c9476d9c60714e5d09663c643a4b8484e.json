@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"INV-91854\",\"vendor_name\":\"Lone Oak Plumbing & Drain\",\"service_date\":\"2026-02-16\",\"cause_category\":\"external_flood\",\"leak_duration_days\":null,\"total_amount\":555.64}",
+  "input_tokens": 824,
+  "output_tokens": 607,
+  "latency_ms": 4530
+}

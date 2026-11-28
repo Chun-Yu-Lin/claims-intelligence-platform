@@ -54,7 +54,12 @@ def seed_checked_claim(pool):
             "plumber_invoice.service_date": "2026-02-15",
             "plumber_invoice.cause_category": "sudden_discharge",
             "plumber_invoice.leak_duration_days": 0,
-            "plumber_invoice.total_amount": amount,
+            "plumber_invoice.total_amount": amount / 4,
+            "mitigation_invoice.start_date": "2026-02-16",
+            "mitigation_invoice.total_amount": amount / 2,
+            "repair_estimate.subtotal": round(amount / 4 / 1.0825, 2),
+            "repair_estimate.tax": round(amount / 4 - amount / 4 / 1.0825, 2),
+            "repair_estimate.total_amount": amount / 4,
         }
         trust = TrustRepository(pool)
         trust.save_fields(

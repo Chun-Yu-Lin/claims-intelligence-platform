@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-5228708\",\n  \"insured_name\": \"Michele Parker\",\n  \"property_address\": \"806 Karen Knoll, South Christopherview, TX 78517\",\n  \"date_of_loss\": \"2026-02-14\",\n  \"reported_date\": \"2026-02-17\",\n  \"loss_description\": \"Water came into the basement from outside after the snow melted.\",\n  \"affected_rooms\": [\n    \"basement\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 661,
+  "latency_ms": 5204
+}

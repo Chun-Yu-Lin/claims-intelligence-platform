@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9999694\",\"insured_name\":\"Angel Ayers\",\"property_address\":\"35534 Young Islands, East Tamarashire, TX 75552\",\"term_start\":\"2026-04-04\",\"term_end\":\"2027-04-04\",\"coverage_a_limit\":215000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 583,
+  "latency_ms": 5170
+}

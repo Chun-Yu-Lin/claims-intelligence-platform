@@ -1,0 +1,6 @@
+{
+  "text": "{\n  \"policy_number\": \"HO3-9309299\",\n  \"insured_name\": \"Justin Suarez\",\n  \"property_address\": \"1871 Wendy Mews Apt. 925, Washingtonland, TX 78037\",\n  \"date_of_loss\": \"2026-02-17\",\n  \"reported_date\": \"2026-02-19\",\n  \"loss_description\": \"A pipe burst in the basement during the freeze and water spread fast.\",\n  \"affected_rooms\": [\n    \"basement\",\n    \"primary bedroom\"\n  ]\n}",
+  "input_tokens": 724,
+  "output_tokens": 663,
+  "latency_ms": 5390
+}

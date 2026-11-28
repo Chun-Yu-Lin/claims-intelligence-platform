@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-5547205\",\"insured_name\":\"Michael Brooks\",\"property_address\":\"89514 Fox Manors, Stacyshire, TX 78700\",\"date_of_loss\":\"2026-02-17\",\"reported_date\":\"2026-02-17\",\"loss_description\":\"Water came into the hallway from outside after the snow melted.\",\"affected_rooms\":[\"hallway\"]}",
+  "input_tokens": 724,
+  "output_tokens": 855,
+  "latency_ms": 3993
+}

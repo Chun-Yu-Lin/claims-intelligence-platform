@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-2248514\",\"insured_name\":\"Brandon Smith\",\"property_address\":\"72918 Brown Port, Port Daniel, TX 78784\",\"term_start\":\"2025-06-20\",\"term_end\":\"2026-06-20\",\"coverage_a_limit\":null,\"deductible\":1000,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 576,
+  "latency_ms": 4973
+}

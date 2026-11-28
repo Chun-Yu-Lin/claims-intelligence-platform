@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3158854\",\"insured_name\":\"Daniel Weber\",\"property_address\":\"627 Bell Landing, New Joshua, TX 76278\",\"term_start\":\"2025-04-07\",\"term_end\":\"2026-04-07\",\"coverage_a_limit\":190000,\"deductible\":500,\"endorsements\":[],\"water_backup_sublimit\":null}",
+  "input_tokens": 754,
+  "output_tokens": 687,
+  "latency_ms": 5218
+}

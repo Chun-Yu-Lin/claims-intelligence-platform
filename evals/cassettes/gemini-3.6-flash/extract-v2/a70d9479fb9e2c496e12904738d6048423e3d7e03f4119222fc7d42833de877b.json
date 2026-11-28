@@ -1,0 +1,6 @@
+{
+  "text": "{\"invoice_number\":\"MIT-13417\",\"vendor_name\":\"Hill Country Drying Co.\",\"start_date\":null,\"end_date\":\"2026-02-20\",\"cause_description\":\"During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging clean water into the basement. This sudden and accidental discharge resulted in standing water and damage to the affected structural materials. Emergency mitigation services were promptly performed to extract standing water and dry out the property.\",\"total_amount\":2672.15}",
+  "input_tokens": 724,
+  "output_tokens": 1006,
+  "latency_ms": 6351
+}

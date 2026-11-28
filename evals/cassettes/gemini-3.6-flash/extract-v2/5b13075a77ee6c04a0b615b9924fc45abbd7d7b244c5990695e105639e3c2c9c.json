@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-7539948\",\"insured_name\":\"Steve Black\",\"property_address\":\"785 Susan Harbors Suite 627, North Donaldfurt, TX 79870\",\"term_start\":\"2026-01-06\",\"term_end\":\"2027-01-06\",\"coverage_a_limit\":610000,\"deductible\":2500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 754,
+  "output_tokens": 938,
+  "latency_ms": 7132
+}

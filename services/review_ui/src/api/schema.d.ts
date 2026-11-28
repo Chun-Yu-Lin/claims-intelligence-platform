@@ -253,6 +253,8 @@ export interface components {
              * @default []
              */
             endorsements: string[];
+            /** Water Backup Sublimit */
+            water_backup_sublimit?: string | null;
         };
         /** PolicyClause */
         PolicyClause: {

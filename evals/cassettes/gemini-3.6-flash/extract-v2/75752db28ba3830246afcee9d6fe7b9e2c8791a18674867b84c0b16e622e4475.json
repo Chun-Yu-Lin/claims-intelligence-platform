@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4548283\",\"insured_name\":\"Chelsea Figueroa\",\"property_address\":\"9413 Crystal Fords Apt. 969, Murrayport, TX 79961\",\"date_of_loss\":\"2026-02-18\",\"reported_date\":\"2026-02-18\",\"loss_description\":\"Dirty water came up through the floor drain in the basement.\",\"affected_rooms\":[\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 696,
+  "latency_ms": 4312
+}

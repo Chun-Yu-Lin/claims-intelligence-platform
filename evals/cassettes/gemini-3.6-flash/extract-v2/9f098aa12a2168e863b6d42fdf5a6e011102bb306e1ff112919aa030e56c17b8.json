@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-3190587\",\"insured_name\":\"Mason Baker\",\"property_address\":\"7306 Burnett Port, Saundersstad, TX 77969\",\"term_start\":\"2025-12-06\",\"term_end\":\"2026-12-06\",\"coverage_a_limit\":610000,\"deductible\":500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":10000}",
+  "input_tokens": 754,
+  "output_tokens": 819,
+  "latency_ms": 5986
+}

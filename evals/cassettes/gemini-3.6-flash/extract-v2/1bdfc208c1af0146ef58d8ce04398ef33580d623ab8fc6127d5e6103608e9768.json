@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-9999694\",\"insured_name\":\"Angel Ayers\",\"property_address\":\"35534 Young Islands, East Tamarashire, TX 75552\",\"date_of_loss\":\"2026-02-14\",\"reported_date\":\"2026-02-15\",\"loss_description\":\"A pipe burst in the main bathroom during the freeze and water spread fast.\",\"affected_rooms\":[\"main bathroom\"]}",
+  "input_tokens": 724,
+  "output_tokens": 600,
+  "latency_ms": 4500
+}

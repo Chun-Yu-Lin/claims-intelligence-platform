@@ -27,15 +27,26 @@ class IngestReport:
 
 
 def ingest(
-    data_dir: Path, *, pool: ConnectionPool, store: ObjectStore, actor: str = "system:ingest"
+    data_dir: Path,
+    *,
+    pool: ConnectionPool,
+    store: ObjectStore,
+    actor: str = "system:ingest",
+    split: str | None = None,
+    limit: int | None = None,
 ) -> IngestReport:
     claims, policies, trust = ClaimRepository(pool), PolicyRepository(pool), TrustRepository(pool)
     for line in (data_dir / "policies.jsonl").read_text().splitlines():
         policies.upsert(Policy.model_validate_json(line))
 
+    entries = [json.loads(line) for line in (data_dir / "manifest.jsonl").read_text().splitlines()]
+    if split is not None:
+        entries = [e for e in entries if e.get("split") == split]
+    if limit is not None:
+        entries = entries[:limit]
+
     report = IngestReport()
-    for line in (data_dir / "manifest.jsonl").read_text().splitlines():
-        entry = json.loads(line)
+    for entry in entries:
         claim_id = entry["claim_id"]
         if claims.get_claim(claim_id) is not None:
             report.skipped.append(claim_id)
@@ -70,13 +81,19 @@ def ingest(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Ingest a synthetic claims dataset")
-    parser.add_argument("--data-dir", type=Path, default=Path("data/synth/v1"))
+    parser.add_argument("--data-dir", type=Path, default=Path("data/synth/v2"))
+    parser.add_argument("--split", choices=["dev", "test"], default=None)
+    parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
     settings = CoreSettings()
     pool = create_pool(settings.database_url)
     try:
         report = ingest(
-            args.data_dir, pool=pool, store=LocalObjectStore(settings.object_store_root)
+            args.data_dir,
+            pool=pool,
+            store=LocalObjectStore(settings.object_store_root),
+            split=args.split,
+            limit=args.limit,
         )
     finally:
         pool.close()

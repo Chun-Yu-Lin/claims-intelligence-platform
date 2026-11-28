@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-4234499\",\"insured_name\":\"Tracy Jordan\",\"property_address\":\"275 William Glens Apt. 710, Jillfurt, TX 78094\",\"term_start\":\"2025-10-18\",\"term_end\":\"2026-10-18\",\"coverage_a_limit\":270000,\"deductible\":500,\"endorsements\":[\"HO 04 95 Water Back-up and Sump Discharge or Overflow\"],\"water_backup_sublimit\":25000}",
+  "input_tokens": 754,
+  "output_tokens": 391,
+  "latency_ms": 3663
+}

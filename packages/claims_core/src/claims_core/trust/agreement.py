@@ -32,8 +32,14 @@ def majority(values: Sequence[Any]) -> tuple[Any, float]:
 
 
 def aggregate_document_runs(
-    claim_id: str, doc_type: DocType, runs: Sequence[ExtractionRun], *, created_by: str
+    claim_id: str,
+    doc_type: DocType,
+    runs: Sequence[ExtractionRun],
+    *,
+    created_by: str,
+    key: str | None = None,
 ) -> list[ExtractedField]:
+    """One field per schema field, voted across runs. `key` names photos (photo_1, ...)."""
     run_ids = tuple(r.run_id for r in runs)
     fields = []
     for name in EXTRACTION_SCHEMAS[doc_type].model_fields:
@@ -42,7 +48,7 @@ def aggregate_document_runs(
         fields.append(
             ExtractedField(
                 claim_id=claim_id,
-                field_name=field_key(doc_type, name),
+                field_name=field_key(key or doc_type, name),
                 value=value,
                 agreement=agreement,
                 run_ids=run_ids,

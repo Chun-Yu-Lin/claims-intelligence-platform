@@ -1,0 +1,6 @@
+{
+  "text": "{\"policy_number\":\"HO3-8189059\",\"insured_name\":\"William Marsh\",\"property_address\":\"001 Todd Trace, Bellland, TX 76519\",\"date_of_loss\":\"2026-02-16\",\"reported_date\":\"2026-02-16\",\"loss_description\":\"A pipe burst in the laundry room during the freeze and water spread fast.\",\"affected_rooms\":[\"laundry room\",\"basement\"]}",
+  "input_tokens": 724,
+  "output_tokens": 614,
+  "latency_ms": 4538
+}
