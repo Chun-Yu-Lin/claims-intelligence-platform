@@ -8,15 +8,15 @@ FAKE_GCS_IMAGE = "fsouza/fake-gcs-server:1.52.2"
 @pytest.fixture(scope="module")
 def gcs_server():
     from testcontainers.core.container import DockerContainer
-    from testcontainers.core.waiting_utils import wait_for_logs
+    from testcontainers.core.wait_strategies import LogMessageWaitStrategy
 
     container = (
         DockerContainer(FAKE_GCS_IMAGE)
         .with_command("-scheme http -port 4443")
         .with_exposed_ports(4443)
+        .waiting_for(LogMessageWaitStrategy("server started"))
     )
     with container:
-        wait_for_logs(container, "server started")
         host, port = container.get_container_host_ip(), container.get_exposed_port(4443)
         yield f"http://{host}:{port}"
 
