@@ -474,14 +474,24 @@ name = "claims-evals"
 version = "0.1.0"
 source = { editable = "evals" }
 dependencies = [
+    { name = "agent-service" },
     { name = "claims-core" },
+    { name = "claims-gateway" },
     { name = "synthdata" },
+    { name = "testcontainers" },
+    { name = "trust-worker" },
+    { name = "uvicorn" },
 ]
 
 [package.metadata]
 requires-dist = [
+    { name = "agent-service", editable = "services/agent_service" },
     { name = "claims-core", editable = "packages/claims_core" },
+    { name = "claims-gateway", editable = "services/claims_gateway" },
     { name = "synthdata", editable = "packages/synthdata" },
+    { name = "testcontainers", extras = ["postgres"], specifier = ">=4.15" },
+    { name = "trust-worker", editable = "services/trust_worker" },
+    { name = "uvicorn", specifier = ">=0.54" },
 ]
 
 [[package]]
