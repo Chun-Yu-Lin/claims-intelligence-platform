@@ -5,7 +5,7 @@ x-python: &python
   image: claims-python:dev
   env_file:
     - path: .env
-      required: false  # db-up/db-down work without it; the worker and agent need GOOGLE_API_KEY
+      required: false  # db-up/db-down work without it; the worker needs all three API keys
   volumes:
     - ./data:/data
 
