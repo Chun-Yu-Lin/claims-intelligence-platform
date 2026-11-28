@@ -13,6 +13,7 @@ R = Role
 PERMISSIONS: dict[str, frozenset[Role]] = {
     "get_claim": frozenset({R.CORE_AGENT, R.COVERAGE_SPECIALIST, R.REVIEWER, R.AUDITOR, R.ADMIN}),
     "get_policy_clauses": frozenset({R.CORE_AGENT, R.COVERAGE_SPECIALIST, R.REVIEWER, R.ADMIN}),
+    "search_policy": frozenset({R.CORE_AGENT, R.COVERAGE_SPECIALIST, R.ADMIN}),
     "record_recommendation": frozenset({R.CORE_AGENT}),
     "lease_agent_work": frozenset({R.CORE_AGENT}),
     "escalate": frozenset({R.CORE_AGENT}),

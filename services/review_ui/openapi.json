@@ -627,6 +627,10 @@
             "type": "string",
             "title": "Clause Id"
           },
+          "section": {
+            "type": "string",
+            "title": "Section"
+          },
           "title": {
             "type": "string",
             "title": "Title"
@@ -639,6 +643,7 @@
         "type": "object",
         "required": [
           "clause_id",
+          "section",
           "title",
           "text"
         ],

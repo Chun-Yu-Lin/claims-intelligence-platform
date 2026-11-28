@@ -1,7 +1,9 @@
 import uvicorn
 
+from claims_core.adapters.embedders import GeminiEmbedder
 from claims_core.db.connection import create_pool
 from claims_core.logging import configure_logging
+from claims_core.retrieval import PolicyIndex
 from claims_core.settings import CoreSettings
 from claims_gateway.app import create_app
 from claims_gateway.auth import parse_tokens
@@ -22,6 +24,9 @@ class GatewaySettings(CoreSettings):
 
 def build_app():
     s = GatewaySettings()
+    index = None
+    if s.google_api_key:  # search_policy needs live query embeddings
+        index = PolicyIndex.load(GeminiEmbedder.from_api_key(s.google_api_key))
     service = ClaimsService(
         pool=create_pool(s.database_url),
         gate_config=GateConfig(
@@ -30,6 +35,7 @@ def build_app():
             risk_gate_enabled=s.gate_risk_enabled,
         ),
         qa_sample_rate=s.qa_sample_rate,
+        policy_index=index,
     )
     return create_app(
         service,

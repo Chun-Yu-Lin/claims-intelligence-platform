@@ -10,11 +10,13 @@ dependencies = [
     "google-genai>=2.34",
     "anthropic>=1",
     "openai>=2",
+    "numpy>=2.5.5",
 ]
 
 [project.scripts]
 claims-migrate = "claims_core.db.migrate:main"
 claims-ingest = "claims_core.ingest:main"
+build-policy-index = "claims_core.retrieval:main"
 
 [build-system]
 requires = ["uv_build>=0.12.1,<0.13.0"]

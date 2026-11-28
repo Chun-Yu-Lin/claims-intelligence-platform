@@ -39,6 +39,8 @@ make eval-dev           # score extraction on the dev split from recorded calls 
 make eval-dev-record    # record any missing extraction calls (needs all three API keys)
 make eval-agent-dev-record   # one live agent pass over dev (needs GOOGLE_API_KEY and Docker)
 make eval-thresholds    # re-run the dev-only threshold sweep from recorded results
+make eval-retrieval     # retrieval recall@5 over labelled policy queries (no API key)
+uv run build-policy-index   # re-embed the policy corpus after a clause changes (needs GOOGLE_API_KEY)
 ```
 
 Extraction votes once per document with each of `gemini-3.6-flash`, `claude-haiku-5-5` and
@@ -80,10 +82,35 @@ on dev. Reports: [extraction](evals/reports/phase2b-extraction-test.md),
   not tuned: the generator uses it to define the FAST_TRACK gold label.
 - Every rule check matches its expected flags on test (0 false positives, 0 false negatives).
 
+### Policy retrieval (Phase 3)
+
+The agent (`agent-v4`) no longer has coverage rules or clause IDs in its prompt. It searches a
+40-clause HO-3 policy through the `search_policy` MCP tool and cites only what search returned
+(ADR 0007). Held-out test split, one run, next to the Phase 2b agent (`agent-v3`), which saw the
+rules in its prompt:
+
+| Measure | Target | agent-v4 (search) | agent-v3 (rules in prompt) |
+|---|---|---|---|
+| Retrieval recall@5 (20 labelled queries) | ≥90% | 100.0% | |
+| Citation accuracy (all gold clauses cited) | ≥90% | 98.0% | |
+| Route accuracy (accepted set) | | 100.0% | 100.0% |
+| Coverage accuracy (accepted set) | | 98.0% | 100.0% |
+| Wrong auto-routes | ≤2% | 0.0% | 0.0% |
+| Auto-route share | | 26.0% | 26.0% |
+| Agent cost per review | | $0.039 | $0.018 |
+
+Reports: [retrieval](evals/reports/phase3-retrieval.md), [agent (test)](evals/reports/phase3-agent-test.md).
+The one test miss is a wear-and-tear claim answered PARTIAL: the agent read the water damage from
+a corroded fitting as covered accidental discharge and only the fitting as excluded. Real HO-3
+forms do cover such ensuing water damage; this dataset's gold labels simplify it to NOT_COVERED.
+
 ## Known limitations
 
 - Static dev bearer tokens; real identity (OIDC / Workload Identity) arrives in Phase 7.
-- Coverage rules are in the agent prompt; retrieval over policy wording + a coverage specialist arrive in Phase 3.
+- The policy corpus is small (40 clauses) and hand-written; search is vector-only, and there is no
+  groundedness check of the rationale against the cited wording.
+- The gold labels treat wear-and-tear water damage as fully excluded, unlike real HO-3 ensuing-loss
+  wording, so a correct PARTIAL reading counts as a miss.
 - No fraud model: the risk gate is disabled and says so in every recommendation's gate results (Phase 5).
 - No OpenTelemetry tracing yet; logs are structured JSON per service.
 - The synthetic mix is stratified by scenario, not sampled like a freeze surge, so the auto-route
