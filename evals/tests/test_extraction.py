@@ -22,9 +22,10 @@ from synthdata.photos import PhotoLibrary
 from synthdata.testing import build_fake_library
 from synthdata.truth import TruthClaim
 
-CONFIG = ExtractionConfig(
-    model="fake", temperature=1.0, pricing=Pricing(0.75, 3.75), backoff_seconds=0.0
-)
+CONFIGS = [
+    ExtractionConfig(model=m, temperature=None, pricing=Pricing(0.10, 0.50), backoff_seconds=0.0)
+    for m in ("fake-g", "fake-c", "fake-o")
+]
 
 
 @pytest.fixture(scope="module")
@@ -51,9 +52,9 @@ def responder(gold, tweak=lambda g: g):
 def test_record_then_replay_scores_a_perfect_extractor_at_100_percent(dataset, tmp_path):
     inner = FakeLLMClient(responder(gold_by_sha(dataset)))
     recorder = CassetteLLMClient(tmp_path / "cassettes", mode="record", inner=inner)
-    recorded = evaluate_split(dataset, "dev", recorder, CONFIG, runs=3, workers=4)
+    recorded = evaluate_split(dataset, "dev", recorder, CONFIGS, workers=4)
     replay = CassetteLLMClient(tmp_path / "cassettes", mode="replay")
-    replayed = evaluate_split(dataset, "dev", replay, CONFIG, runs=3, workers=4)
+    replayed = evaluate_split(dataset, "dev", replay, CONFIGS, workers=4)
 
     report = summarise(replayed)
     assert summarise(recorded) == report
@@ -67,20 +68,22 @@ def test_record_then_replay_scores_a_perfect_extractor_at_100_percent(dataset, t
         replayed,
         report,
         split="dev",
-        model="fake",
+        models=["fake-g", "fake-c", "fake-o"],
         prompt_version="extract-v2",
         results_root=tmp_path / "results",
         reports_root=tmp_path / "reports",
     )
-    rows = (tmp_path / "results/dev/fake/extract-v2/fields.jsonl").read_text().splitlines()
+    rows = (tmp_path / "results/dev/ensemble/extract-v2/fields.jsonl").read_text().splitlines()
     assert len(rows) == sum(len(r.rows) for r in replayed)
-    assert (tmp_path / "reports/phase2a-extraction-dev.md").exists()
+    first = json.loads(rows[0])
+    assert set(first["votes"]) == {"fake-g", "fake-c", "fake-o"} and first["failed"] == []
+    assert (tmp_path / "reports/phase2b-extraction-dev.md").exists()
 
 
 def test_replay_without_recordings_fails_loudly(dataset, tmp_path):
     replay = CassetteLLMClient(tmp_path / "empty", mode="replay")
     with pytest.raises(LLMCallFailed, match="CassetteMiss"):  # retried, then surfaced
-        evaluate_split(dataset, "dev", replay, CONFIG, runs=1, workers=1, limit=1)
+        evaluate_split(dataset, "dev", replay, CONFIGS, workers=1, limit=1)
 
 
 def test_wrong_values_are_counted_and_sliced(dataset):
@@ -88,7 +91,7 @@ def test_wrong_values_are_counted_and_sliced(dataset):
         return {**g, "total_amount": 1.0} if "total_amount" in g else g
 
     llm = FakeLLMClient(responder(gold_by_sha(dataset), break_totals))
-    report = summarise(evaluate_split(dataset, "dev", llm, CONFIG, runs=1, workers=2))
+    report = summarise(evaluate_split(dataset, "dev", llm, CONFIGS, workers=2))
     assert report["by_field"]["plumber_invoice.total_amount"]["accuracy"] == 0.0
     assert report["by_field"]["fnol.policy_number"]["accuracy"] == 1.0
     assert report["critical"]["all"]["accuracy"] < 1.0
@@ -109,6 +112,8 @@ def row(messy, correct, mess=()):
         gold=1,
         predicted=1 if correct else 2,
         agreement=1.0,
+        votes={"m": 1},
+        failed=[],
         correct=correct,
         mess=list(mess),
     )
@@ -141,7 +146,23 @@ def test_summarise_splits_clean_and_messy_and_counts_check_outcomes():
         "inflated_estimate": 1.0,
     }
     assert report["cost_per_claim_usd"] == 0.2
-    md = to_markdown(report, split="dev", model="m", prompt_version="p")
+    md = to_markdown(report, split="dev", models=["m"], prompt_version="p")
     assert "| Clean packets | 2 | 100.0% | 95% |" in md
     assert "| Messy packets | 2 | 50.0% | 90% |" in md
     assert re.search(r"\d{4}-\d{2}-\d{2}", md) is None  # no dates in report content
+
+
+def test_a_failing_model_lowers_agreement_and_is_recorded(dataset):
+    gold = gold_by_sha(dataset)
+
+    def responder_with_outage(req):
+        if req.model == "fake-o":
+            return TimeoutError("down")
+        return json.dumps(gold[hashlib.sha256(req.document).hexdigest()])
+
+    results = evaluate_split(
+        dataset, "dev", FakeLLMClient(responder_with_outage), CONFIGS, workers=2, limit=1
+    )
+    r = results[0].rows[0]
+    assert r.agreement == 2 / 3 and r.failed == ["fake-o"]
+    assert set(r.votes) == {"fake-g", "fake-c"}
