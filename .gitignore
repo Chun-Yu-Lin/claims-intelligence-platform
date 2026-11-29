@@ -27,3 +27,8 @@ data/synth/*
 !data/synth/v2/
 node_modules/
 services/review_ui/dist/
+
+# Terraform
+infra/terraform/.terraform/
+*.tfstate
+*.tfstate.*
