@@ -1,0 +1,157 @@
+{
+  "claim_id": "CLM-00053",
+  "scenario": "long_term_seepage",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-5718349",
+    "insured_name": "Norman Schaefer",
+    "property_address": "4855 Jones Prairie Apt. 359, North Bonniemouth, TX 76038",
+    "term_start": "2025-11-23",
+    "term_end": "2026-11-23",
+    "form": "HO-3",
+    "coverage_a_limit": "525000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-5718349",
+    "insured_name": "Norman Schaefer",
+    "property_address": "4855 Jones Prairie Apt. 359, North Bonniemouth, TX 76038",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-19",
+    "loss_description": "Noticed a warped floor and musty smell in the basement; water under cabinet.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-5718349",
+    "insured_name": "Norman Schaefer",
+    "property_address": "4855 Jones Prairie Apt. 359, North Bonniemouth, TX 76038",
+    "term_start": "2025-11-23",
+    "term_end": "2026-11-23",
+    "coverage_a_limit": 525000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-87930",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-19",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 38,
+    "total_amount": 352.69
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-13203",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "The cause of loss was a slow leak that went undetected for weeks before it was discovered in the basement. Water began to seep into the surrounding building materials, requiring immediate professional mitigation and structural drying services.",
+    "total_amount": 2697.96
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      224.1
+    ],
+    [
+      "Water extraction",
+      484.22
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      706.11
+    ],
+    [
+      "Air movers (6 days)",
+      834.9
+    ],
+    [
+      "Antimicrobial treatment",
+      448.63
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-28",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 376.0,
+        "unit_price": 2.3,
+        "amount": 864.8
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 166.0,
+        "unit_price": 3.13,
+        "amount": 519.58
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 221.0,
+        "unit_price": 3.81,
+        "amount": 842.01
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 182.0,
+        "unit_price": 4.84,
+        "amount": 880.88
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 503.56,
+        "amount": 503.56
+      }
+    ],
+    "subtotal": 3610.83,
+    "tax": 297.89,
+    "total_amount": 3908.72
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-23",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-mold-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "basement-mold-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3908.72,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Inspected and repaired a damaged supply pipe located in the basement. A slow leak caused moisture to seep into surrounding structures undetected for 38 days. Replaced the compromised pipe section, secured all fittings, and restored normal water pressure to the residence.",
+    "mitigation_invoice": "The cause of loss was a slow leak that went undetected for weeks before it was discovered in the basement. Water began to seep into the surrounding building materials, requiring immediate professional mitigation and structural drying services.",
+    "repair_estimate": "This scope of work details the required repair services for the water-damaged basement in accordance with the homeowner claim. The contractor will remove wet drywall, complete necessary wall prep, and repaint the room. Finally, the team will replace baseboards and flooring to fully restore the space to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-23, an inspection was conducted in the basement regarding damage caused when a slow leak seeped water for weeks before anyone noticed. At the time of inspection, there was no standing water remaining, though moisture staining to building materials was evident. The observed damage is consistent with prolonged exposure to moisture."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

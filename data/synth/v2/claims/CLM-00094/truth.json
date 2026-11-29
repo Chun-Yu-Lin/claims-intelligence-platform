@@ -1,0 +1,210 @@
+{
+  "claim_id": "CLM-00094",
+  "scenario": "long_term_seepage",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-9552026",
+    "insured_name": "Regina Jacobson",
+    "property_address": "7069 Clark Route Suite 738, East Shawnbury, TX 76927",
+    "term_start": "2025-08-18",
+    "term_end": "2026-08-18",
+    "form": "HO-3",
+    "coverage_a_limit": "260000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-9552026",
+    "insured_name": "Regina Jacobson",
+    "property_address": "7069 Clark Route Suite 738, East Shawnbury, TX 76927",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-17",
+    "loss_description": "Noticed a warped floor and musty smell in the kitchen; water under cabinet.",
+    "affected_rooms": [
+      "kitchen",
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-9552026",
+    "insured_name": "Regina Jacobson",
+    "property_address": "7069 Clark Route Suite 738, East Shawnbury, TX 76927",
+    "term_start": "2025-08-18",
+    "term_end": "2026-08-18",
+    "coverage_a_limit": 260000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-59159",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-18",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 51,
+    "total_amount": 1473.01
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-26623",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-19",
+    "end_date": "2026-02-25",
+    "cause_description": "The cause of loss was identified as a slow leak underneath the supply line in the kitchen area. Water continued to seep into the subfloor and adjacent cabinetry for weeks before the homeowner noticed the damage. Mitigation technicians deployed drying equipment to stabilize the affected structural materials.",
+    "total_amount": 4148.56
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      227.19
+    ],
+    [
+      "Water extraction",
+      1689.6
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      619.38
+    ],
+    [
+      "Air movers (6 days)",
+      1190.39
+    ],
+    [
+      "Antimicrobial treatment",
+      422.0
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 377.0,
+        "unit_price": 2.5,
+        "amount": 942.5
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 196.0,
+        "unit_price": 3.33,
+        "amount": 652.68
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 70.0,
+        "unit_price": 6.22,
+        "amount": 435.4
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 336.0,
+        "unit_price": 2.91,
+        "amount": 977.76
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 720.21,
+        "amount": 720.21
+      }
+    ],
+    "subtotal": 3728.55,
+    "tax": 307.61,
+    "total_amount": 4036.16
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-21",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "kitchen",
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "kitchen-mold-2",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "main_bathroom-mold-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 4036.16,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": true,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": "service_date"
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Inspected and repaired a plumbing line failure located beneath the kitchen sink assembly. The issue was determined to be a slow leak that allowed water to seep into surrounding cabinetry and subflooring over a period of 51 days prior to discovery. Replaced the compromised pipe fitting, restored full line integrity, and performed pressure testing to ensure proper operation.",
+    "mitigation_invoice": "The cause of loss was identified as a slow leak underneath the supply line in the kitchen area. Water continued to seep into the subfloor and adjacent cabinetry for weeks before the homeowner noticed the damage. Mitigation technicians deployed drying equipment to stabilize the affected structural materials.",
+    "repair_estimate": "This scope of work details the necessary repairs following water damage sustained in the kitchen and main bathroom. Our team will remove wet drywall, replace baseboards, and replace flooring throughout both affected areas. Finally, technicians will prep and repaint all newly restored walls to return the property to its pre-loss condition.",
+    "adjuster_notes": "On Feb 21, 2026, I conducted a field inspection of the property's kitchen and main bathroom. The damage was caused by a slow leak that seeped into adjacent materials for weeks before anyone noticed the issue. There was no standing water present at the time of the inspection, but moisture damage remains evident."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

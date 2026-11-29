@@ -59,3 +59,34 @@ def test_cassette_dir_layout_matches_phase_2a():
     assert cassette_dir_for(Path("evals/cassettes"), "gemini-3.6-flash") == Path(
         "evals/cassettes/gemini-3.6-flash/extract-v2"
     )
+
+
+def test_gcp_runtime_uses_vertex_for_gemini_without_an_api_key():
+    s = CoreSettings(
+        _env_file=None,
+        runtime="gcp",
+        gcp_project="p",
+        gcp_location="europe-west1",
+        anthropic_api_key="a",
+        openai_api_key="o",
+    )
+    client = live_client("gemini-3.6-flash", s)
+    assert isinstance(client, GeminiLLMClient)
+    assert client._client._api_client.vertexai is True
+    assert isinstance(live_client("claude-haiku-5-5", s), ClaudeLLMClient)
+
+
+def test_gcp_runtime_needs_a_project():
+    with pytest.raises(RuntimeError, match="GCP_PROJECT"):
+        live_client("gemini-3.6-flash", CoreSettings(_env_file=None, runtime="gcp"))
+
+
+def test_build_embedder_picks_vertex_under_gcp_and_the_api_key_locally():
+    from claims_core.adapters.factory import build_embedder
+
+    gcp = build_embedder(CoreSettings(_env_file=None, runtime="gcp", gcp_project="p"))
+    assert gcp.model == "gemini-embedding-2" and gcp._client._api_client.vertexai is True
+    local = build_embedder(CoreSettings(_env_file=None, google_api_key="g"))
+    assert local._client._api_client.vertexai is not True
+    with pytest.raises(RuntimeError, match="GOOGLE_API_KEY"):
+        build_embedder(CoreSettings(_env_file=None))

@@ -1,0 +1,192 @@
+{
+  "claim_id": "CLM-00006",
+  "scenario": "wear_and_tear",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-6331199",
+    "insured_name": "Tristan Bell",
+    "property_address": "7896 Katie Station, Brandonview, TX 79641",
+    "term_start": "2025-07-06",
+    "term_end": "2026-07-06",
+    "form": "HO-3",
+    "coverage_a_limit": "640000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-6331199",
+    "insured_name": "Tristan Bell",
+    "property_address": "7896 Katie Station, Brandonview, TX 79641",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-19",
+    "loss_description": "An old fitting gave way under the sink in the laundry room and water leaked out.",
+    "affected_rooms": [
+      "laundry room",
+      "primary bedroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-6331199",
+    "insured_name": "Tristan Bell",
+    "property_address": "7896 Katie Station, Brandonview, TX 79641",
+    "term_start": "2025-07-06",
+    "term_end": "2026-07-06",
+    "coverage_a_limit": 640000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-93864",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-17",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 9,
+    "total_amount": 800.49
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-49601",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-21",
+    "cause_description": "On-site inspection revealed that a water supply line fitting in the laundry room failed due to age and long-term wear. The corroded component allowed water to escape into the area, damaging surrounding building materials. Emergency extraction and drying services were performed to mitigate secondary damage.",
+    "total_amount": 2623.63
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      179.15
+    ],
+    [
+      "Water extraction",
+      1157.15
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      354.61
+    ],
+    [
+      "Air movers (5 days)",
+      708.93
+    ],
+    [
+      "Antimicrobial treatment",
+      223.79
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-24",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 350.0,
+        "unit_price": 1.61,
+        "amount": 563.5
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 75.0,
+        "unit_price": 9.14,
+        "amount": 685.5
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 365.0,
+        "unit_price": 1.02,
+        "amount": 372.3
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 302.0,
+        "unit_price": 1.9,
+        "amount": 573.8
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 705.92,
+        "amount": 705.92
+      }
+    ],
+    "subtotal": 2901.02,
+    "tax": 239.33,
+    "total_amount": 3140.35
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-23",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "laundry room",
+      "primary bedroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "primary_bedroom-water_stain-2",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "primary_bedroom-water_stain-1",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3140.35,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "tax"
+    },
+    "adjuster_notes": {
+      "scan": true,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Inspected the plumbing system in the laundry room following a reported water leak that occurred over a period of 9 days. The primary cause of the leak was an old, corroded fitting that failed due to age and wear. Removed the compromised component, replaced it with a new standard brass connection, and pressure tested the line to ensure proper operation.",
+    "mitigation_invoice": "On-site inspection revealed that a water supply line fitting in the laundry room failed due to age and long-term wear. The corroded component allowed water to escape into the area, damaging surrounding building materials. Emergency extraction and drying services were performed to mitigate secondary damage.",
+    "repair_estimate": "This scope of work outlines the required repairs for the homeowner's water-damage claim in the laundry room and primary bedroom. The contractor will remove wet drywall, replace baseboards and flooring, and repaint the affected areas. All work will restore both the laundry room and primary bedroom to their pre-loss condition.",
+    "adjuster_notes": "On 2026-02-23, an inspection was conducted for water damage affecting the laundry room and primary bedroom. The inspection confirmed that an old, corroded fitting failed due to age and wear. There was no standing water observed in either room during the site visit."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

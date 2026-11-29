@@ -1,0 +1,203 @@
+{
+  "claim_id": "CLM-00021",
+  "scenario": "water_backup_endorsed",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3190587",
+    "insured_name": "Mason Baker",
+    "property_address": "7306 Burnett Port, Saundersstad, TX 77969",
+    "term_start": "2025-12-06",
+    "term_end": "2026-12-06",
+    "form": "HO-3",
+    "coverage_a_limit": "610000.0",
+    "deductible": "500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-3190587",
+    "insured_name": "Mason Baker",
+    "property_address": "7306 Burnett Port, Saundersstad, TX 77969",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-19",
+    "loss_description": "Dirty water came up through the floor drain in the laundry room.",
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3190587",
+    "insured_name": "Mason Baker",
+    "property_address": "7306 Burnett Port, Saundersstad, TX 77969",
+    "term_start": "2025-12-06",
+    "term_end": "2026-12-06",
+    "coverage_a_limit": 610000.0,
+    "deductible": 500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-99213",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-16",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 945.07
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-68781",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-21",
+    "cause_description": "Category 3 water backed up through the floor drain in the laundry room due to a blockage in the municipal sewer line. The sewage affected the structural materials and surrounding contents in the space. Emergency mitigation services were performed to extract the standing waste and sanitize the property.",
+    "total_amount": 1855.78
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      175.3
+    ],
+    [
+      "Water extraction",
+      488.72
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      354.56
+    ],
+    [
+      "Air movers (5 days)",
+      575.79
+    ],
+    [
+      "Antimicrobial treatment",
+      261.41
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-23",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 187.0,
+        "unit_price": 2.63,
+        "amount": 491.81
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 298.0,
+        "unit_price": 4.66,
+        "amount": 1388.68
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 110.0,
+        "unit_price": 5.36,
+        "amount": 589.6
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 363.0,
+        "unit_price": 1.42,
+        "amount": 515.46
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 566.2,
+        "amount": 566.2
+      }
+    ],
+    "subtotal": 3551.75,
+    "tax": 293.02,
+    "total_amount": 3844.77
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "laundry_room-sewage-1",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "laundry_room-sewage-2",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 3844.77,
+  "messy": true,
+  "mess": {
+    "declarations": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "start_date"
+    },
+    "repair_estimate": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Inspected and serviced a property where sewage backed up through the main floor drain into the laundry room due to a blockage in the municipal sewer line. The active backflow condition lasted for less than a day before line clearance and system restoration were completed. All impacted pipe sections were thoroughly snaked and disinfected to ensure normal drainage functionality.",
+    "mitigation_invoice": "Category 3 water backed up through the floor drain in the laundry room due to a blockage in the municipal sewer line. The sewage affected the structural materials and surrounding contents in the space. Emergency mitigation services were performed to extract the standing waste and sanitize the property.",
+    "repair_estimate": "This scope of work outlines the necessary property repairs following water damage within the laundry room. Contractors will remove wet drywall and dispose of the impacted materials safely. Next, technicians will replace baseboards and flooring to match the existing interior standards. Finally, the team will repaint all restored wall surfaces to return the area to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-20, I inspected the insured's laundry room following a loss report. Sewage backed up through a floor drain from the municipal sewer line, causing contamination to the surrounding structure. During the site visit, standing water was observed across the floor, requiring immediate professional extraction and remediation."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "END-WATER-BACKUP"
+  ]
+}

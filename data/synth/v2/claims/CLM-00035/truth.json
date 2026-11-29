@@ -1,0 +1,157 @@
+{
+  "claim_id": "CLM-00035",
+  "scenario": "wear_and_tear",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-7071997",
+    "insured_name": "Carla Walton",
+    "property_address": "7533 Michael Underpass Apt. 241, Heatherburgh, TX 78029",
+    "term_start": "2025-08-23",
+    "term_end": "2026-08-23",
+    "form": "HO-3",
+    "coverage_a_limit": "525000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-7071997",
+    "insured_name": "Carla Walton",
+    "property_address": "7533 Michael Underpass Apt. 241, Heatherburgh, TX 78029",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-20",
+    "loss_description": "An old fitting gave way under the sink in the hallway and water leaked out.",
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-7071997",
+    "insured_name": "Carla Walton",
+    "property_address": "7533 Michael Underpass Apt. 241, Heatherburgh, TX 78029",
+    "term_start": "2025-08-23",
+    "term_end": "2026-08-23",
+    "coverage_a_limit": 525000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-78292",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-18",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 8,
+    "total_amount": 1255.31
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-78998",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-21",
+    "cause_description": "Water damage was identified in the main hallway after a plumbing connection failed. An inspection determined that an old, corroded fitting had succumbed to age and gradual wear. Mitigation technicians stabilized the hallway area to prevent secondary damage to the home.",
+    "total_amount": 2639.57
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      227.94
+    ],
+    [
+      "Water extraction",
+      1186.08
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      213.79
+    ],
+    [
+      "Air movers (3 days)",
+      553.75
+    ],
+    [
+      "Antimicrobial treatment",
+      458.01
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-23",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 104.0,
+        "unit_price": 5.53,
+        "amount": 575.12
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 190.0,
+        "unit_price": 1.95,
+        "amount": 370.5
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 278.0,
+        "unit_price": 1.73,
+        "amount": 480.94
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 178.0,
+        "unit_price": 2.03,
+        "amount": 361.34
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 530.26,
+        "amount": 530.26
+      }
+    ],
+    "subtotal": 2318.16,
+    "tax": 191.25,
+    "total_amount": 2509.41
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-23",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "hallway-water_stain-2",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "hallway-water_stain-1",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 2509.41,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Upon inspection of the plumbing system in the hallway, I located a failed pipe fitting behind the wall. The old fitting was severely corroded and had failed due to age and wear, causing water leakage over a period of 8 days. I removed the damaged components, installed a new copper fitting, and pressure-tested the line to ensure proper operation.",
+    "mitigation_invoice": "Water damage was identified in the main hallway after a plumbing connection failed. An inspection determined that an old, corroded fitting had succumbed to age and gradual wear. Mitigation technicians stabilized the hallway area to prevent secondary damage to the home.",
+    "repair_estimate": "This estimate outlines the required scope of work to address water damage in the home's hallway. Technicians will carefully remove wet drywall from the affected areas to allow for complete structural drying. Following the mitigation process, contractors will replace baseboards and flooring, and then fully repaint the walls to return the space to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-23, an inspection of the hallway was conducted to assess water damage caused by a failed plumbing component. Findings indicate an old, corroded fitting failed due to age and wear over time. There was no standing water observed in the hallway during the inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

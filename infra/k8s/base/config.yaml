@@ -1,0 +1,11 @@
+# Non-secret settings shared by the Python workloads. API keys and gateway tokens come from the
+# claims-secrets Secret, which is created out of band and never committed.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: claims-config
+data:
+  RUNTIME: local
+  OBJECT_STORE_ROOT: /data/object_store
+  GATEWAY_URL: http://gateway:8000
+  GATEWAY_MCP_URL: http://gateway:8000/agent/mcp

@@ -1,0 +1,206 @@
+{
+  "claim_id": "CLM-00011",
+  "scenario": "burst_pipe",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-8583595",
+    "insured_name": "Susan Robinson",
+    "property_address": "64507 Diana Dale, Lake Bailey, TX 75578",
+    "term_start": "2025-09-23",
+    "term_end": "2026-09-23",
+    "form": "HO-3",
+    "coverage_a_limit": "385000.0",
+    "deductible": "1000.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-8583595",
+    "insured_name": "Susan Robinson",
+    "property_address": "64507 Diana Dale, Lake Bailey, TX 75578",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-17",
+    "loss_description": "A pipe burst in the primary bedroom during the freeze and water spread fast.",
+    "affected_rooms": [
+      "primary bedroom",
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-8583595",
+    "insured_name": "Susan Robinson",
+    "property_address": "64507 Diana Dale, Lake Bailey, TX 75578",
+    "term_start": "2025-09-23",
+    "term_end": "2026-09-23",
+    "coverage_a_limit": 385000.0,
+    "deductible": 1000.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-51673",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-18",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 978.68
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-12254",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-20",
+    "cause_description": "During the recent hard freeze, a water supply pipe froze and burst suddenly. This caused significant water damage affecting the primary bedroom. Emergency water mitigation services were initiated immediately to perform water extraction and structural drying.",
+    "total_amount": 3274.31
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      169.5
+    ],
+    [
+      "Water extraction",
+      1757.64
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      317.71
+    ],
+    [
+      "Air movers (4 days)",
+      676.84
+    ],
+    [
+      "Antimicrobial treatment",
+      352.62
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-23",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 85.0,
+        "unit_price": 8.62,
+        "amount": 732.7
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 61.0,
+        "unit_price": 8.92,
+        "amount": 544.12
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 134.0,
+        "unit_price": 3.03,
+        "amount": 406.02
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 120.0,
+        "unit_price": 4.04,
+        "amount": 484.8
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 698.17,
+        "amount": 698.17
+      }
+    ],
+    "subtotal": 2865.81,
+    "tax": 236.43,
+    "total_amount": 3102.24
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-21",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "primary bedroom",
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-standing_water-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "main_bathroom-standing_water-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "main_bathroom-water_stain-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3102.24,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "deductible"
+    },
+    "plumber_invoice": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": "invoice_number"
+    },
+    "mitigation_invoice": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": true,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "On-site emergency service performed to repair a water supply pipe that froze and burst during the recent hard freeze. The active leak occurred in the wall cavity of the primary bedroom and lasted for less than a day before emergency shutoff. Cut out the damaged pipe section, soldered replacement copper fittings, and pressure-tested the line to ensure complete integrity.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe froze and burst suddenly. This caused significant water damage affecting the primary bedroom. Emergency water mitigation services were initiated immediately to perform water extraction and structural drying.",
+    "repair_estimate": "This scope of work outlines the necessary repairs for the water-damaged areas within the primary bedroom and main bathroom. Contractors will remove wet drywall, replace baseboards, and install new flooring throughout both affected rooms. Once structural elements are replaced, technicians will repaint all prepped surfaces to restore the areas to their pre-loss condition.",
+    "adjuster_notes": "On 2026-02-21, an onsite inspection was completed regarding a water supply pipe that burst suddenly when it froze during the hard freeze. Significant standing water remained in the primary bedroom and main bathroom at the time of inspection. Emergency restoration was requested to dry out the affected spaces."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

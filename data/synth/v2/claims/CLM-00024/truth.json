@@ -1,0 +1,152 @@
+{
+  "claim_id": "CLM-00024",
+  "scenario": "inflated_estimate",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-2282827",
+    "insured_name": "Scott Bennett",
+    "property_address": "44590 Laura Haven, South Kylie, TX 76250",
+    "term_start": "2025-09-28",
+    "term_end": "2026-09-28",
+    "form": "HO-3",
+    "coverage_a_limit": "625000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-2282827",
+    "insured_name": "Scott Bennett",
+    "property_address": "44590 Laura Haven, South Kylie, TX 76250",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-20",
+    "loss_description": "A pipe burst in the primary bedroom during the freeze and water spread fast.",
+    "affected_rooms": [
+      "primary bedroom",
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-2282827",
+    "insured_name": "Scott Bennett",
+    "property_address": "44590 Laura Haven, South Kylie, TX 76250",
+    "term_start": "2025-09-28",
+    "term_end": "2026-09-28",
+    "coverage_a_limit": 625000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-79863",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-17",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 731.82
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-37391",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-19",
+    "end_date": "2026-02-22",
+    "cause_description": "During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging water into the structure. The resulting water damage severely impacted the primary bedroom. Emergency mitigation services were performed to extract standing water and stabilize the property.",
+    "total_amount": 2041.26
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      345.71
+    ],
+    [
+      "Water extraction",
+      757.58
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      247.28
+    ],
+    [
+      "Air movers (3 days)",
+      504.88
+    ],
+    [
+      "Antimicrobial treatment",
+      185.81
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-23",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 369.0,
+        "unit_price": 5.08,
+        "amount": 1874.52
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 325.0,
+        "unit_price": 3.54,
+        "amount": 1150.5
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 323.0,
+        "unit_price": 4.48,
+        "amount": 1447.04
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 388.0,
+        "unit_price": 5.2,
+        "amount": 2017.6
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1902.1,
+        "amount": 1902.1
+      }
+    ],
+    "subtotal": 8391.76,
+    "tax": 692.32,
+    "total_amount": 9084.08
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "primary bedroom",
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-water_stain-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 1803.44,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call where a water supply pipe burst suddenly after freezing during the hard freeze. The leak originated inside the primary bedroom and active water discharge occurred for less than a day before being successfully isolated. Plumbers cut out the damaged section of pipe, installed a new fitting, and restored water service to the property.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging water into the structure. The resulting water damage severely impacted the primary bedroom. Emergency mitigation services were performed to extract standing water and stabilize the property.",
+    "repair_estimate": "This scope of work details the necessary property restoration for the primary bedroom and main bathroom following a covered water loss. Contractors will remove wet drywall, replace baseboards and flooring, and perform drywall repairs. Finally, technicians will repaint the impacted areas to complete the repair process.",
+    "adjuster_notes": "On 2026-02-22, an inspection was performed for the reported loss affecting the primary bedroom and main bathroom. A water supply pipe burst suddenly when it froze during the hard freeze, causing moisture damage to drywall and flooring. At the time of the site visit, there was no standing water remaining in either room."
+  },
+  "gold_route": "SIU",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

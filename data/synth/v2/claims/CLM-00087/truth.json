@@ -1,0 +1,184 @@
+{
+  "claim_id": "CLM-00087",
+  "scenario": "burst_pipe",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-1422207",
+    "insured_name": "Richard Martin",
+    "property_address": "76413 Alexandra Points, Evansmouth, TX 79476",
+    "term_start": "2025-06-20",
+    "term_end": "2026-06-20",
+    "form": "HO-3",
+    "coverage_a_limit": "605000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-1422207",
+    "insured_name": "Richard Martin",
+    "property_address": "76413 Alexandra Points, Evansmouth, TX 79476",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-17",
+    "loss_description": "A pipe burst in the hallway during the freeze and water spread fast.",
+    "affected_rooms": [
+      "hallway",
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-1422207",
+    "insured_name": "Richard Martin",
+    "property_address": "76413 Alexandra Points, Evansmouth, TX 79476",
+    "term_start": "2025-06-20",
+    "term_end": "2026-06-20",
+    "coverage_a_limit": 605000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-59411",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-19",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 607.08
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-64096",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-22",
+    "cause_description": "A water supply pipe burst suddenly when it froze during the hard freeze, releasing pressurized water into the structure. The sudden discharge saturated the building materials throughout the main hallway. Emergency mitigation technicians performed standing water extraction and set up drying equipment to stabilize the affected area.",
+    "total_amount": 1915.58
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      187.75
+    ],
+    [
+      "Water extraction",
+      787.85
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      412.87
+    ],
+    [
+      "Air movers (4 days)",
+      364.31
+    ],
+    [
+      "Antimicrobial treatment",
+      162.8
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-27",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 284.0,
+        "unit_price": 0.62,
+        "amount": 176.08
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 341.0,
+        "unit_price": 0.67,
+        "amount": 228.47
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 64.0,
+        "unit_price": 5.38,
+        "amount": 344.32
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 306.0,
+        "unit_price": 1.28,
+        "amount": 391.68
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 331.77,
+        "amount": 331.77
+      }
+    ],
+    "subtotal": 1472.32,
+    "tax": 121.47,
+    "total_amount": 1593.79
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "hallway",
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "hallway-standing_water-2",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "main_bathroom-water_stain-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 1593.79,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "invoice_number"
+    },
+    "mitigation_invoice": {
+      "scan": true,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call regarding a water supply pipe that burst suddenly after freezing during the hard freeze. Located and repaired the ruptured line within the wall cavity of the main hallway by cutting out the compromised section and soldering new copper fittings. The duration of the active leak was less than a day prior to service, and the plumbing system successfully passed a final pressure test.",
+    "mitigation_invoice": "A water supply pipe burst suddenly when it froze during the hard freeze, releasing pressurized water into the structure. The sudden discharge saturated the building materials throughout the main hallway. Emergency mitigation technicians performed standing water extraction and set up drying equipment to stabilize the affected area.",
+    "repair_estimate": "This scope of work outlines the necessary repairs for the water damage affecting the hallway and main bathroom. Technicians will remove wet drywall from the impacted walls, then repaint all restored surfaces. Finally, crew members will replace baseboards and flooring throughout both designated areas to complete the restoration.",
+    "adjuster_notes": "On 2026-02-19, I conducted an inspection of the property following a reported loss. A water supply pipe burst suddenly when it froze during the hard freeze, causing extensive damage to the hallway and main bathroom. Upon entry, standing water was observed throughout both affected areas."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

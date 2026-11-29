@@ -1,0 +1,149 @@
+{
+  "claim_id": "CLM-00042",
+  "scenario": "wear_and_tear",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-6601960",
+    "insured_name": "Kevin Walker",
+    "property_address": "3120 Nathan Lane, Lake Dianabury, TX 76089",
+    "term_start": "2025-12-11",
+    "term_end": "2026-12-11",
+    "form": "HO-3",
+    "coverage_a_limit": "645000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-6601960",
+    "insured_name": "Kevin Walker",
+    "property_address": "3120 Nathan Lane, Lake Dianabury, TX 76089",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-18",
+    "loss_description": "An old fitting gave way under the sink in the main bathroom and water leaked out.",
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-6601960",
+    "insured_name": "Kevin Walker",
+    "property_address": "3120 Nathan Lane, Lake Dianabury, TX 76089",
+    "term_start": "2025-12-11",
+    "term_end": "2026-12-11",
+    "coverage_a_limit": 645000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-52463",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-18",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 5,
+    "total_amount": 1164.49
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-27116",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "Water damage was identified in the main bathroom following a plumbing component failure. An old fixture fitting had become severely corroded over time and finally failed due to age and normal wear. Mitigation technicians extracted standing water and installed drying equipment to stabilize the affected area.",
+    "total_amount": 4142.55
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      238.47
+    ],
+    [
+      "Water extraction",
+      1621.69
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      614.26
+    ],
+    [
+      "Air movers (6 days)",
+      1168.9
+    ],
+    [
+      "Antimicrobial treatment",
+      499.23
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-27",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 53.0,
+        "unit_price": 15.16,
+        "amount": 803.48
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 362.0,
+        "unit_price": 4.1,
+        "amount": 1484.2
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 145.0,
+        "unit_price": 6.18,
+        "amount": 896.1
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 73.0,
+        "unit_price": 23.6,
+        "amount": 1722.8
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 2065.05,
+        "amount": 2065.05
+      }
+    ],
+    "subtotal": 6971.63,
+    "tax": 575.16,
+    "total_amount": 7546.79
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-21",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-water_stain-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 7546.79,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to a service call in the main bathroom to address a plumbing leak caused by an old supply line fitting that had corroded due to age and wear. The fitting finally failed after leaking continuously over a period of 5 days. Isolated the water supply, removed the failed component, installed a new replacement fitting, and pressure-tested the system to ensure no further leaks.",
+    "mitigation_invoice": "Water damage was identified in the main bathroom following a plumbing component failure. An old fixture fitting had become severely corroded over time and finally failed due to age and normal wear. Mitigation technicians extracted standing water and installed drying equipment to stabilize the affected area.",
+    "repair_estimate": "This scope of work outlines the necessary restoration services for the homeowner's water-damage claim in the main bathroom. Contractors will remove wet drywall and replace baseboards and flooring throughout the impacted area. Additionally, technicians will repaint all repaired surfaces to return the space to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-21, an inspection was conducted in the main bathroom to evaluate the reported damage. The loss occurred when an old, corroded fitting failed due to age and wear. There was no standing water present at the time of the visit."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "claim_id": "CLM-00003",
+  "scenario": "lapsed_policy",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-6975651",
+    "insured_name": "Shelly Russell",
+    "property_address": "53170 Nicholas Prairie Suite 147, New David, TX 77468",
+    "term_start": "2024-12-29",
+    "term_end": "2025-12-29",
+    "form": "HO-3",
+    "coverage_a_limit": "215000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-6975651",
+    "insured_name": "Shelly Russell",
+    "property_address": "53170 Nicholas Prairie Suite 147, New David, TX 77468",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-15",
+    "loss_description": "A pipe burst in the basement during the freeze and water spread fast.",
+    "affected_rooms": [
+      "basement",
+      "primary bedroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-6975651",
+    "insured_name": "Shelly Russell",
+    "property_address": "53170 Nicholas Prairie Suite 147, New David, TX 77468",
+    "term_start": "2024-12-29",
+    "term_end": "2025-12-29",
+    "coverage_a_limit": 215000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-80654",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-16",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 422.27
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-13417",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-20",
+    "cause_description": "During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging clean water into the basement. This sudden and accidental discharge resulted in standing water and damage to the affected structural materials. Emergency mitigation services were promptly performed to extract standing water and dry out the property.",
+    "total_amount": 2672.15
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      193.23
+    ],
+    [
+      "Water extraction",
+      1338.48
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      264.61
+    ],
+    [
+      "Air movers (3 days)",
+      587.92
+    ],
+    [
+      "Antimicrobial treatment",
+      287.91
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 181.0,
+        "unit_price": 3.99,
+        "amount": 722.19
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 289.0,
+        "unit_price": 1.62,
+        "amount": 468.18
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 205.0,
+        "unit_price": 3.91,
+        "amount": 801.55
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 83.0,
+        "unit_price": 5.56,
+        "amount": 461.48
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 385.22,
+        "amount": 385.22
+      }
+    ],
+    "subtotal": 2838.62,
+    "tax": 234.19,
+    "total_amount": 3072.81
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-18",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "basement",
+      "primary bedroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-water_stain-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3072.81,
+  "messy": true,
+  "mess": {
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": "start_date"
+    },
+    "repair_estimate": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call after a water supply pipe froze and burst suddenly during the hard freeze, discharging water into the basement. Upon arrival, the technician isolated the main line to contain the leak, which was active for less than a day. Replaced the compromised pipe section, restored water service, and tested the entire plumbing system for proper operation.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe froze and burst suddenly, discharging clean water into the basement. This sudden and accidental discharge resulted in standing water and damage to the affected structural materials. Emergency mitigation services were promptly performed to extract standing water and dry out the property.",
+    "repair_estimate": "This scope of work details the required repairs for the homeowner's water-damage claim in the basement and primary bedroom. Our team will remove wet drywall, replace baseboards and flooring, and repaint all impacted surfaces. All restoration work across both specified areas will be executed to match existing finishes.",
+    "adjuster_notes": "On 2026-02-18, I conducted a site inspection regarding a water supply pipe that burst suddenly when it froze during the hard freeze. The resulting moisture impacted the basement and the primary bedroom. There was no standing water present at the time of inspection as emergency mitigation services had already begun extraction."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "COND-POLICY-PERIOD"
+  ]
+}

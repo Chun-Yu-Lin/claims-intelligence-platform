@@ -83,7 +83,7 @@ services:
     build:
       context: services/review_ui
     ports:
-      - "5173:5173"
+      - "5173:80"
     depends_on:
       gateway: { condition: service_healthy }
 

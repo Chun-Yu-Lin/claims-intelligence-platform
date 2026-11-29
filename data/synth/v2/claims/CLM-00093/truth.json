@@ -1,0 +1,150 @@
+{
+  "claim_id": "CLM-00093",
+  "scenario": "burst_pipe",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-9332606",
+    "insured_name": "Craig Cooper",
+    "property_address": "788 Traci Lights, Lake Michaelland, TX 76369",
+    "term_start": "2025-03-25",
+    "term_end": "2026-03-25",
+    "form": "HO-3",
+    "coverage_a_limit": "440000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-9332606",
+    "insured_name": "Craig Cooper",
+    "property_address": "788 Traci Lights, Lake Michaelland, TX 76369",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-20",
+    "loss_description": "A pipe burst in the basement during the freeze and water spread fast.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-9332606",
+    "insured_name": "Craig Cooper",
+    "property_address": "788 Traci Lights, Lake Michaelland, TX 76369",
+    "term_start": "2025-03-25",
+    "term_end": "2026-03-25",
+    "coverage_a_limit": 440000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-84038",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-19",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 911.47
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-60111",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-22",
+    "cause_description": "A water supply pipe burst suddenly when it froze during the hard freeze, releasing water into the structure. The water damage was sustained primarily within the finished basement. Emergency mitigation technicians extracted standing water and set up drying equipment to stabilize the property.",
+    "total_amount": 3103.12
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      152.27
+    ],
+    [
+      "Water extraction",
+      1458.37
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      427.09
+    ],
+    [
+      "Air movers (4 days)",
+      740.41
+    ],
+    [
+      "Antimicrobial treatment",
+      324.98
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 55.0,
+        "unit_price": 8.16,
+        "amount": 448.8
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 50.0,
+        "unit_price": 17.52,
+        "amount": 876.0
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 203.0,
+        "unit_price": 3.14,
+        "amount": 637.42
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 382.0,
+        "unit_price": 2.44,
+        "amount": 932.08
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 920.69,
+        "amount": 920.69
+      }
+    ],
+    "subtotal": 3814.99,
+    "tax": 314.74,
+    "total_amount": 4129.73
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-21",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-standing_water-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 4129.73,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call regarding a water supply pipe that froze and burst suddenly during the recent hard freeze. Upon arrival, located the damaged line in the basement, isolated the system, and cut out the damaged pipe section. Installed new copper piping and successfully restored full water pressure to the residence, resolving the active leak in less than a day.",
+    "mitigation_invoice": "A water supply pipe burst suddenly when it froze during the hard freeze, releasing water into the structure. The water damage was sustained primarily within the finished basement. Emergency mitigation technicians extracted standing water and set up drying equipment to stabilize the property.",
+    "repair_estimate": "This scope of work outlines the required restoration services for the water-damaged basement. Contractor will remove wet drywall, replace baseboards and flooring, and repaint all affected wall areas. All repairs will be performed using standard industry methods to restore the space to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-21, an onsite inspection was conducted in the basement where a water supply pipe burst suddenly when it froze during the hard freeze. Upon arrival, I observed active standing water covering the concrete slab. Emergency mitigation was recommended to extract the water and dry the impacted building materials."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

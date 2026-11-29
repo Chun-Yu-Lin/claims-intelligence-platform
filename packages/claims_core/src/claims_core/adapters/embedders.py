@@ -22,6 +22,15 @@ class GeminiEmbedder:
         options = types.HttpOptions(timeout=int(timeout_s * 1000))
         return cls(genai.Client(api_key=api_key, http_options=options))
 
+    @classmethod
+    def from_vertex(
+        cls, project: str, location: str, *, timeout_s: float = 60.0
+    ) -> "GeminiEmbedder":
+        options = types.HttpOptions(timeout=int(timeout_s * 1000))
+        return cls(
+            genai.Client(vertexai=True, project=project, location=location, http_options=options)
+        )
+
     def embed(self, text: str) -> list[float]:
         response = self._client.models.embed_content(
             model=self.model,

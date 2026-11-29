@@ -36,3 +36,42 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+
+  eval-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.1"
+      - run: uv python install 3.13
+      - run: sudo apt-get update && sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0
+      - run: uv sync --all-packages --locked
+      # Replays every report from the committed dataset and cassettes, requires them unchanged,
+      # then checks the domain-spec targets. CI never makes paid model calls.
+      - run: make eval-gate
+
+  infra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.17.2"
+      - run: terraform -chdir=infra/terraform fmt -check
+      - run: terraform -chdir=infra/terraform init -backend=false
+      - run: terraform -chdir=infra/terraform validate
+      - name: Validate the Kustomize overlays
+        run: |
+          curl -sSL https://github.com/yannh/kubeconform/releases/download/v0.6.7/kubeconform-linux-amd64.tar.gz | tar xz
+          for overlay in local gcp; do
+            kubectl kustomize "infra/k8s/overlays/$overlay" > "$overlay.yaml"
+            ./kubeconform -strict -ignore-missing-schemas -kubernetes-version 1.30.0 -summary "$overlay.yaml"
+          done
+
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f Dockerfile.python -t claims-python:ci .
+      - run: docker build -t claims-ui:ci services/review_ui

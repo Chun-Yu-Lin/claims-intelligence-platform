@@ -1,0 +1,167 @@
+{
+  "claim_id": "CLM-00034",
+  "scenario": "long_term_seepage",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-9721280",
+    "insured_name": "Ryan Little",
+    "property_address": "0615 Garrison Club, Davidton, TX 76107",
+    "term_start": "2025-06-21",
+    "term_end": "2026-06-21",
+    "form": "HO-3",
+    "coverage_a_limit": "450000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-9721280",
+    "insured_name": "Ryan Little",
+    "property_address": "0615 Garrison Club, Davidton, TX 76107",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-19",
+    "loss_description": "Noticed a warped floor and musty smell in the kitchen; water under cabinet.",
+    "affected_rooms": [
+      "kitchen",
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-9721280",
+    "insured_name": "Ryan Little",
+    "property_address": "0615 Garrison Club, Davidton, TX 76107",
+    "term_start": "2025-06-21",
+    "term_end": "2026-06-21",
+    "coverage_a_limit": 450000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-66390",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-16",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 74,
+    "total_amount": 779.91
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-51226",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-21",
+    "cause_description": "The property experienced water damage in the kitchen resulting from a slow leak. Moisture continued to seep into the surrounding area for weeks before anyone noticed. Standard mitigation procedures were executed to stabilize the structure.",
+    "total_amount": 3561.95
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      311.63
+    ],
+    [
+      "Water extraction",
+      1419.56
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      506.48
+    ],
+    [
+      "Air movers (5 days)",
+      856.31
+    ],
+    [
+      "Antimicrobial treatment",
+      467.97
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-22",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 101.0,
+        "unit_price": 11.6,
+        "amount": 1171.6
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 183.0,
+        "unit_price": 5.75,
+        "amount": 1052.25
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 360.0,
+        "unit_price": 1.65,
+        "amount": 594.0
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 269.0,
+        "unit_price": 1.91,
+        "amount": 513.79
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1317.14,
+        "amount": 1317.14
+      }
+    ],
+    "subtotal": 4648.78,
+    "tax": 383.52,
+    "total_amount": 5032.3
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "kitchen",
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "kitchen-mold-2",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "main_bathroom-mold-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "main_bathroom-mold-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 5032.3,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Inspected the plumbing system in the kitchen to address water damage resulting from an undetected supply line issue. A slow leak had caused moisture to seep into the subflooring and cabinet bases over a period of 74 days before discovery. Replaced the compromised pipe fittings, sealed all connection points, and confirmed the line pressure was stable.",
+    "mitigation_invoice": "The property experienced water damage in the kitchen resulting from a slow leak. Moisture continued to seep into the surrounding area for weeks before anyone noticed. Standard mitigation procedures were executed to stabilize the structure.",
+    "repair_estimate": "The scope of work for this water damage restoration project includes necessary repairs in the kitchen and main bathroom. Technicians will remove wet drywall, replace damaged baseboards, and replace flooring throughout both rooms. To complete the restoration, workers will fully repaint the affected walls.",
+    "adjuster_notes": "On 2026-02-22, an inspection was conducted in the kitchen and main bathroom regarding an ongoing water claim. The policyholder reported that a slow leak seeped water for weeks before anyone noticed the damage. At the time of the site visit, there was no standing water observed, though residual moisture damage was present."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

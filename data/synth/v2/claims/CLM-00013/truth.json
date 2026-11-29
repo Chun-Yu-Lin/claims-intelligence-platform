@@ -1,0 +1,161 @@
+{
+  "claim_id": "CLM-00013",
+  "scenario": "long_term_seepage",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-9872790",
+    "insured_name": "Jennifer White DDS",
+    "property_address": "0189 Ariana Wall, Mccannberg, TX 79089",
+    "term_start": "2025-06-25",
+    "term_end": "2026-06-25",
+    "form": "HO-3",
+    "coverage_a_limit": "220000.0",
+    "deductible": "1000.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-9872790",
+    "insured_name": "Jennifer White DDS",
+    "property_address": "0189 Ariana Wall, Mccannberg, TX 79089",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-19",
+    "loss_description": "Noticed a warped floor and musty smell in the main bathroom; water under cabinet.",
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-9872790",
+    "insured_name": "Jennifer White DDS",
+    "property_address": "0189 Ariana Wall, Mccannberg, TX 79089",
+    "term_start": "2025-06-25",
+    "term_end": "2026-06-25",
+    "coverage_a_limit": 220000.0,
+    "deductible": 1000.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-50440",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-16",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 65,
+    "total_amount": 458.3
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-87954",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-22",
+    "cause_description": "The property sustained water damage due to a slow leak originating behind the fixtures in the main bathroom. Water continued to seep into the surrounding building materials for weeks before anyone noticed the issue. Emergency mitigation services were required to dry out the impacted area and stabilize the structure.",
+    "total_amount": 2901.25
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      314.64
+    ],
+    [
+      "Water extraction",
+      1257.24
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      354.04
+    ],
+    [
+      "Air movers (5 days)",
+      725.34
+    ],
+    [
+      "Antimicrobial treatment",
+      249.99
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 313.0,
+        "unit_price": 1.16,
+        "amount": 363.08
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 66.0,
+        "unit_price": 12.26,
+        "amount": 809.16
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 134.0,
+        "unit_price": 3.77,
+        "amount": 505.18
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 113.0,
+        "unit_price": 7.32,
+        "amount": 827.16
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 627.06,
+        "amount": 627.06
+      }
+    ],
+    "subtotal": 3131.64,
+    "tax": 258.36,
+    "total_amount": 3390.0
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-mold-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "main_bathroom-mold-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3390.0,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Inspected and repaired supply piping located in the main bathroom following reports of subfloor moisture damage. A diagnostic evaluation confirmed that a slow leak had allowed water to seep into adjacent structural elements for an estimated 65 days prior to discovery. Replaced the compromised section of pipe, restored proper system pressure, and verified that all newly installed fittings are leak-free.",
+    "mitigation_invoice": "The property sustained water damage due to a slow leak originating behind the fixtures in the main bathroom. Water continued to seep into the surrounding building materials for weeks before anyone noticed the issue. Emergency mitigation services were required to dry out the impacted area and stabilize the structure.",
+    "repair_estimate": "This scope of work details the necessary restoration procedures for the water-damage claim affecting the main bathroom. Contractors will remove wet drywall from the affected wall sections to ensure proper moisture mitigation. Once the area is dry, the team will replace baseboards and flooring before applying a fresh coat of primer and paint to complete the repair.",
+    "adjuster_notes": "On 2026-02-20, I completed a site inspection of the main bathroom following a water damage claim. The insured explained that a slow leak seeped water for weeks before anyone noticed the issue. At the time of the inspection, there was no standing water present, though moisture meters recorded elevated levels in the surrounding vanity and floorboards."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

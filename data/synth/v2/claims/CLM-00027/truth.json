@@ -1,0 +1,181 @@
+{
+  "claim_id": "CLM-00027",
+  "scenario": "burst_pipe",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3959999",
+    "insured_name": "David Schwartz",
+    "property_address": "340 Lawson Overpass Apt. 517, New Julie, TX 79625",
+    "term_start": "2025-08-14",
+    "term_end": "2026-08-14",
+    "form": "HO-3",
+    "coverage_a_limit": "380000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-3959999",
+    "insured_name": "David Schwartz",
+    "property_address": "340 Lawson Overpass Apt. 517, New Julie, TX 79625",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-18",
+    "loss_description": "A pipe burst in the kitchen during the freeze and water spread fast.",
+    "affected_rooms": [
+      "kitchen",
+      "hallway"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3959999",
+    "insured_name": "David Schwartz",
+    "property_address": "340 Lawson Overpass Apt. 517, New Julie, TX 79625",
+    "term_start": "2025-08-14",
+    "term_end": "2026-08-14",
+    "coverage_a_limit": 380000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-51767",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-20",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1340.56
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-32182",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-19",
+    "end_date": "2026-02-22",
+    "cause_description": "A water supply pipe burst suddenly in the kitchen after freezing during the recent hard freeze. This sudden release of clean water caused standing water and structural moisture throughout the affected area. Mitigation services were performed immediately to extract water and dry out impacted building materials.",
+    "total_amount": 2756.33
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      173.86
+    ],
+    [
+      "Water extraction",
+      1241.15
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      337.84
+    ],
+    [
+      "Air movers (3 days)",
+      513.43
+    ],
+    [
+      "Antimicrobial treatment",
+      490.05
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-27",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 379.0,
+        "unit_price": 1.95,
+        "amount": 739.05
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 143.0,
+        "unit_price": 4.76,
+        "amount": 680.68
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 69.0,
+        "unit_price": 16.7,
+        "amount": 1152.3
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 126.0,
+        "unit_price": 5.39,
+        "amount": 679.14
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1415.1,
+        "amount": 1415.1
+      }
+    ],
+    "subtotal": 4666.27,
+    "tax": 384.97,
+    "total_amount": 5051.24
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "kitchen",
+      "hallway"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "kitchen-water_stain-2",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 5051.24,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Performed emergency plumbing repairs in the kitchen where a water supply pipe froze and burst suddenly during the hard freeze. The active leak occurred for less than a day prior to emergency isolation of the water line. Replaced the damaged section of pipe, restored full water pressure, and verified that the system is fully operational and leak-free.",
+    "mitigation_invoice": "A water supply pipe burst suddenly in the kitchen after freezing during the recent hard freeze. This sudden release of clean water caused standing water and structural moisture throughout the affected area. Mitigation services were performed immediately to extract water and dry out impacted building materials.",
+    "repair_estimate": "This scope of work outlines the necessary repairs for the water-damaged kitchen and adjacent hallway. Technicians will remove wet drywall, replace baseboards, and replace flooring throughout the impacted areas. Once structural repairs are complete, crew members will repaint all affected walls to restore the space to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-22, an inspection was completed following a report that a water supply pipe burst suddenly when it froze during the hard freeze. The resulting water damage impacted the kitchen and the hallway. The adjuster noted no standing water present at the time of the site visit."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "claim_id": "CLM-00081",
+  "scenario": "wear_and_tear",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3519571",
+    "insured_name": "Steven Rodriguez",
+    "property_address": "489 Flynn Course, Boydland, TX 76731",
+    "term_start": "2025-10-02",
+    "term_end": "2026-10-02",
+    "form": "HO-3",
+    "coverage_a_limit": "440000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-3519571",
+    "insured_name": "Steven Rodriguez",
+    "property_address": "489 Flynn Course, Boydland, TX 76731",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-15",
+    "loss_description": "An old fitting gave way under the sink in the basement and water leaked out.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3519571",
+    "insured_name": "Steven Rodriguez",
+    "property_address": "489 Flynn Course, Boydland, TX 76731",
+    "term_start": "2025-10-02",
+    "term_end": "2026-10-02",
+    "coverage_a_limit": 440000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-47801",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-16",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 8,
+    "total_amount": 394.84
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-30995",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-15",
+    "end_date": "2026-02-20",
+    "cause_description": "Water intrusion occurred in the basement due to the failure of an aging plumbing component. A detailed inspection confirmed that the corroded fitting failed as a result of normal wear and tear over time. Mitigation crews extracted the water and dried the structure to prevent secondary damage.",
+    "total_amount": 3515.81
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      207.6
+    ],
+    [
+      "Water extraction",
+      1746.02
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      516.84
+    ],
+    [
+      "Air movers (5 days)",
+      645.23
+    ],
+    [
+      "Antimicrobial treatment",
+      400.12
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-24",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 83.0,
+        "unit_price": 8.73,
+        "amount": 724.59
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 200.0,
+        "unit_price": 4.34,
+        "amount": 868.0
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 391.0,
+        "unit_price": 0.97,
+        "amount": 379.27
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 81.0,
+        "unit_price": 4.9,
+        "amount": 396.9
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 512.89,
+        "amount": 512.89
+      }
+    ],
+    "subtotal": 2881.65,
+    "tax": 237.74,
+    "total_amount": 3119.39
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-16",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-water_stain-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3119.39,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "coverage_a_limit"
+    },
+    "plumber_invoice": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to a service call regarding a active plumbing leak located in the basement. Inspection revealed that an old, corroded fitting failed due to normal age and wear. The resulting slow leak had been ongoing for approximately 8 days prior to customer discovery. Replaced the damaged section with new brass fittings and restored water pressure to the residence.",
+    "mitigation_invoice": "Water intrusion occurred in the basement due to the failure of an aging plumbing component. A detailed inspection confirmed that the corroded fitting failed as a result of normal wear and tear over time. Mitigation crews extracted the water and dried the structure to prevent secondary damage.",
+    "repair_estimate": "This scope of work details the necessary property repairs required for the affected basement. Contractors will remove wet drywall, repaint the walls, and replace baseboards and flooring to restore the space. All work will be executed according to standard residential restoration practices.",
+    "adjuster_notes": "On 2026-02-16, I completed a field inspection of the basement regarding the reported loss. The damage occurred when an old, corroded fitting failed from age and wear over time. There was no standing water present at the time of the inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

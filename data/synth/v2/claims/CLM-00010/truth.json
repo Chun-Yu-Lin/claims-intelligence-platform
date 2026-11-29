@@ -1,0 +1,166 @@
+{
+  "claim_id": "CLM-00010",
+  "scenario": "burst_pipe",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-8955976",
+    "insured_name": "Susan Mccall",
+    "property_address": "3103 Wiley Ridges Apt. 165, Christopherbury, TX 77828",
+    "term_start": "2025-09-17",
+    "term_end": "2026-09-17",
+    "form": "HO-3",
+    "coverage_a_limit": "580000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-8955976",
+    "insured_name": "Susan Mccall",
+    "property_address": "3103 Wiley Ridges Apt. 165, Christopherbury, TX 77828",
+    "date_of_loss": "2026-02-14",
+    "reported_date": "2026-02-15",
+    "loss_description": "A pipe burst in the main bathroom during the freeze and water spread fast.",
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-8955976",
+    "insured_name": "Susan Mccall",
+    "property_address": "3103 Wiley Ridges Apt. 165, Christopherbury, TX 77828",
+    "term_start": "2025-09-17",
+    "term_end": "2026-09-17",
+    "coverage_a_limit": 580000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-88901",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-14",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 302.85
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-68475",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-20",
+    "cause_description": "A water supply pipe burst suddenly when it froze during the hard freeze. The resulting discharge of water affected the main bathroom and adjacent structural components. Emergency water mitigation services were deployed to extract water, dry the property, and stabilize the structure.",
+    "total_amount": 2359.7
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      275.03
+    ],
+    [
+      "Water extraction",
+      833.72
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      428.39
+    ],
+    [
+      "Air movers (4 days)",
+      507.81
+    ],
+    [
+      "Antimicrobial treatment",
+      314.75
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-22",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 324.0,
+        "unit_price": 1.15,
+        "amount": 372.6
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 133.0,
+        "unit_price": 1.86,
+        "amount": 247.38
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 205.0,
+        "unit_price": 1.77,
+        "amount": 362.85
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 356.0,
+        "unit_price": 1.06,
+        "amount": 377.36
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 307.69,
+        "amount": 307.69
+      }
+    ],
+    "subtotal": 1667.88,
+    "tax": 137.6,
+    "total_amount": 1805.48
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-standing_water-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "main_bathroom-water_stain-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "main_bathroom-standing_water-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 1805.48,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Performed emergency plumbing repairs on a water supply pipe that froze and burst suddenly during the recent hard freeze inside the main bathroom. Upon arrival, verified that the leak duration was less than a day before water to the property was shut off. Isolated and cut out the ruptured pipe section, installed new piping, and pressure-tested the system to ensure safe operation.",
+    "mitigation_invoice": "A water supply pipe burst suddenly when it froze during the hard freeze. The resulting discharge of water affected the main bathroom and adjacent structural components. Emergency water mitigation services were deployed to extract water, dry the property, and stabilize the structure.",
+    "repair_estimate": "This scope of work details the required restoration services for the main bathroom resulting from recent water damage. Technicians will remove wet drywall, replace baseboards and flooring, and repaint all affected wall surfaces. All repairs will be completed in a professional manner to return the space to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, I conducted an inspection of the main bathroom regarding the reported loss. A water supply pipe burst suddenly when it froze during the hard freeze, releasing water into the space. Standing water was observed on the floor throughout the affected room."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

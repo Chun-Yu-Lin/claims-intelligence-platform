@@ -1,0 +1,190 @@
+{
+  "claim_id": "CLM-00074",
+  "scenario": "external_flood",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-5855111",
+    "insured_name": "Mark Kline",
+    "property_address": "2294 Kelley Plaza Apt. 561, Lake Jeremyview, TX 77349",
+    "term_start": "2025-10-31",
+    "term_end": "2026-10-31",
+    "form": "HO-3",
+    "coverage_a_limit": "445000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-5855111",
+    "insured_name": "Mark Kline",
+    "property_address": "2294 Kelley Plaza Apt. 561, Lake Jeremyview, TX 77349",
+    "date_of_loss": "2026-02-14",
+    "reported_date": "2026-02-17",
+    "loss_description": "Water came into the laundry room from outside after the snow melted.",
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-5855111",
+    "insured_name": "Mark Kline",
+    "property_address": "2294 Kelley Plaza Apt. 561, Lake Jeremyview, TX 77349",
+    "term_start": "2025-10-31",
+    "term_end": "2026-10-31",
+    "coverage_a_limit": 445000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-30408",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-15",
+    "cause_category": "external_flood",
+    "leak_duration_days": null,
+    "total_amount": 530.47
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-48387",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-15",
+    "end_date": "2026-02-19",
+    "cause_description": "Extraneous water intrusion occurred when surface water from exterior snowmelt runoff entered the structure from outside. The resulting water damage was confined to the laundry room. A thorough inspection confirmed that all plumbing systems were fully intact and were not the source of the loss.",
+    "total_amount": 2354.16
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      251.54
+    ],
+    [
+      "Water extraction",
+      561.1
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      454.14
+    ],
+    [
+      "Air movers (4 days)",
+      606.95
+    ],
+    [
+      "Antimicrobial treatment",
+      480.43
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-22",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 179.0,
+        "unit_price": 3.21,
+        "amount": 574.59
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 99.0,
+        "unit_price": 3.88,
+        "amount": 384.12
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 376.0,
+        "unit_price": 1.46,
+        "amount": 548.96
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 80.0,
+        "unit_price": 5.05,
+        "amount": 404.0
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 466.85,
+        "amount": 466.85
+      }
+    ],
+    "subtotal": 2378.52,
+    "tax": 196.23,
+    "total_amount": 2574.75
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-18",
+    "observed_cause_category": "external_flood",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "laundry_room-standing_water-2",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "laundry_room-standing_water-1",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 2574.75,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Inspected the plumbing system in the laundry room following a report of water intrusion. The inspection confirmed that exterior surface water from snowmelt runoff entered the property from outside, and no plumbing failure was detected. All supply lines and fixtures were tested and confirmed to be operating normally with no leak found.",
+    "mitigation_invoice": "Extraneous water intrusion occurred when surface water from exterior snowmelt runoff entered the structure from outside. The resulting water damage was confined to the laundry room. A thorough inspection confirmed that all plumbing systems were fully intact and were not the source of the loss.",
+    "repair_estimate": "This scope of work details the necessary restoration services for the homeowner's water-damage claim in the laundry room. Contractors will remove wet drywall, replace baseboards, and install replacement flooring. Once all structural elements are restored, technicians will repaint the affected walls and surfaces to return the area to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-18, I completed an inspection of the insured's laundry room and observed standing water on the floor. The damage was caused by snowmelt runoff entering from the exterior, while the home's plumbing was fine. Exterior surface water pooled against the foundation before entering the structure."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

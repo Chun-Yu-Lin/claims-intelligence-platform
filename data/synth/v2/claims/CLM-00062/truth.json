@@ -1,0 +1,155 @@
+{
+  "claim_id": "CLM-00062",
+  "scenario": "water_backup_endorsed",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-8146187",
+    "insured_name": "Alan Wilson",
+    "property_address": "25863 Thompson Hill Apt. 786, South Danielview, TX 77186",
+    "term_start": "2025-05-17",
+    "term_end": "2026-05-17",
+    "form": "HO-3",
+    "coverage_a_limit": "395000.0",
+    "deductible": "500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "25000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-8146187",
+    "insured_name": "Alan Wilson",
+    "property_address": "25863 Thompson Hill Apt. 786, South Danielview, TX 77186",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-18",
+    "loss_description": "Dirty water came up through the floor drain in the main bathroom.",
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-8146187",
+    "insured_name": "Alan Wilson",
+    "property_address": "25863 Thompson Hill Apt. 786, South Danielview, TX 77186",
+    "term_start": "2025-05-17",
+    "term_end": "2026-05-17",
+    "coverage_a_limit": 395000.0,
+    "deductible": 500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 25000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-45095",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-18",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 1347.48
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-73748",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "The cause of loss was a municipal sewer issue where raw sewage backed up through the floor drain. This incident caused severe water damage and contamination concentrated in the main bathroom. Water mitigation services were immediately initiated to extract the sewage and decontaminate the affected areas.",
+    "total_amount": 3430.92
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      292.37
+    ],
+    [
+      "Water extraction",
+      1310.99
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      620.96
+    ],
+    [
+      "Air movers (6 days)",
+      826.98
+    ],
+    [
+      "Antimicrobial treatment",
+      379.62
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-03-01",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 377.0,
+        "unit_price": 3.61,
+        "amount": 1360.97
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 79.0,
+        "unit_price": 28.17,
+        "amount": 2225.43
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 63.0,
+        "unit_price": 13.12,
+        "amount": 826.56
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 390.0,
+        "unit_price": 3.23,
+        "amount": 1259.7
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 821.17,
+        "amount": 821.17
+      }
+    ],
+    "subtotal": 6493.83,
+    "tax": 535.74,
+    "total_amount": 7029.57
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-21",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "main bathroom",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-sewage-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 7029.57,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency call where sewage backed up through a floor drain in the main bathroom due to a municipal sewer line issue. Plumbing technicians cleared the blockage, sanitized the affected area, and confirmed the active leak duration was less than a day. The plumbing system was subsequently tested and restored to proper working order.",
+    "mitigation_invoice": "The cause of loss was a municipal sewer issue where raw sewage backed up through the floor drain. This incident caused severe water damage and contamination concentrated in the main bathroom. Water mitigation services were immediately initiated to extract the sewage and decontaminate the affected areas.",
+    "repair_estimate": "This estimate outlines the scope of work to repair water damage in the main bathroom and the basement. The contractor will remove wet drywall, repaint, and replace baseboards and flooring throughout the impacted areas. All repairs will be performed to restore the main bathroom and basement to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-21, a field inspection was completed following an incident where sewage backed up through a floor drain from the municipal sewer line into the main bathroom and basement. Upon arrival, active standing water was present throughout the basement and the main bathroom. Mitigation efforts have been recommended to commence immediately for health and safety reasons."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "END-WATER-BACKUP"
+  ]
+}

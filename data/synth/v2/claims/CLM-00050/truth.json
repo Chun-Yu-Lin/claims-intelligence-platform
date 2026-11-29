@@ -1,0 +1,167 @@
+{
+  "claim_id": "CLM-00050",
+  "scenario": "wear_and_tear",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-7483893",
+    "insured_name": "Tammy Burns",
+    "property_address": "883 Bell Station Apt. 194, Kellyside, TX 79789",
+    "term_start": "2025-08-10",
+    "term_end": "2026-08-10",
+    "form": "HO-3",
+    "coverage_a_limit": "410000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-7483893",
+    "insured_name": "Tammy Burns",
+    "property_address": "883 Bell Station Apt. 194, Kellyside, TX 79789",
+    "date_of_loss": "2026-02-18",
+    "reported_date": "2026-02-21",
+    "loss_description": "An old fitting gave way under the sink in the kitchen and water leaked out.",
+    "affected_rooms": [
+      "kitchen",
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-7483893",
+    "insured_name": "Tammy Burns",
+    "property_address": "883 Bell Station Apt. 194, Kellyside, TX 79789",
+    "term_start": "2025-08-10",
+    "term_end": "2026-08-10",
+    "coverage_a_limit": 410000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-84954",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-19",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 10,
+    "total_amount": 1373.77
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-23448",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-19",
+    "end_date": "2026-02-23",
+    "cause_description": "Water damage occurred in the kitchen due to an old plumbing supply line fitting that failed. Inspection revealed that the fitting had become severely corroded over time and succumbed to normal age and wear. Mitigation services were performed to extract moisture and dry out the affected structural materials.",
+    "total_amount": 2780.12
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      272.89
+    ],
+    [
+      "Water extraction",
+      1218.83
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      347.07
+    ],
+    [
+      "Air movers (4 days)",
+      611.85
+    ],
+    [
+      "Antimicrobial treatment",
+      329.48
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-28",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 171.0,
+        "unit_price": 3.8,
+        "amount": 649.8
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 103.0,
+        "unit_price": 5.79,
+        "amount": 596.37
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 107.0,
+        "unit_price": 6.76,
+        "amount": 723.32
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 396.0,
+        "unit_price": 1.09,
+        "amount": 431.64
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 496.04,
+        "amount": 496.04
+      }
+    ],
+    "subtotal": 2897.17,
+    "tax": 239.02,
+    "total_amount": 3136.19
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-23",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "kitchen",
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "kitchen-water_stain-2",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "laundry_room-water_stain-2",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "laundry_room-water_stain-1",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3136.19,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to a service call regarding a leaking pipe fitting under the sink in the kitchen. Inspection revealed that an old, corroded fitting had failed due to age and normal wear. The resulting slow leak persisted for approximately 10 days prior to complete shut-off and repair. Removed the failed fitting, installed new brass connections, and verified system integrity.",
+    "mitigation_invoice": "Water damage occurred in the kitchen due to an old plumbing supply line fitting that failed. Inspection revealed that the fitting had become severely corroded over time and succumbed to normal age and wear. Mitigation services were performed to extract moisture and dry out the affected structural materials.",
+    "repair_estimate": "This scope of work outlines the necessary restoration services for the homeowner's water-damage claim affecting the kitchen and laundry room. Technicians will remove wet drywall, replace baseboards, and replace flooring in both designated areas. Upon completing structural repairs, crews will prep and repaint all affected walls to return the property to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-23, an inspection of the property revealed water damage impacting both the kitchen and laundry room. The cause of the loss was determined to be an old, corroded fitting that failed from age and wear. There was no standing water present in the affected areas during the site visit."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "claim_id": "CLM-00038",
+  "scenario": "lapsed_policy",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-9999694",
+    "insured_name": "Angel Ayers",
+    "property_address": "35534 Young Islands, East Tamarashire, TX 75552",
+    "term_start": "2026-04-04",
+    "term_end": "2027-04-04",
+    "form": "HO-3",
+    "coverage_a_limit": "215000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-9999694",
+    "insured_name": "Angel Ayers",
+    "property_address": "35534 Young Islands, East Tamarashire, TX 75552",
+    "date_of_loss": "2026-02-14",
+    "reported_date": "2026-02-15",
+    "loss_description": "A pipe burst in the main bathroom during the freeze and water spread fast.",
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-9999694",
+    "insured_name": "Angel Ayers",
+    "property_address": "35534 Young Islands, East Tamarashire, TX 75552",
+    "term_start": "2026-04-04",
+    "term_end": "2027-04-04",
+    "coverage_a_limit": 215000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-35243",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-15",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 954.61
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-89261",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-14",
+    "end_date": "2026-02-18",
+    "cause_description": "During the recent hard freeze, a water supply pipe burst suddenly when it froze in the residence. This incident released a high volume of pressurized water into the main bathroom, causing significant structural water damage to walls and flooring. Emergency mitigation crews performed immediate water extraction and installed drying equipment to stabilize the property.",
+    "total_amount": 2625.11
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      298.56
+    ],
+    [
+      "Water extraction",
+      801.48
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      365.74
+    ],
+    [
+      "Air movers (4 days)",
+      614.57
+    ],
+    [
+      "Antimicrobial treatment",
+      544.76
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-21",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 141.0,
+        "unit_price": 2.88,
+        "amount": 406.08
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 129.0,
+        "unit_price": 2.57,
+        "amount": 331.53
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 156.0,
+        "unit_price": 3.0,
+        "amount": 468.0
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 65.0,
+        "unit_price": 5.01,
+        "amount": 325.65
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 475.04,
+        "amount": 475.04
+      }
+    ],
+    "subtotal": 2006.3,
+    "tax": 165.52,
+    "total_amount": 2171.82
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "main bathroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "main_bathroom-standing_water-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "main_bathroom-water_stain-2",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "main_bathroom-water_stain-1",
+      "observation": {
+        "room": "main bathroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 2171.82,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency call for a water supply pipe that burst suddenly when it froze during the hard freeze. Located the damaged supply line serving the main bathroom and performed necessary pipe section replacements. The active leak duration was less than a day due to prompt main shut-off by the homeowner. Pressure-tested the restored lines to ensure complete system integrity.",
+    "mitigation_invoice": "During the recent hard freeze, a water supply pipe burst suddenly when it froze in the residence. This incident released a high volume of pressurized water into the main bathroom, causing significant structural water damage to walls and flooring. Emergency mitigation crews performed immediate water extraction and installed drying equipment to stabilize the property.",
+    "repair_estimate": "This estimate outlines the scope of work to address water damage within the main bathroom. Contractor crews will remove wet drywall, replace baseboards and flooring, and repaint all affected areas. All restoration efforts will be completed to return the damaged space to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, I completed the field inspection for the water damage claim in the main bathroom. A water supply pipe burst suddenly when it froze during the hard freeze. Upon arrival, standing water was actively covering the floor area."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "COND-POLICY-PERIOD"
+  ]
+}

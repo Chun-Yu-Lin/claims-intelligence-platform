@@ -18,6 +18,16 @@ class GeminiLLMClient:
         options = types.HttpOptions(timeout=int(timeout_s * 1000))
         return cls(genai.Client(api_key=api_key, http_options=options))
 
+    @classmethod
+    def from_vertex(
+        cls, project: str, location: str, *, timeout_s: float = 120.0
+    ) -> "GeminiLLMClient":
+        """Gemini through Vertex AI (gcp runtime); credentials come from Workload Identity."""
+        options = types.HttpOptions(timeout=int(timeout_s * 1000))
+        return cls(
+            genai.Client(vertexai=True, project=project, location=location, http_options=options)
+        )
+
     def generate_json(self, request: LLMRequest) -> LLMResponse:
         start = time.perf_counter()
         contents: list = [request.prompt]

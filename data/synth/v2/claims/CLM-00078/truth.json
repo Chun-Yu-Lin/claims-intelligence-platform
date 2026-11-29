@@ -1,0 +1,159 @@
+{
+  "claim_id": "CLM-00078",
+  "scenario": "wear_and_tear",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3375102",
+    "insured_name": "Garrett Barrera",
+    "property_address": "646 Bianca Lakes, Tuckerburgh, TX 79390",
+    "term_start": "2025-04-16",
+    "term_end": "2026-04-16",
+    "form": "HO-3",
+    "coverage_a_limit": "205000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-3375102",
+    "insured_name": "Garrett Barrera",
+    "property_address": "646 Bianca Lakes, Tuckerburgh, TX 79390",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-19",
+    "loss_description": "An old fitting gave way under the sink in the kitchen and water leaked out.",
+    "affected_rooms": [
+      "kitchen",
+      "primary bedroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3375102",
+    "insured_name": "Garrett Barrera",
+    "property_address": "646 Bianca Lakes, Tuckerburgh, TX 79390",
+    "term_start": "2025-04-16",
+    "term_end": "2026-04-16",
+    "coverage_a_limit": 205000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-60948",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-19",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 8,
+    "total_amount": 839.58
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-32847",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-19",
+    "end_date": "2026-02-25",
+    "cause_description": "Water damage occurred in the kitchen area after an old plumbing fitting failed due to age and wear. The original metal component had become severely corroded over time, resulting in an active leak that impacted the surrounding materials. Mitigation technicians extracted standing water and set up drying equipment to stabilize the affected structure.",
+    "total_amount": 2865.44
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      328.5
+    ],
+    [
+      "Water extraction",
+      893.77
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      696.51
+    ],
+    [
+      "Air movers (6 days)",
+      614.1
+    ],
+    [
+      "Antimicrobial treatment",
+      332.56
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-03-02",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 73.0,
+        "unit_price": 13.3,
+        "amount": 970.9
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 290.0,
+        "unit_price": 4.42,
+        "amount": 1281.8
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 393.0,
+        "unit_price": 1.58,
+        "amount": 620.94
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 45.0,
+        "unit_price": 20.7,
+        "amount": 931.5
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 798.96,
+        "amount": 798.96
+      }
+    ],
+    "subtotal": 4604.1,
+    "tax": 379.84,
+    "total_amount": 4983.94
+  },
+  "estimate_vendor": "Prairie Restoration Contractors",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "kitchen",
+      "primary bedroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "kitchen-water_stain-1",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "kitchen-water_stain-2",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 4983.94,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Inspected and repaired a failed supply line fitting located under the sink in the kitchen. The failure occurred because the original pipe fitting was heavily corroded due to age and normal wear. Assessment indicates the slow leak had been actively discharging for 8 days prior to system isolation. Replaced the damaged fitting with a new brass connection and confirmed the line is fully operational.",
+    "mitigation_invoice": "Water damage occurred in the kitchen area after an old plumbing fitting failed due to age and wear. The original metal component had become severely corroded over time, resulting in an active leak that impacted the surrounding materials. Mitigation technicians extracted standing water and set up drying equipment to stabilize the affected structure.",
+    "repair_estimate": "This scope of work details the necessary repairs for the water damage claim affecting the kitchen and primary bedroom. Technicians will remove wet drywall, replace baseboards and flooring, and repaint all impacted surfaces. All work will be performed to restore both rooms to their pre-loss condition.",
+    "adjuster_notes": "On Feb 20, 2026, I inspected the reported water damage impacting the kitchen and primary bedroom. The source of the leak was determined to be an old, corroded fitting that finally failed from age and wear. There was no standing water present at the time of the inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

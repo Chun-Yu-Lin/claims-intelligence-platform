@@ -1,0 +1,153 @@
+{
+  "claim_id": "CLM-00080",
+  "scenario": "external_flood",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-5983891",
+    "insured_name": "Sarah Wilson",
+    "property_address": "3942 Pace Square Apt. 503, North Mikayla, TX 79518",
+    "term_start": "2025-06-12",
+    "term_end": "2026-06-12",
+    "form": "HO-3",
+    "coverage_a_limit": "295000.0",
+    "deductible": "2500.0",
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": "10000.0"
+  },
+  "fnol": {
+    "policy_number": "HO3-5983891",
+    "insured_name": "Sarah Wilson",
+    "property_address": "3942 Pace Square Apt. 503, North Mikayla, TX 79518",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-19",
+    "loss_description": "Water came into the basement from outside after the snow melted.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-5983891",
+    "insured_name": "Sarah Wilson",
+    "property_address": "3942 Pace Square Apt. 503, North Mikayla, TX 79518",
+    "term_start": "2025-06-12",
+    "term_end": "2026-06-12",
+    "coverage_a_limit": 295000.0,
+    "deductible": 2500.0,
+    "endorsements": [
+      "HO 04 95 Water Back-up and Sump Discharge or Overflow"
+    ],
+    "water_backup_sublimit": 10000.0
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-26295",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-17",
+    "cause_category": "external_flood",
+    "leak_duration_days": null,
+    "total_amount": 279.96
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-69055",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-19",
+    "end_date": "2026-02-25",
+    "cause_description": "Water entered the property's basement from the exterior due to heavy snowmelt runoff. An inspection confirmed that the plumbing system was intact and not the source of the intrusion. The cause of loss is classified as exterior surface water entering the structure.",
+    "total_amount": 3522.87
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      183.7
+    ],
+    [
+      "Water extraction",
+      1767.12
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      620.99
+    ],
+    [
+      "Air movers (6 days)",
+      558.63
+    ],
+    [
+      "Antimicrobial treatment",
+      392.43
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-27",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 178.0,
+        "unit_price": 5.2,
+        "amount": 925.6
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 242.0,
+        "unit_price": 1.75,
+        "amount": 423.5
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 100.0,
+        "unit_price": 4.48,
+        "amount": 448.0
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 109.0,
+        "unit_price": 3.26,
+        "amount": 355.34
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 946.01,
+        "amount": 946.01
+      }
+    ],
+    "subtotal": 3098.45,
+    "tax": 255.62,
+    "total_amount": 3354.07
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "external_flood",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-standing_water-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 3354.07,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Performed a detailed plumbing inspection in the basement to investigate recent water intrusion. The evaluation confirmed that exterior surface water from snowmelt runoff entered the structure, and there was no plumbing failure found anywhere in the home's systems. All domestic supply lines and drainage piping were tested and confirmed to be intact with no leak present.",
+    "mitigation_invoice": "Water entered the property's basement from the exterior due to heavy snowmelt runoff. An inspection confirmed that the plumbing system was intact and not the source of the intrusion. The cause of loss is classified as exterior surface water entering the structure.",
+    "repair_estimate": "The scope of work for this water-damage restoration estimate covers the necessary repairs within the basement. Technicians will remove wet drywall, replace baseboards and flooring, and repaint all affected surfaces. All work will be completed in accordance with standard industry guidelines to return the space to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-20, an inspection of the insured basement was conducted. Surface water from exterior snowmelt runoff entered the home from outside, while all plumbing fixtures were found to be completely fine. Standing water remained present in the room during the evaluation."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

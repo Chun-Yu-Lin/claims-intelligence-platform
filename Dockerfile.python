@@ -11,5 +11,6 @@ COPY services/trust_worker services/trust_worker
 COPY services/claims_gateway services/claims_gateway
 COPY services/agent_service services/agent_service
 COPY evals evals
+COPY data/synth/v2 data/synth/v2
 RUN uv sync --all-packages --locked --no-dev
 ENV PATH="/app/.venv/bin:$PATH"

@@ -1,0 +1,160 @@
+{
+  "claim_id": "CLM-00066",
+  "scenario": "burst_pipe",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-7563018",
+    "insured_name": "Susan Caldwell",
+    "property_address": "43406 Zachary Road Apt. 164, East Ryanmouth, TX 76509",
+    "term_start": "2025-11-04",
+    "term_end": "2026-11-04",
+    "form": "HO-3",
+    "coverage_a_limit": "610000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-7563018",
+    "insured_name": "Susan Caldwell",
+    "property_address": "43406 Zachary Road Apt. 164, East Ryanmouth, TX 76509",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-18",
+    "loss_description": "A pipe burst in the kitchen during the freeze and water spread fast.",
+    "affected_rooms": [
+      "kitchen",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-7563018",
+    "insured_name": "Susan Caldwell",
+    "property_address": "43406 Zachary Road Apt. 164, East Ryanmouth, TX 76509",
+    "term_start": "2025-11-04",
+    "term_end": "2026-11-04",
+    "coverage_a_limit": 610000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-37749",
+    "vendor_name": "Lone Oak Plumbing & Drain",
+    "service_date": "2026-02-18",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 674.94
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-41694",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-24",
+    "cause_description": "A water supply pipe in the kitchen burst suddenly when it froze during the hard freeze. The unexpected discharge of clean water affected the surrounding structural elements, cabinets, and flooring. Emergency mitigation technicians extracted standing water and installed drying equipment to stabilize the property.",
+    "total_amount": 2290.41
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      191.49
+    ],
+    [
+      "Water extraction",
+      587.83
+    ],
+    [
+      "Dehumidifier rental (6 days)",
+      544.35
+    ],
+    [
+      "Air movers (6 days)",
+      700.52
+    ],
+    [
+      "Antimicrobial treatment",
+      266.22
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 150.0,
+        "unit_price": 3.63,
+        "amount": 544.5
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 232.0,
+        "unit_price": 4.12,
+        "amount": 955.84
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 209.0,
+        "unit_price": 3.99,
+        "amount": 833.91
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 97.0,
+        "unit_price": 7.11,
+        "amount": 689.67
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 405.68,
+        "amount": 405.68
+      }
+    ],
+    "subtotal": 3429.6,
+    "tax": 282.94,
+    "total_amount": 3712.54
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "kitchen",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "kitchen-standing_water-1",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "kitchen-water_stain-1",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3712.54,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call regarding a water supply pipe that froze and burst suddenly during the hard freeze in the kitchen. The active leak duration was confirmed to be less than a day prior to emergency shut-off. Cut out the damaged piping section, replaced it with new copper pipe and fittings, and pressure-tested the water supply line to restore safe operation.",
+    "mitigation_invoice": "A water supply pipe in the kitchen burst suddenly when it froze during the hard freeze. The unexpected discharge of clean water affected the surrounding structural elements, cabinets, and flooring. Emergency mitigation technicians extracted standing water and installed drying equipment to stabilize the property.",
+    "repair_estimate": "This scope of work outlines the required restoration services for the water-damaged kitchen and basement areas. Contractor personnel will remove wet drywall, replace baseboards and flooring, and ensure all underlying structural elements are properly prepared. Finally, crews will repaint all affected surfaces to restore the impacted spaces to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-20, an inspection was conducted at the property where a water supply pipe burst suddenly when it froze during the hard freeze. The resulting water affected both the kitchen and basement, with standing water observed at the time of the site visit. Emergency mitigation services have been advised to begin drying out the impacted areas immediately."
+  },
+  "gold_route": "FAST_TRACK",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

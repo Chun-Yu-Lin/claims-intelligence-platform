@@ -1,0 +1,151 @@
+{
+  "claim_id": "CLM-00039",
+  "scenario": "water_backup_unendorsed",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-1991616",
+    "insured_name": "Ashley Webb",
+    "property_address": "63184 Archer Mills Apt. 652, Christopherberg, TX 79660",
+    "term_start": "2025-09-27",
+    "term_end": "2026-09-27",
+    "form": "HO-3",
+    "coverage_a_limit": "240000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-1991616",
+    "insured_name": "Ashley Webb",
+    "property_address": "63184 Archer Mills Apt. 652, Christopherberg, TX 79660",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-16",
+    "loss_description": "Dirty water came up through the floor drain in the laundry room.",
+    "affected_rooms": [
+      "laundry room",
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-1991616",
+    "insured_name": "Ashley Webb",
+    "property_address": "63184 Archer Mills Apt. 652, Christopherberg, TX 79660",
+    "term_start": "2025-09-27",
+    "term_end": "2026-09-27",
+    "coverage_a_limit": 240000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-35667",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-15",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 326.4
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-17820",
+    "vendor_name": "Dry Creek Restoration",
+    "start_date": "2026-02-16",
+    "end_date": "2026-02-19",
+    "cause_description": "The property sustained category 3 black water damage when sewage backed up through a floor drain in the laundry room due to an issue with the municipal sewer line. Emergency mitigation crews performed Category 3 biohazard extraction, cleaning, and decontamination of the affected space. Structural drying and sanitization protocols were executed to prevent secondary damage.",
+    "total_amount": 3005.76
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      330.72
+    ],
+    [
+      "Water extraction",
+      1480.5
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      289.88
+    ],
+    [
+      "Air movers (3 days)",
+      374.25
+    ],
+    [
+      "Antimicrobial treatment",
+      530.41
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-22",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 89.0,
+        "unit_price": 8.96,
+        "amount": 797.44
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 105.0,
+        "unit_price": 8.98,
+        "amount": 942.9
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 51.0,
+        "unit_price": 15.13,
+        "amount": 771.63
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 309.0,
+        "unit_price": 2.28,
+        "amount": 704.52
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 535.96,
+        "amount": 535.96
+      }
+    ],
+    "subtotal": 3752.45,
+    "tax": 309.58,
+    "total_amount": 4062.03
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "laundry room",
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "laundry_room-sewage-1",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 4062.03,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "On-site inspection confirmed that sewage from the municipal sewer line backed up through the floor drain located in the laundry room. The active discharge persisted for less than a day prior to technician arrival and containment. Plumbers cleared the mainline blockage, extracted standing wastewater, and sanitized the immediate area to restore proper system drainage.",
+    "mitigation_invoice": "The property sustained category 3 black water damage when sewage backed up through a floor drain in the laundry room due to an issue with the municipal sewer line. Emergency mitigation crews performed Category 3 biohazard extraction, cleaning, and decontamination of the affected space. Structural drying and sanitization protocols were executed to prevent secondary damage.",
+    "repair_estimate": "This scope of work details the necessary property restoration for the affected basement and laundry room. Technicians will remove wet drywall from damaged walls across both spaces. Following structural drying, the contractor will replace baseboards and flooring before applying a fresh coat to repaint all restored surfaces.",
+    "adjuster_notes": "On 2026-02-19, an onsite inspection was conducted in the basement and laundry room following a reported water loss. The loss occurred when sewage backed up through a floor drain from the municipal sewer line. I observed standing water remaining on the floor surfaces throughout both affected rooms."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

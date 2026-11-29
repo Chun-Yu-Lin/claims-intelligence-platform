@@ -1,0 +1,20 @@
+{"query": "water supply pipe burst after freezing", "relevant": ["SEC1-PERIL-ACCIDENTAL-DISCHARGE", "SEC1-FREEZING-CONDITION"]}
+{"query": "sudden discharge of water from plumbing", "relevant": ["SEC1-PERIL-ACCIDENTAL-DISCHARGE"]}
+{"query": "is the dwelling itself covered", "relevant": ["SEC1-COV-A"]}
+{"query": "slow leak under the sink for several months", "relevant": ["SEC1-EXCL-SEEPAGE"]}
+{"query": "constant seepage over weeks", "relevant": ["SEC1-EXCL-SEEPAGE"]}
+{"query": "sewer backed up into the basement", "relevant": ["END-WATER-BACKUP", "SEC1-EXCL-WATER"]}
+{"query": "sump pump overflow endorsement limit", "relevant": ["END-WATER-BACKUP"]}
+{"query": "flood water entered from outside after heavy rain", "relevant": ["SEC1-EXCL-WATER"]}
+{"query": "surface water and overflow of a river", "relevant": ["SEC1-EXCL-WATER"]}
+{"query": "corroded fitting failed from old age", "relevant": ["SEC1-EXCL-WEAR"]}
+{"query": "deterioration and wear of plumbing", "relevant": ["SEC1-EXCL-WEAR"]}
+{"query": "loss happened after the policy expired", "relevant": ["COND-POLICY-PERIOD"]}
+{"query": "date of loss outside the policy term", "relevant": ["COND-POLICY-PERIOD"]}
+{"query": "mold growth after a leak", "relevant": ["SEC1-EXCL-MOLD"]}
+{"query": "drying and emergency repairs to prevent further damage", "relevant": ["SEC1-ADD-REASONABLE-REPAIRS"]}
+{"query": "what the insured must do after a loss", "relevant": ["COND-DUTIES-AFTER-LOSS"]}
+{"query": "pipes froze while the house was vacant", "relevant": ["SEC1-FREEZING-CONDITION", "SEC1-EXCL-VACANCY"]}
+{"query": "roof collapsed under the weight of snow", "relevant": ["SEC1-PERIL-ICE-SNOW"]}
+{"query": "how the deductible applies", "relevant": ["COND-DEDUCTIBLE"]}
+{"query": "rain came in through a hole made by wind", "relevant": ["SEC1-PERIL-WINDSTORM"]}

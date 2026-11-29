@@ -1,0 +1,166 @@
+{
+  "claim_id": "CLM-00033",
+  "scenario": "inflated_estimate",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-4594430",
+    "insured_name": "Jamie Morgan",
+    "property_address": "228 Candace Locks, Stephensberg, TX 77827",
+    "term_start": "2025-05-05",
+    "term_end": "2026-05-05",
+    "form": "HO-3",
+    "coverage_a_limit": "200000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-4594430",
+    "insured_name": "Jamie Morgan",
+    "property_address": "228 Candace Locks, Stephensberg, TX 77827",
+    "date_of_loss": "2026-02-14",
+    "reported_date": "2026-02-15",
+    "loss_description": "A pipe burst in the primary bedroom during the freeze and water spread fast.",
+    "affected_rooms": [
+      "primary bedroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-4594430",
+    "insured_name": "Jamie Morgan",
+    "property_address": "228 Candace Locks, Stephensberg, TX 77827",
+    "term_start": "2025-05-05",
+    "term_end": "2026-05-05",
+    "coverage_a_limit": 200000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-38937",
+    "vendor_name": "Hill Country Plumbing",
+    "service_date": "2026-02-14",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1134.96
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-24324",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-14",
+    "end_date": "2026-02-18",
+    "cause_description": "On-site inspection revealed that a water supply pipe burst suddenly when it froze during the hard freeze. The resulting discharge of clean water impacted the primary bedroom, causing standing water and elevated moisture levels throughout the space. Emergency mitigation protocols were implemented immediately to extract standing water and dry out affected building materials.",
+    "total_amount": 2887.31
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      228.29
+    ],
+    [
+      "Water extraction",
+      1442.82
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      416.55
+    ],
+    [
+      "Air movers (4 days)",
+      498.5
+    ],
+    [
+      "Antimicrobial treatment",
+      301.15
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-21",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 153.0,
+        "unit_price": 13.62,
+        "amount": 2083.86
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 381.0,
+        "unit_price": 7.59,
+        "amount": 2891.79
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 298.0,
+        "unit_price": 10.22,
+        "amount": 3045.56
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 84.0,
+        "unit_price": 31.47,
+        "amount": 2643.48
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1853.4,
+        "amount": 1853.4
+      }
+    ],
+    "subtotal": 12518.09,
+    "tax": 1032.74,
+    "total_amount": 13550.83
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-18",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "primary bedroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "primary_bedroom-standing_water-1",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "primary_bedroom-standing_water-2",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "primary_bedroom-water_stain-2",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 5440.97,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency plumbing service call where a water supply pipe burst suddenly due to freezing during the hard freeze. The leak originated inside the wall of the primary bedroom and active discharge lasted for less than a day. Isolated the damaged section of piping, removed the broken line, and installed new pipe and fittings. Tested the repaired system under full operating pressure to confirm zero leakage.",
+    "mitigation_invoice": "On-site inspection revealed that a water supply pipe burst suddenly when it froze during the hard freeze. The resulting discharge of clean water impacted the primary bedroom, causing standing water and elevated moisture levels throughout the space. Emergency mitigation protocols were implemented immediately to extract standing water and dry out affected building materials.",
+    "repair_estimate": "This scope of work outlines the necessary repairs for the primary bedroom following the reported water damage. The contractor will remove wet drywall, replace baseboards and flooring, and repaint all affected surfaces to restore the space to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-18, I conducted an inspection of the primary bedroom following a loss where a water supply pipe burst suddenly when it froze during the hard freeze. Upon entering the room, standing water was observed across the flooring, confirming active moisture damage. Mitigation steps were recommended immediately to prevent further loss."
+  },
+  "gold_route": "SIU",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

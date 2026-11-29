@@ -1,0 +1,167 @@
+{
+  "claim_id": "CLM-00058",
+  "scenario": "long_term_seepage",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-4206484",
+    "insured_name": "Michelle Hansen",
+    "property_address": "9661 Pamela Light Apt. 850, New John, TX 79069",
+    "term_start": "2025-11-19",
+    "term_end": "2026-11-19",
+    "form": "HO-3",
+    "coverage_a_limit": "400000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-4206484",
+    "insured_name": "Michelle Hansen",
+    "property_address": "9661 Pamela Light Apt. 850, New John, TX 79069",
+    "date_of_loss": "2026-02-16",
+    "reported_date": "2026-02-16",
+    "loss_description": "Noticed a warped floor and musty smell in the hallway; water under cabinet.",
+    "affected_rooms": [
+      "hallway",
+      "primary bedroom"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-4206484",
+    "insured_name": "Michelle Hansen",
+    "property_address": "9661 Pamela Light Apt. 850, New John, TX 79069",
+    "term_start": "2025-11-19",
+    "term_end": "2026-11-19",
+    "coverage_a_limit": 400000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-29381",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-18",
+    "cause_category": "gradual_seepage",
+    "leak_duration_days": 64,
+    "total_amount": 934.67
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-81150",
+    "vendor_name": "Bluebonnet Water Removal",
+    "start_date": "2026-02-18",
+    "end_date": "2026-02-21",
+    "cause_description": "The cause of loss was a slow leak that went undetected for weeks, causing moisture to seep into the surrounding building materials. The affected area was concentrated in the main hallway, damaging the subfloor and adjacent wall cavities. Water mitigation services were performed to extract moisture and dry the impacted structure.",
+    "total_amount": 2788.96
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      236.21
+    ],
+    [
+      "Water extraction",
+      1187.94
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      339.3
+    ],
+    [
+      "Air movers (3 days)",
+      483.68
+    ],
+    [
+      "Antimicrobial treatment",
+      541.83
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 368.0,
+        "unit_price": 1.61,
+        "amount": 592.48
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 132.0,
+        "unit_price": 4.2,
+        "amount": 554.4
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 328.0,
+        "unit_price": 1.92,
+        "amount": 629.76
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 289.0,
+        "unit_price": 2.22,
+        "amount": 641.58
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 635.63,
+        "amount": 635.63
+      }
+    ],
+    "subtotal": 3053.85,
+    "tax": 251.94,
+    "total_amount": 3305.79
+  },
+  "estimate_vendor": "Capitol Home Repair",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-17",
+    "observed_cause_category": "gradual_seepage",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "hallway",
+      "primary bedroom"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "primary_bedroom-mold-2",
+      "observation": {
+        "room": "primary bedroom",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "hallway-mold-2",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "hallway-mold-1",
+      "observation": {
+        "room": "hallway",
+        "damage_type": "mold",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3305.79,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Inspected and repaired a plumbing failure located behind the wall in the main hallway. Identified a slow leak from a concealed pipe joint that allowed water to seep into surrounding structural materials. Field evaluation confirmed that this gradual discharge persisted for 64 days prior to discovery. Replaced the damaged pipe section, secured all connections, and pressure-tested the system to ensure complete restoration.",
+    "mitigation_invoice": "The cause of loss was a slow leak that went undetected for weeks, causing moisture to seep into the surrounding building materials. The affected area was concentrated in the main hallway, damaging the subfloor and adjacent wall cavities. Water mitigation services were performed to extract moisture and dry the impacted structure.",
+    "repair_estimate": "This scope of work outlines the necessary repairs for the water damage claim affecting the hallway and primary bedroom. Technicians will remove wet drywall, replace baseboards and flooring, and repaint all affected walls and trim. All work across the primary bedroom and hallway will restore the property to its pre-loss condition.",
+    "adjuster_notes": "On Feb 17, 2026, I completed the field inspection of the property and observed no standing water in the hallway or primary bedroom. The policyholder stated that a slow leak seeped water into these areas for weeks before anyone noticed the damage. Moisture tracking confirms water affected the flooring and lower drywall throughout the hallway and primary bedroom."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-SEEPAGE"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "claim_id": "CLM-00060",
+  "scenario": "wear_and_tear",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-4044092",
+    "insured_name": "William Bright",
+    "property_address": "399 Smith Mills Apt. 679, Johnsonfurt, TX 78758",
+    "term_start": "2025-04-29",
+    "term_end": "2026-04-29",
+    "form": "HO-3",
+    "coverage_a_limit": "485000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-4044092",
+    "insured_name": "William Bright",
+    "property_address": "399 Smith Mills Apt. 679, Johnsonfurt, TX 78758",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-18",
+    "loss_description": "An old fitting gave way under the sink in the basement and water leaked out.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-4044092",
+    "insured_name": "William Bright",
+    "property_address": "399 Smith Mills Apt. 679, Johnsonfurt, TX 78758",
+    "term_start": "2025-04-29",
+    "term_end": "2026-04-29",
+    "coverage_a_limit": 485000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-65633",
+    "vendor_name": "Bluebonnet Pipe Works",
+    "service_date": "2026-02-16",
+    "cause_category": "wear_and_tear",
+    "leak_duration_days": 5,
+    "total_amount": 1379.75
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-44686",
+    "vendor_name": "Pecan Street Restoration",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-22",
+    "cause_description": "Water intrusion occurred in the property's basement following a plumbing failure. Upon inspection, technicians identified that an old, corroded fitting finally failed from age and wear. Mitigation services were performed to extract standing water and thoroughly dry out the affected structural materials.",
+    "total_amount": 3021.8
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      319.49
+    ],
+    [
+      "Water extraction",
+      1496.14
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      430.22
+    ],
+    [
+      "Air movers (5 days)",
+      568.38
+    ],
+    [
+      "Antimicrobial treatment",
+      207.57
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-26",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 242.0,
+        "unit_price": 3.35,
+        "amount": 810.7
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 310.0,
+        "unit_price": 2.2,
+        "amount": 682.0
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 92.0,
+        "unit_price": 12.12,
+        "amount": 1115.04
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 203.0,
+        "unit_price": 4.43,
+        "amount": 899.29
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1004.99,
+        "amount": 1004.99
+      }
+    ],
+    "subtotal": 4512.02,
+    "tax": 372.24,
+    "total_amount": 4884.26
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "wear_and_tear",
+    "standing_water_observed": false,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-water_stain-1",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    },
+    {
+      "library_id": "basement-water_stain-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 4884.26,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Responded to a plumbing service call in the basement where an old, corroded fitting failed due to age and wear. The line had been leaking continuously for 5 days prior to homeowner discovery. Removed the worn fitting, spliced in new copper piping, and pressure-tested the line to ensure proper seal and operation.",
+    "mitigation_invoice": "Water intrusion occurred in the property's basement following a plumbing failure. Upon inspection, technicians identified that an old, corroded fitting finally failed from age and wear. Mitigation services were performed to extract standing water and thoroughly dry out the affected structural materials.",
+    "repair_estimate": "This estimate outlines the required scope of work to address water damage within the basement. The contractor will remove wet drywall from the impacted wall sections to facilitate proper structural drying. Once remediation is complete, technicians will repaint the walls and replace baseboards and flooring to restore the space to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-22, an inspection of the basement was conducted following a reported water damage claim. The cause of loss was determined to be an old, corroded fitting that failed due to age and wear. There was no standing water remaining in the area at the time of the inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WEAR"
+  ]
+}

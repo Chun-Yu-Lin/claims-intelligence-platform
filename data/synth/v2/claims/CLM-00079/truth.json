@@ -1,0 +1,157 @@
+{
+  "claim_id": "CLM-00079",
+  "scenario": "water_backup_unendorsed",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-3158854",
+    "insured_name": "Daniel Weber",
+    "property_address": "627 Bell Landing, New Joshua, TX 76278",
+    "term_start": "2025-04-07",
+    "term_end": "2026-04-07",
+    "form": "HO-3",
+    "coverage_a_limit": "190000.0",
+    "deductible": "500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-3158854",
+    "insured_name": "Daniel Weber",
+    "property_address": "627 Bell Landing, New Joshua, TX 76278",
+    "date_of_loss": "2026-02-17",
+    "reported_date": "2026-02-19",
+    "loss_description": "Dirty water came up through the floor drain in the laundry room.",
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-3158854",
+    "insured_name": "Daniel Weber",
+    "property_address": "627 Bell Landing, New Joshua, TX 76278",
+    "term_start": "2025-04-07",
+    "term_end": "2026-04-07",
+    "coverage_a_limit": 190000.0,
+    "deductible": 500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-74317",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-17",
+    "cause_category": "sewer_backup",
+    "leak_duration_days": 0,
+    "total_amount": 278.03
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-73787",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-19",
+    "end_date": "2026-02-22",
+    "cause_description": "Category 3 water damage occurred when sewage backed up through a floor drain from the municipal sewer line. The resulting overflow directly impacted the building materials within the laundry room. Emergency mitigation services were performed to extract wastewater, remove non-salvageable materials, and thoroughly sanitize the space.",
+    "total_amount": 3173.19
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      281.04
+    ],
+    [
+      "Water extraction",
+      1687.55
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      278.33
+    ],
+    [
+      "Air movers (3 days)",
+      475.75
+    ],
+    [
+      "Antimicrobial treatment",
+      450.52
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-25",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 182.0,
+        "unit_price": 2.58,
+        "amount": 469.56
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 156.0,
+        "unit_price": 2.1,
+        "amount": 327.6
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 111.0,
+        "unit_price": 4.13,
+        "amount": 458.43
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 95.0,
+        "unit_price": 4.27,
+        "amount": 405.65
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 274.32,
+        "amount": 274.32
+      }
+    ],
+    "subtotal": 1935.56,
+    "tax": 159.68,
+    "total_amount": 2095.24
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-20",
+    "observed_cause_category": "sewer_backup",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "laundry_room-sewage-2",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "laundry_room-sewage-1",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "sewage",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 2095.24,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "On-site inspection revealed that a municipal sewer line blockage caused raw sewage to enter the laundry room through the floor drain. Plumbing technicians cleared the main line obstruction and restored full flow, resolving the active discharge in less than a day. The area surrounding the floor drain was sanitized and tested to ensure proper system operation after the backup was cleared.",
+    "mitigation_invoice": "Category 3 water damage occurred when sewage backed up through a floor drain from the municipal sewer line. The resulting overflow directly impacted the building materials within the laundry room. Emergency mitigation services were performed to extract wastewater, remove non-salvageable materials, and thoroughly sanitize the space.",
+    "repair_estimate": "This scope of work outlines the necessary restoration services for the water-damaged laundry room. The contractor will remove wet drywall, replace baseboards and flooring, and repaint the affected surfaces. All work will be completed in a professional manner to restore the area to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-20, I inspected the property and observed that sewage backed up through the floor drain in the laundry room from the municipal sewer line. Active standing water was observed throughout the laundry room at the time of inspection. Mitigation measures were recommended for the contaminated area."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

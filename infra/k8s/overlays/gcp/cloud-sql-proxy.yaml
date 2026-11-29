@@ -1,0 +1,16 @@
+# Cloud SQL Auth Proxy as a native sidecar (an init container that keeps running), so the app
+# reaches Postgres on localhost:5432 and Jobs still complete when their main container exits.
+- op: add
+  path: /spec/template/spec/initContainers/0
+  value:
+    name: cloud-sql-proxy
+    image: gcr.io/cloud-sql-connectors/cloud-sql-proxy:2.14.1
+    restartPolicy: Always
+    args:
+      - --private-ip
+      - --port=5432
+      - PROJECT_ID:europe-west1:claims-pg
+    securityContext:
+      runAsNonRoot: true
+    resources:
+      requests: {cpu: 50m, memory: 64Mi}

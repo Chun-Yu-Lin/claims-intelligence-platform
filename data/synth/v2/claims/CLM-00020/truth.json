@@ -1,0 +1,149 @@
+{
+  "claim_id": "CLM-00020",
+  "scenario": "external_flood",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-6888765",
+    "insured_name": "Michelle Barrett",
+    "property_address": "85299 Kerr Pass Apt. 616, Diamondfurt, TX 77347",
+    "term_start": "2025-11-30",
+    "term_end": "2026-11-30",
+    "form": "HO-3",
+    "coverage_a_limit": "435000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-6888765",
+    "insured_name": "Michelle Barrett",
+    "property_address": "85299 Kerr Pass Apt. 616, Diamondfurt, TX 77347",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-16",
+    "loss_description": "Water came into the basement from outside after the snow melted.",
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-6888765",
+    "insured_name": "Michelle Barrett",
+    "property_address": "85299 Kerr Pass Apt. 616, Diamondfurt, TX 77347",
+    "term_start": "2025-11-30",
+    "term_end": "2026-11-30",
+    "coverage_a_limit": 435000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-42876",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-15",
+    "cause_category": "external_flood",
+    "leak_duration_days": null,
+    "total_amount": 361.98
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-59432",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-15",
+    "end_date": "2026-02-19",
+    "cause_description": "Water intrusion occurred when surface water from outdoor snowmelt runoff accumulated around the exterior foundation and entered the structure. The resulting water damage was located entirely in the basement. A thorough inspection confirmed that all interior plumbing was intact and in good working order.",
+    "total_amount": 2651.81
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      181.05
+    ],
+    [
+      "Water extraction",
+      1323.71
+    ],
+    [
+      "Dehumidifier rental (4 days)",
+      395.46
+    ],
+    [
+      "Air movers (4 days)",
+      472.27
+    ],
+    [
+      "Antimicrobial treatment",
+      279.32
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-23",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 171.0,
+        "unit_price": 2.08,
+        "amount": 355.68
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 393.0,
+        "unit_price": 1.45,
+        "amount": 569.85
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 227.0,
+        "unit_price": 2.06,
+        "amount": 467.62
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 138.0,
+        "unit_price": 4.7,
+        "amount": 648.6
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 415.87,
+        "amount": 415.87
+      }
+    ],
+    "subtotal": 2457.62,
+    "tax": 202.75,
+    "total_amount": 2660.37
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "external_flood",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "basement"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "basement-standing_water-2",
+      "observation": {
+        "room": "basement",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 2660.37,
+  "messy": false,
+  "mess": {},
+  "narratives": {
+    "plumber_invoice": "Performed a comprehensive inspection of the basement following reported water intrusion. Determined that the issue was caused by exterior surface water from snowmelt runoff entering the structure rather than any internal mechanical issue. All domestic supply lines, drains, and fixtures were tested and showed no plumbing failure, confirming the plumbing system is in proper working order.",
+    "mitigation_invoice": "Water intrusion occurred when surface water from outdoor snowmelt runoff accumulated around the exterior foundation and entered the structure. The resulting water damage was located entirely in the basement. A thorough inspection confirmed that all interior plumbing was intact and in good working order.",
+    "repair_estimate": "This scope of work outlines the necessary restoration services for the water-damaged basement. Technicians will carefully remove wet drywall from the impacted walls. Additionally, the team will replace baseboards and flooring throughout the affected area. Once installation is complete, workers will repaint the restored surfaces to return the space to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, I completed a site inspection of the basement regarding the reported water intrusion. The investigation confirmed that surface water from exterior snowmelt runoff entered the area, while all plumbing systems remained intact and undamaged. Significant standing water was still present on the basement floor at the time of inspection."
+  },
+  "gold_route": "DESK",
+  "gold_coverage": "NOT_COVERED",
+  "gold_clauses": [
+    "SEC1-EXCL-WATER"
+  ]
+}

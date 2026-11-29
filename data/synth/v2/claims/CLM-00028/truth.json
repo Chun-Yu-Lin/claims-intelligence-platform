@@ -1,0 +1,201 @@
+{
+  "claim_id": "CLM-00028",
+  "scenario": "inflated_estimate",
+  "split": "dev",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-9638331",
+    "insured_name": "William Wilkinson",
+    "property_address": "844 Matthews Extensions Suite 839, New Eric, TX 76239",
+    "term_start": "2025-08-23",
+    "term_end": "2026-08-23",
+    "form": "HO-3",
+    "coverage_a_limit": "220000.0",
+    "deductible": "2500.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-9638331",
+    "insured_name": "William Wilkinson",
+    "property_address": "844 Matthews Extensions Suite 839, New Eric, TX 76239",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-16",
+    "loss_description": "A pipe burst in the laundry room during the freeze and water spread fast.",
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-9638331",
+    "insured_name": "William Wilkinson",
+    "property_address": "844 Matthews Extensions Suite 839, New Eric, TX 76239",
+    "term_start": "2025-08-23",
+    "term_end": "2026-08-23",
+    "coverage_a_limit": 220000.0,
+    "deductible": 2500.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-54381",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-16",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 1313.63
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-14821",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-22",
+    "cause_description": "On-site technicians responded to an emergency call regarding severe water damage caused by a sudden pipe failure. A water supply pipe burst when it froze during the hard freeze, discharging pressurized clean water directly into the laundry room. Technicians performed immediate water extraction and structural drying to remediate the affected building components.",
+    "total_amount": 3745.6
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      347.73
+    ],
+    [
+      "Water extraction",
+      1435.9
+    ],
+    [
+      "Dehumidifier rental (5 days)",
+      595.17
+    ],
+    [
+      "Air movers (5 days)",
+      850.55
+    ],
+    [
+      "Antimicrobial treatment",
+      516.25
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-24",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 83.0,
+        "unit_price": 50.61,
+        "amount": 4200.63
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 246.0,
+        "unit_price": 19.8,
+        "amount": 4870.8
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 197.0,
+        "unit_price": 17.44,
+        "amount": 3435.68
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 298.0,
+        "unit_price": 8.76,
+        "amount": 2610.48
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1986.86,
+        "amount": 1986.86
+      }
+    ],
+    "subtotal": 17104.45,
+    "tax": 1411.12,
+    "total_amount": 18515.57
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-19",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "laundry room"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "laundry_room-standing_water-2",
+      "observation": {
+        "room": "laundry room",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    }
+  ],
+  "supported_estimate_total": 7393.34,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": true,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": {
+        "date_style": "day_first",
+        "amount_style": "usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "mitigation_invoice": {
+      "scan": true,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "repair_estimate": {
+      "scan": true,
+      "format_style": null,
+      "missing_field": null
+    },
+    "adjuster_notes": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "On-site emergency service was completed after a water supply pipe in the laundry room burst suddenly when it froze during the hard freeze. The active leak duration was less than a day due to the main shutoff valve being engaged. The damaged pipe section was replaced, pressure was restored, and all connections were tested to ensure proper operation.",
+    "mitigation_invoice": "On-site technicians responded to an emergency call regarding severe water damage caused by a sudden pipe failure. A water supply pipe burst when it froze during the hard freeze, discharging pressurized clean water directly into the laundry room. Technicians performed immediate water extraction and structural drying to remediate the affected building components.",
+    "repair_estimate": "This scope of work details the required repair services for the water-damaged laundry room. Contractor crew members will remove wet drywall to ensure the structure is properly remediated. Following mitigation, technicians will replace baseboards and flooring throughout the affected space. Lastly, the team will repaint all prepared wall surfaces to restore the room to its pre-loss condition.",
+    "adjuster_notes": "On 2026-02-19, I completed a site inspection of the laundry room following a water loss claim. A water supply pipe burst suddenly when it froze during the hard freeze, discharging water into the room. Visible standing water was observed on the floor during the inspection."
+  },
+  "gold_route": "SIU",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

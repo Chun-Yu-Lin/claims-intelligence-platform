@@ -1,0 +1,191 @@
+{
+  "claim_id": "CLM-00064",
+  "scenario": "inflated_estimate",
+  "split": "test",
+  "cat_event_code": "FREEZE-2026-02",
+  "policy": {
+    "policy_number": "HO3-2496224",
+    "insured_name": "Christine Johnson",
+    "property_address": "592 Megan Mountain Apt. 154, New Lauren, TX 77293",
+    "term_start": "2025-11-04",
+    "term_end": "2026-11-04",
+    "form": "HO-3",
+    "coverage_a_limit": "295000.0",
+    "deductible": "1000.0",
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "fnol": {
+    "policy_number": "HO3-2496224",
+    "insured_name": "Christine Johnson",
+    "property_address": "592 Megan Mountain Apt. 154, New Lauren, TX 77293",
+    "date_of_loss": "2026-02-15",
+    "reported_date": "2026-02-18",
+    "loss_description": "A pipe burst in the kitchen during the freeze and water spread fast.",
+    "affected_rooms": [
+      "kitchen"
+    ]
+  },
+  "declarations": {
+    "policy_number": "HO3-2496224",
+    "insured_name": "Christine Johnson",
+    "property_address": "592 Megan Mountain Apt. 154, New Lauren, TX 77293",
+    "term_start": "2025-11-04",
+    "term_end": "2026-11-04",
+    "coverage_a_limit": 295000.0,
+    "deductible": 1000.0,
+    "endorsements": [],
+    "water_backup_sublimit": null
+  },
+  "plumber_invoice": {
+    "invoice_number": "INV-28505",
+    "vendor_name": "Capitol Rooter Co.",
+    "service_date": "2026-02-16",
+    "cause_category": "sudden_discharge",
+    "leak_duration_days": 0,
+    "total_amount": 447.44
+  },
+  "mitigation_invoice": {
+    "invoice_number": "MIT-17449",
+    "vendor_name": "Hill Country Drying Co.",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-20",
+    "cause_description": "During a recent hard freeze, a water supply pipe in the kitchen froze and suddenly burst. This sudden and accidental event resulted in water damage to the surrounding cabinetry and flooring. Emergency mitigation services were deployed to extract standing water and stabilize the property.",
+    "total_amount": 1989.66
+  },
+  "mitigation_line_items": [
+    [
+      "Emergency service call",
+      206.84
+    ],
+    [
+      "Water extraction",
+      512.07
+    ],
+    [
+      "Dehumidifier rental (3 days)",
+      239.06
+    ],
+    [
+      "Air movers (3 days)",
+      525.94
+    ],
+    [
+      "Antimicrobial treatment",
+      505.75
+    ]
+  ],
+  "repair_estimate": {
+    "estimate_date": "2026-02-21",
+    "line_items": [
+      {
+        "description": "Remove and replace drywall (SF)",
+        "quantity": 310.0,
+        "unit_price": 5.09,
+        "amount": 1577.9
+      },
+      {
+        "description": "Paint walls and ceiling (SF)",
+        "quantity": 235.0,
+        "unit_price": 5.17,
+        "amount": 1214.95
+      },
+      {
+        "description": "Replace baseboard (LF)",
+        "quantity": 123.0,
+        "unit_price": 9.3,
+        "amount": 1143.9
+      },
+      {
+        "description": "Replace flooring (SF)",
+        "quantity": 336.0,
+        "unit_price": 5.55,
+        "amount": 1864.8
+      },
+      {
+        "description": "Debris removal and haul-off (EA)",
+        "quantity": 1.0,
+        "unit_price": 1717.64,
+        "amount": 1717.64
+      }
+    ],
+    "subtotal": 7519.19,
+    "tax": 620.33,
+    "total_amount": 8139.52
+  },
+  "estimate_vendor": "Live Oak Builders",
+  "adjuster_notes": {
+    "inspection_date": "2026-02-22",
+    "observed_cause_category": "sudden_discharge",
+    "standing_water_observed": true,
+    "affected_rooms": [
+      "kitchen"
+    ]
+  },
+  "photos": [
+    {
+      "library_id": "kitchen-standing_water-2",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "standing_water",
+        "standing_water": true
+      }
+    },
+    {
+      "library_id": "kitchen-water_stain-1",
+      "observation": {
+        "room": "kitchen",
+        "damage_type": "water_stain",
+        "standing_water": false
+      }
+    }
+  ],
+  "supported_estimate_total": 3627.27,
+  "messy": true,
+  "mess": {
+    "fnol": {
+      "scan": false,
+      "format_style": {
+        "date_style": "long",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    },
+    "declarations": {
+      "scan": false,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "spaced"
+      },
+      "missing_field": null
+    },
+    "plumber_invoice": {
+      "scan": false,
+      "format_style": null,
+      "missing_field": "service_date"
+    },
+    "repair_estimate": {
+      "scan": true,
+      "format_style": {
+        "date_style": "iso",
+        "amount_style": "plain_usd",
+        "policy_style": "plain"
+      },
+      "missing_field": null
+    }
+  },
+  "narratives": {
+    "plumber_invoice": "Responded to an emergency service call regarding a water supply pipe that burst suddenly when it froze during the hard freeze in the kitchen. The active leak lasted less than a day before emergency shut-off procedures were initiated. Replaced the damaged section of pipe, restored full water pressure, and verified that all connections are secure.",
+    "mitigation_invoice": "During a recent hard freeze, a water supply pipe in the kitchen froze and suddenly burst. This sudden and accidental event resulted in water damage to the surrounding cabinetry and flooring. Emergency mitigation services were deployed to extract standing water and stabilize the property.",
+    "repair_estimate": "This scope of work outlines the necessary property repairs for the water-damage claim in the kitchen. The contractor will remove wet drywall from the impacted walls to prepare the space for reconstruction. Afterwards, crews will replace baseboards and flooring, and repaint the room to restore it to pre-loss condition.",
+    "adjuster_notes": "On 2026-02-22, I conducted an onsite inspection of the insured kitchen following a reported water loss. The cause of loss was confirmed to be a water supply pipe that burst suddenly when it froze during the hard freeze. Upon arrival, standing water was still present across the kitchen floor, requiring immediate mitigation."
+  },
+  "gold_route": "SIU",
+  "gold_coverage": "COVERED",
+  "gold_clauses": [
+    "SEC1-COV-A",
+    "SEC1-PERIL-ACCIDENTAL-DISCHARGE"
+  ]
+}

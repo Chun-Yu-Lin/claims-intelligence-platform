@@ -9,7 +9,6 @@ from pathlib import Path
 
 from psycopg_pool import ConnectionPool
 
-from claims_core.adapters.local_object_store import LocalObjectStore
 from claims_core.db.claims_repo import ClaimRepository
 from claims_core.db.connection import create_pool
 from claims_core.db.policy_repo import PolicyRepository
@@ -80,6 +79,8 @@ def ingest(
 
 
 def main() -> None:
+    from claims_core.adapters.factory import build_object_store
+
     parser = argparse.ArgumentParser(description="Ingest a synthetic claims dataset")
     parser.add_argument("--data-dir", type=Path, default=Path("data/synth/v2"))
     parser.add_argument("--split", choices=["dev", "test"], default=None)
@@ -91,7 +92,7 @@ def main() -> None:
         report = ingest(
             args.data_dir,
             pool=pool,
-            store=LocalObjectStore(settings.object_store_root),
+            store=build_object_store(settings),
             split=args.split,
             limit=args.limit,
         )
