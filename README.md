@@ -4,8 +4,25 @@ Claims intake and triage for US HO-3 **water-damage** claims during a freeze sur
 in, a trust layer extracts and scores facts, an agent proposes a route and a coverage position
 with cited clauses, and a person approves or overrides.
 
+- Executive walkthrough: <https://chun-yu-lin.github.io/claims-intelligence-platform/>
+- Architecture (C4 views): [`docs/architecture.md`](docs/architecture.md)
 - Design spec: [`docs/specs/claims-platform-domain-architecture-design.md`](docs/specs/claims-platform-domain-architecture-design.md)
 - Architecture decisions: [`docs/adr/`](docs/adr/)
+
+## At a glance
+
+Held-out test split (50 synthetic claims). Every figure regenerates from recorded model calls
+with `make eval-reports`, and CI fails if one changes or misses its target.
+
+| Metric | Result | Evidence |
+|---|---|---|
+| Extraction accuracy, clean / messy packets | 99.6% / 100% | [extraction](evals/reports/phase2b-extraction-test.md) |
+| Calibration error (ECE) | 0.004 | [calibration](evals/reports/phase2b-calibration-test.md) |
+| Retrieval recall@5 | 100% | [retrieval](evals/reports/phase3-retrieval.md) |
+| Citation accuracy | 98% | [agent](evals/reports/phase3-agent-test.md) |
+| Auto-route share / wrong auto-routes | 26% / 0% | [agent](evals/reports/phase3-agent-test.md) |
+| Model cost per claim | $0.067 ($0.028 extraction + $0.039 agent) | [extraction](evals/reports/phase2b-extraction-test.md), [agent](evals/reports/phase3-agent-test.md) |
+| Net annual saving, *assumption-based* | $1.63M at 50,000 claims a year | [business case](evals/reports/phase5-business-case.md), [assumptions](evals/business_case.yaml) |
 
 ## Run it (one command)
 
@@ -58,6 +75,8 @@ make eval-dev-record    # record any missing extraction calls (needs all three A
 make eval-agent-dev-record   # one live agent pass over dev (needs GOOGLE_API_KEY and Docker)
 make eval-thresholds    # re-run the dev-only threshold sweep from recorded results
 make eval-retrieval     # retrieval recall@5 over labelled policy queries (no API key)
+uv run eval-routing     # voter-set experiment from the stored extraction votes (no API key)
+uv run eval-business-case   # cost model from the reports and evals/business_case.yaml
 uv run build-policy-index   # re-embed the policy corpus after a clause changes (needs GOOGLE_API_KEY)
 ```
 
@@ -122,7 +141,24 @@ The one test miss is a wear-and-tear claim answered PARTIAL: the agent read the 
 a corroded fitting as covered accidental discharge and only the fitting as excluded. Real HO-3
 forms do cover such ensuing water damage; this dataset's gold labels simplify it to NOT_COVERED.
 
+### Voter sets and business case (Phase 5)
+
+Every subset of the three extraction voters, re-voted from the stored votes
+([dev](evals/reports/phase5-voter-sets-dev.md), [test](evals/reports/phase5-voter-sets-test.md)).
+The pair `claude-haiku-5-5` + `gpt-6-luna` lets no wrong field through at full agreement on
+either split, the same as all three, at $0.0042 instead of $0.0275 per claim. ADR 0010
+recommends it as the next default; the measured setup above still uses all three.
+
+The [business case](evals/reports/phase5-business-case.md) combines the measured costs and
+auto-route share with stated assumptions in [`evals/business_case.yaml`](evals/business_case.yaml)
+(claim volume, adjuster minutes and cost, platform and build cost). At the defaults it shows a net
+saving of $1.63M a year and a payback of about one month. Almost all of it comes from the assumed
+drop from 45 to 15 adjuster minutes per reviewed claim, which no pilot has measured yet.
+
 ## Known limitations
+
+- The business case rests on assumptions, above all the adjuster minutes per claim with and
+  without the assembled evidence; none has been validated with an insurer.
 
 - Static dev bearer tokens for the gateway and no user sign-in. On GCP the workloads use Workload
   Identity, but the gcp overlay and Terraform have been validated, not applied: there is no project

@@ -200,7 +200,7 @@ The order follows a **walking skeleton**: one claim flows end to end first, then
 | 2b. Trust measurement | Cross-model voting (Gemini, Claude, OpenAI), calibration (ECE), routing thresholds justified by data, consistency and agent evals ([spec](phase-2b-trust-measurement-design.md)) | 1, 5 |
 | 3. Policy retrieval | 40-clause HO-3 corpus, semantic search as an MCP tool, procedure-only agent prompt, retrieval recall and citation accuracy evals ([spec](phase-3-policy-retrieval-design.md)) | 2, 3 |
 | 4. Platform + GCP | Images, Kustomize base with local (kind) and gcp overlays, Terraform for GKE Autopilot, GCS and Vertex Gemini adapters, CI eval gate ([spec](phase-4-platform-design.md)) | 5, 6 |
-| 5. Business case + docs | Model-routing experiment, cost model, value summary, C4 on GitHub Pages, demo scripts, tutorial | 7, 8 |
+| 5. Business case + docs | Voter-set experiment, cost model and value summary, C4 views in Mermaid, README results table, executive walkthrough page on GitHub Pages ([spec](phase-5-business-case-design.md)) | 7, 8 |
 
 **Known risk:** Phase 1 introduces five technologies at once (Postgres, ADK, FastMCP, React, LLM extraction). Its implementation plan must be broken into very small steps.
 

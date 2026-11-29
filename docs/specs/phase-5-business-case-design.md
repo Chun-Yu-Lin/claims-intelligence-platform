@@ -1,6 +1,6 @@
 # Phase 5: Business Case and Docs
 
-- **Status:** Draft
+- **Status:** Implemented
 - **Builds on:** [`claims-platform-domain-architecture-design.md`](claims-platform-domain-architecture-design.md) (the domain spec) and Phases 0–4.
 - **Scope:** a lean version of domain-spec Phase 5 (modules 7 and 8):
   - a voter-set experiment replayed from the recorded calls;
@@ -140,3 +140,8 @@
 4. The walkthrough page is live on GitHub Pages, reads all its figures from `numbers.json`, and passes the browser review at desktop and phone width.
 5. ADR 0010 is written, and the domain spec's Phase 5 row is updated.
 6. `make lint && make test` pass.
+
+## 9. Departures from the spec
+
+- The voter-set report is written per split (`phase5-voter-sets-dev` and `-test`), so the ADR 0010 decision is read on dev and confirmed on test.
+- The walkthrough page shows model sets by vendor name ("Claude and OpenAI"), and the eval gate also fails on untracked files under `evals/reports` and `docs/site`.
