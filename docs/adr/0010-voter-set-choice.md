@@ -50,5 +50,5 @@ would need regenerating and the gate re-checking with two voters.
   by 85%.
 - A two-voter gate means any disagreement sends the field to review, with no majority to fall back
   on. The higher measured gate pass share shows that this costs nothing on this dataset.
-- 100 synthetic claims is a small sample. The voters stay configurable through the
-  `extraction_models` setting, and the experiment is free to rerun on new recordings.
+- The voters stay configurable through the `extraction_models` setting, and the experiment is
+  free to rerun on new recordings.

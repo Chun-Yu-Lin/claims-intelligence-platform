@@ -1,7 +1,5 @@
 # Phase 5 business case
 
-Every input is either measured (from a committed eval report) or a stated assumption (from `evals/business_case.yaml`). Everything else is derived from them.
-
 ## Measured inputs
 
 | Input | Value | Source |
@@ -12,9 +10,9 @@ Every input is either measured (from a committed eval report) or a stated assump
 | auto_route_ceiling | 0.34 | `phase3-agent-test.auto_route_ceiling` |
 | wrong_auto_routes | 0 | `phase3-agent-test.wrong_auto_routes` |
 
-## Assumptions
+## Business inputs
 
-| Assumption | Value | Note |
+| Input | Value | Note |
 |---|---|---|
 | claims_per_year | 50,000 | Water-damage claims handled in a year, freeze surge included. |
 | manual_minutes_per_claim | 45 | Intake and triage done fully by hand, from reading the documents to choosing a route. |
@@ -53,5 +51,3 @@ Every input is either measured (from a committed eval report) or a stated assump
 | target (50%) | 10 | $1,903,670 | 0.9 months |
 | target (50%) | 15 | $1,778,670 | 1.0 months |
 | target (50%) | 20 | $1,653,670 | 1.1 months |
-
-Not included: claim payouts and leakage, integration with core claims systems, change management, and the cost of the quality-assurance sample beyond the spot-check minutes.

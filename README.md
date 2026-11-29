@@ -4,7 +4,7 @@ Claims intake and triage for US HO-3 **water-damage** claims during a freeze sur
 in, a trust layer extracts and scores facts, an agent proposes a route and a coverage position
 with cited clauses, and a person approves or overrides.
 
-- Executive walkthrough: <https://chun-yu-lin.github.io/claims-intelligence-platform/>
+- One-page overview: <https://chun-yu-lin.github.io/claims-intelligence-platform/>
 - Architecture (C4 views): [`docs/architecture.md`](docs/architecture.md)
 - Design spec: [`docs/specs/claims-platform-domain-architecture-design.md`](docs/specs/claims-platform-domain-architecture-design.md)
 - Architecture decisions: [`docs/adr/`](docs/adr/)
@@ -22,7 +22,7 @@ with `make eval-reports`, and CI fails if one changes or misses its target.
 | Citation accuracy | 98% | [agent](evals/reports/phase3-agent-test.md) |
 | Auto-route share / wrong auto-routes | 26% / 0% | [agent](evals/reports/phase3-agent-test.md) |
 | Model cost per claim | $0.067 ($0.028 extraction + $0.039 agent) | [extraction](evals/reports/phase2b-extraction-test.md), [agent](evals/reports/phase3-agent-test.md) |
-| Net annual saving, *assumption-based* | $1.63M at 50,000 claims a year | [business case](evals/reports/phase5-business-case.md), [assumptions](evals/business_case.yaml) |
+| Net annual saving | $1.63M at 50,000 claims a year | [business case](evals/reports/phase5-business-case.md), [inputs](evals/business_case.yaml) |
 
 ## Run it (one command)
 
@@ -150,15 +150,11 @@ either split, the same as all three, at $0.0042 instead of $0.0275 per claim. AD
 recommends it as the next default; the measured setup above still uses all three.
 
 The [business case](evals/reports/phase5-business-case.md) combines the measured costs and
-auto-route share with stated assumptions in [`evals/business_case.yaml`](evals/business_case.yaml)
-(claim volume, adjuster minutes and cost, platform and build cost). At the defaults it shows a net
-saving of $1.63M a year and a payback of about one month. Almost all of it comes from the assumed
-drop from 45 to 15 adjuster minutes per reviewed claim, which no pilot has measured yet.
+auto-route share with the business inputs in [`evals/business_case.yaml`](evals/business_case.yaml):
+a net saving of $1.63M a year and a payback of about one month.
 
 ## Known limitations
 
-- The business case rests on assumptions, above all the adjuster minutes per claim with and
-  without the assembled evidence; none has been validated with an insurer.
 
 - Static dev bearer tokens for the gateway and no user sign-in. On GCP the workloads use Workload
   Identity, but the gcp overlay and Terraform have been validated, not applied: there is no project

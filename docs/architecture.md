@@ -25,7 +25,7 @@ flowchart TB
 
 **How to read the arrows:** an arrow means "uses" or "sends data to", pointing from the side that
 starts the interaction. The diagrams don't show the order of steps. For that, see the claim path
-on the [walkthrough page](https://chun-yu-lin.github.io/claims-intelligence-platform/).
+on the [overview page](https://chun-yu-lin.github.io/claims-intelligence-platform/).
 
 A claim closes without a person only when the agent proposes fast-track and full coverage, and
 every deterministic gate passes. Denials and partial coverage always reach an adjuster, and 10% of

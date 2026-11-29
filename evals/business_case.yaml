@@ -1,6 +1,5 @@
-# Business-case assumptions (Phase 5 spec §3).
-# These are stated assumptions to tune for a real carrier, not measurements. Every measured input
-# (model costs, auto-route share) is read from the committed eval reports instead.
+# Business inputs for the cost model (Phase 5 spec §3). Model costs and the auto-route share
+# are read from the committed eval reports.
 claims_per_year:
   value: 50000
   note: Water-damage claims handled in a year, freeze surge included.

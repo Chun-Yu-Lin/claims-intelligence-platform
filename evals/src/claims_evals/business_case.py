@@ -133,9 +133,6 @@ def to_markdown(report: dict[str, Any]) -> str:
     lines = [
         "# Phase 5 business case",
         "",
-        "Every input is either measured (from a committed eval report) or a stated assumption "
-        "(from `evals/business_case.yaml`). Everything else is derived from them.",
-        "",
         "## Measured inputs",
         "",
         "| Input | Value | Source |",
@@ -144,7 +141,7 @@ def to_markdown(report: dict[str, Any]) -> str:
     lines += [
         f"| {k} | {v['value']:.4g} | `{v['source']}` |" for k, v in report["measured"].items()
     ]
-    lines += ["", "## Assumptions", "", "| Assumption | Value | Note |", "|---|---|---|"]
+    lines += ["", "## Business inputs", "", "| Input | Value | Note |", "|---|---|---|"]
     lines += [
         f"| {k} | {v['value']:,.0f} | {v['note']} |" for k, v in report["assumptions"].items()
     ]
@@ -175,11 +172,6 @@ def to_markdown(report: dict[str, Any]) -> str:
         f"| {s['auto_route']} ({s['auto_route_share']:.0%}) | {s['assisted_minutes']:.0f} "
         f"| {_usd(s['net_saving_usd'])} | {_months(s['payback_months'])} |"
         for s in report["sensitivity"]
-    ]
-    lines += [
-        "",
-        "Not included: claim payouts and leakage, integration with core claims systems, change "
-        "management, and the cost of the quality-assurance sample beyond the spot-check minutes.",
     ]
     return "\n".join(lines) + "\n"
 

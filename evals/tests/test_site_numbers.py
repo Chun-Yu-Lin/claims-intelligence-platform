@@ -105,6 +105,7 @@ def test_every_figure_has_value_display_kind_and_source(reports):
         "source": "build",
     }
     assert numbers["net_saving_year"]["display"] == "$1.63M"
+    assert numbers["triage_cost_reduction"]["display"] == "73%"  # 1 - 12.31 / 45
     assert numbers["net_saving_year_at_target"]["display"] == "$1.9M"
 
 

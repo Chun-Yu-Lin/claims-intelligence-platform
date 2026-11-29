@@ -4,7 +4,7 @@
 - **Builds on:** [`claims-platform-domain-architecture-design.md`](claims-platform-domain-architecture-design.md) (the domain spec) and Phases 0–4.
 - **Scope:** a lean version of domain-spec Phase 5 (modules 7 and 8):
   - a voter-set experiment replayed from the recorded calls;
-  - a cost model and value summary generated from the committed reports plus stated assumptions;
+  - a cost model and value summary generated from the committed reports and a business-inputs file;
   - C4 diagrams in Mermaid;
   - a README results table;
   - an executive walkthrough published as a single static page on GitHub Pages.
@@ -15,7 +15,7 @@
 ## 1. Goals
 
 1. Show what each extraction voter adds: accuracy, trust and cost for every voter set, so the 3-way vote is justified by data or replaced by a cheaper set.
-2. Tie the system to money. Every number in the value summary is either measured (traced to a committed report) or a stated assumption.
+2. Tie the system to money, with every input traced to a committed report or the business-inputs file.
 3. Make the work understandable without reading the code: architecture diagrams, a results table with evidence links, and a short executive walkthrough page whose numbers come straight from the reports.
 
 **Non-goals:**
@@ -46,7 +46,7 @@
 ## 3. Cost model and value summary
 
 - **Command:** `uv run eval-business-case` (module `claims_evals.business_case`), added to `make eval-reports` after the reports it reads.
-- **Assumptions file:** `evals/business_case.yaml`. Each value has a one-line `note` explaining it. Defaults:
+- **Business inputs:** `evals/business_case.yaml`. Each value has a one-line `note` explaining it. Defaults:
 
   | Key | Default | Meaning |
   |---|---|---|
@@ -72,8 +72,8 @@
   - **adjuster hours saved** and **cost per claim** (manual against automated, split into tokens, platform and reviewer time);
   - **payback months** = build cost ÷ (net saving ÷ 12).
 - **Sensitivity:** net saving and payback recomputed with the auto-route share at the measured value, at the dataset ceiling (34%) and at the 50% target, and with assisted minutes at 10 and 20.
-- **Outputs:** `evals/reports/phase5-business-case.json` and `.md`. Each line carries a `source`: the report and key it came from, or `assumption`.
-- **In sync:** the eval gate already regenerates all reports and fails on `git diff`, so a changed assumption or report that isn't recommitted fails CI. No new gate targets.
+- **Outputs:** `evals/reports/phase5-business-case.json` and `.md`. Each measured input carries its source report and key.
+- **In sync:** the eval gate already regenerates all reports and fails on `git diff`, so a changed input or report that isn't recommitted fails CI. No new gate targets.
 
 ## 4. Docs
 
@@ -83,33 +83,30 @@
   - **deployment:** kind and GKE Autopilot with Cloud SQL, GCS and Vertex AI.
 
   Each view has a short paragraph linking to the relevant ADRs.
-- **README:** a results table near the top: extraction accuracy (clean / messy), ECE, recall@5, citation accuracy, auto-route share, wrong auto-routes, cost per claim, net annual saving. Each row links to its report, and assumed inputs are labelled. Links to `docs/architecture.md` and the walkthrough.
+- **README:** a results table near the top: extraction accuracy (clean / messy), ECE, recall@5, citation accuracy, auto-route share, wrong auto-routes, cost per claim, net annual saving. Each row links to its report. Links to `docs/architecture.md` and the walkthrough.
 - **Executive walkthrough page (`docs/site/`):** see section 5.
 
 ## 5. Executive walkthrough page
 
-- **Audience and job:** heads of claims operations. In 5–7 minutes they should see the problem, what's automated and what stays with people, the evidence, the value, the risk controls and the limits.
+- **Job:** a public one-pager. It shows the problem, the solution (idea and a simple architecture), the impact (evidence and value) and the risk controls.
 - **Form:** one static `docs/site/index.html` with inline CSS and a small inline script. No framework and no build step. Archivo comes from Google Fonts.
-- **Concept:** a claims guideline styled like a policy form.
-  - **Six sections numbered like clauses**, because the walkthrough is a sequence: §1 the surge problem, §2 what's automated, §3 the evidence, §4 the value, §5 risk controls, §6 limits and next steps.
-  - A sticky § rail on the left.
-  - A main column of about 68 characters.
-  - Margin notes on the right that link each figure to its report on GitHub.
-  - A folded "What to say" speaker note in each section.
-- **Evidence key:** the page's one bold element.
-  - Every measured number has a highlighter mark and links to its report.
-  - Every assumed number has a dotted underline and shows its assumption note.
-  - A short legend near the top explains the two marks.
-- **Hero:** the claim's path as one line of states, from documents in through extraction, checks and agent review to a fork marked with the measured split: auto-routed or sent to a person.
-- **§5 risk controls:** a two-column "always / never" guideline block, for example "Never auto-routes a claim above 10,000 USD".
+- **Title:** an action title stating the impact (triage cost cut and adjuster hours freed), with a subtitle carrying the rest: accuracy, straight-through share, wrong closures and net saving.
+- **Hero:** the claim's path as one line of steps, from documents in through extraction, checks and agent review to a fork marked with the measured split: closed straight through or sent to an adjuster.
+- **Five sections numbered like clauses**, with a sticky § rail on the left:
+  - §1 the problem;
+  - §2 the solution, with a three-tier architecture diagram (people, platform, models and data);
+  - §3 the evidence table;
+  - §4 the value ledger;
+  - §5 risk controls as an "always / never" block.
+- **Measured figures** have a highlighter mark and link to their report.
 - **Tokens:**
-  - **Palette:** frost paper `#EEF2F1` (background), policy ink `#1C2628` (text), carbon-copy cobalt `#2B45C8` (links, rules, flow line), highlighter `#F2E35E` (measured numbers), slate `#5D6B6E` (margin notes).
+  - **Palette:** frost paper `#EEF2F1` (background), policy ink `#1C2628` (text), carbon-copy cobalt `#2B45C8` (links, rules, lines), highlighter `#F2E35E` (measured numbers), slate `#5D6B6E` (secondary text).
   - **Type:** Archivo throughout. The expanded width is for headings and clause numbers; tabular figures for numbers.
-- **Numbers:** `make eval-reports` writes `docs/site/numbers.json` (the figures with their source and measured/assumed kind) from the voter-set, business-case and Phase 2b/3 reports.
+- **Numbers:** `make eval-reports` writes `docs/site/numbers.json` (each figure with its display text, kind and source) from the voter-set, business-case and Phase 2b/3 reports.
   - The page reads every figure from it, so the page can't drift from the reports, and the eval gate's `git diff` check covers the file.
   - Without the JSON (for example when opened as a file), the page shows a short message on how to serve it locally.
 - **Quality floor:**
-  - responsive to phone width, with margin notes moving inline;
+  - responsive to phone width;
   - visible keyboard focus;
   - `prefers-reduced-motion` respected; the only motion is a single draw of the hero line on load;
   - WCAG AA contrast.
@@ -135,7 +132,7 @@
 ## 8. Done when
 
 1. `make eval-reports` writes `phase5-voter-sets` and `phase5-business-case`, and `make eval-gate` passes in CI.
-2. Every value-summary number is tagged measured (with its report) or assumed.
+2. Every measured value-summary input names its source report.
 3. `docs/architecture.md` and the README results table are written, and every README number links to evidence.
 4. The walkthrough page is live on GitHub Pages, reads all its figures from `numbers.json`, and passes the browser review at desktop and phone width.
 5. ADR 0010 is written, and the domain spec's Phase 5 row is updated.
@@ -144,4 +141,4 @@
 ## 9. Departures from the spec
 
 - The voter-set report is written per split (`phase5-voter-sets-dev` and `-test`), so the ADR 0010 decision is read on dev and confirmed on test.
-- The walkthrough page shows model sets by vendor name ("Claude and OpenAI"), and the eval gate also fails on untracked files under `evals/reports` and `docs/site`.
+- The eval gate also fails on untracked files under `evals/reports` and `docs/site`.

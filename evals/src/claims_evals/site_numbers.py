@@ -133,6 +133,11 @@ def build(reports_root: Path) -> dict[str, dict[str, Any]]:
     derived("reviewer_minutes_per_claim", y["reviewer_minutes_per_claim"], lambda x: f"{x:.1f}")
     derived("cost_per_claim_manual", y["cost_per_claim_manual_usd"], usd)
     derived("cost_per_claim_automated", y["cost_per_claim_automated_usd"], usd)
+    derived(
+        "triage_cost_reduction",
+        round(1 - y["cost_per_claim_automated_usd"] / y["cost_per_claim_manual_usd"], 4),
+        lambda x: f"{x:.0%}",
+    )
     derived("payback_months", y["payback_months"], lambda x: "none" if x is None else f"{x:.1f}")
     target = next(
         s
