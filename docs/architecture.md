@@ -8,19 +8,27 @@ in [`adr/`](adr/).
 ## Context
 
 ```mermaid
-flowchart LR
-    policyholder["Policyholder or broker<br/><i>[person]</i><br/>Submits the claim packet: FNOL,<br/>declarations, invoices, estimate, photos"]
-    adjuster["Adjuster<br/><i>[person]</i><br/>Reviews and decides the claims<br/>the system won't close alone"]
+flowchart TB
+    policyholder["Policyholder or broker<br/><i>[person]</i><br/>Files a water-damage claim"]
+    adjuster["Adjuster<br/><i>[person]</i><br/>Handles the claims the platform<br/>doesn't close on its own"]
     platform["Claims intelligence platform<br/><i>[software system]</i><br/>Extracts and scores facts, proposes a route<br/>and coverage position with cited clauses"]
-    models["Model providers<br/><i>[external systems]</i><br/>Gemini, Claude and OpenAI for extraction votes;<br/>Gemini for the agent and embeddings"]
+    google["Google<br/><i>[external system]</i><br/>Gemini API or Vertex AI"]
+    anthropic["Anthropic<br/><i>[external system]</i><br/>Claude API"]
+    openai["OpenAI<br/><i>[external system]</i><br/>OpenAI API"]
 
-    policyholder -- "claim documents" --> platform
-    adjuster -- "approves or overrides" --> platform
-    platform -- "extraction, review, embeddings" --> models
+    policyholder -- "Submits the claim documents" --> platform
+    adjuster -- "Reviews claims sent to a person;<br/>approves or overrides recommendations" --> platform
+    platform -- "Extraction votes, agent reasoning,<br/>policy embeddings" --> google
+    platform -- "Extraction votes" --> anthropic
+    platform -- "Extraction votes" --> openai
 ```
 
-A claim closes without a person only when the agent proposes fast-track, full coverage, and every
-deterministic gate passes. Denials and partial coverage always reach an adjuster, and 10% of
+**How to read the arrows:** an arrow means "uses" or "sends data to", pointing from the side that
+starts the interaction. The diagrams don't show the order of steps. For that, see the claim path
+on the [walkthrough page](https://chun-yu-lin.github.io/claims-intelligence-platform/).
+
+A claim closes without a person only when the agent proposes fast-track and full coverage, and
+every deterministic gate passes. Denials and partial coverage always reach an adjuster, and 10% of
 straight-through claims are sampled for QA.
 
 ## Containers
@@ -30,27 +38,40 @@ flowchart TB
     adjuster["Adjuster<br/><i>[person]</i>"]
 
     subgraph platform["Claims intelligence platform"]
+        intake["Intake job<br/><i>[Python, claims-ingest]</i><br/>Stores each document and<br/>registers the claim"]
         ui["Review UI<br/><i>[React, nginx]</i><br/>Review queue, evidence, decisions"]
         gateway["Claims gateway<br/><i>[FastAPI + FastMCP]</i><br/>REST for the UI, MCP tools for the agent.<br/>Enforces the straight-through gates in code.<br/>In-memory policy index (NumPy cosine)"]
         worker["Trust worker<br/><i>[Python]</i><br/>Extraction by three-model vote,<br/>agreement scoring, rule checks"]
         agent["Agent service<br/><i>[Google ADK]</i><br/>Reviews a claim through MCP and<br/>records a recommendation"]
-        db[("Postgres<br/><i>[database]</i><br/>Claims, fields, checks,<br/>recommendations, audit log")]
-        store[("Object store<br/><i>[local disk or GCS]</i><br/>Raw claim documents")]
+        db[("Postgres<br/><i>[database]</i><br/>Claims and statuses, extracted facts,<br/>checks, recommendations, history")]
+        store[("Object store<br/><i>[local disk or Cloud Storage]</i><br/>Original PDFs and photos")]
     end
 
-    models["Model providers<br/><i>[external]</i>"]
+    subgraph providers["Model providers"]
+        direction LR
+        google["Google<br/><i>[external system]</i>"]
+        anthropic["Anthropic<br/><i>[external system]</i>"]
+        openai["OpenAI<br/><i>[external system]</i>"]
+    end
 
-    adjuster --> ui
-    ui -- "/api (same origin)" --> gateway
+    adjuster -- "Reviews and decides" --> ui
+    ui -- "REST over /api" --> gateway
     agent -- "MCP: get_claim, search_policy,<br/>record_recommendation" --> gateway
-    gateway --> db
-    worker --> db
-    worker --> store
-    worker -- "one vote per model" --> models
-    agent -- "reasoning" --> models
-    gateway -- "query embeddings" --> models
+    intake -- "Writes files" --> store
+    intake -- "Registers claim and documents" --> db
+    worker -- "Reads files" --> store
+    worker -- "Writes facts and checks" --> db
+    gateway -- "Reads and updates claims" --> db
+    worker -- "Extraction votes, one per vendor<br/>[gemini-3.6-flash, claude-haiku-5-5, gpt-6-luna]" --> providers
+    agent -- "Reasoning, Google<br/>[gemini-3.6-flash]" --> providers
+    gateway -- "Query embeddings, Google<br/>[gemini-embedding-2]" --> providers
 ```
 
+- **Files and records are kept apart.** The object store holds the original files, which are large
+  and never change after intake. Postgres holds everything structured: claims and their status,
+  each extracted fact with its agreement score, rule-check results, recommendations and status
+  history. Each document row stores the file's URI and SHA-256 fingerprint, which ties every fact
+  to the exact bytes it was read from.
 - **One gateway for live data** ([ADR 0003](adr/0003-python-claims-gateway.md)): the agent and the UI
   never touch the database directly. The agent proposes and the gateway decides, so a model can't
   approve its own recommendation.
@@ -65,16 +86,16 @@ flowchart TB
 
 ```mermaid
 flowchart LR
-    subgraph kind["Local: kind cluster (overlays/local)"]
-        k_apps["gateway · trust-worker · agent-service<br/>review-ui · seed job"]
+    subgraph kind["Local: kind (overlays/local)"]
+        k_apps["gateway, trust-worker, agent-service,<br/>review-ui, seed job"]
         k_pg[("Postgres<br/>StatefulSet")]
         k_pvc[("Documents<br/>PVC")]
         k_apps --> k_pg
         k_apps --> k_pvc
     end
 
-    subgraph gcp["GCP: GKE Autopilot (overlays/gcp + Terraform)"]
-        g_apps["gateway · trust-worker · agent-service<br/>review-ui · seed job"]
+    subgraph gcp["GCP: GKE Autopilot (overlays/gcp)"]
+        g_apps["gateway, trust-worker, agent-service,<br/>review-ui, seed job"]
         g_proxy["Cloud SQL Auth Proxy<br/><i>[native sidecar]</i>"]
         g_sql[("Cloud SQL<br/>Postgres 17, private IP")]
         g_gcs[("Cloud Storage<br/>bucket")]
