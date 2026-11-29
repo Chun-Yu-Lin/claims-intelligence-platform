@@ -19,7 +19,22 @@ make up                 # Postgres, seed 20 dev claims (SEED_LIMIT), gateway, tr
 
 - Review UI: <http://localhost:5173>
 - Gateway API docs: <http://localhost:8000/docs> · MCP endpoint: `http://localhost:8000/agent/mcp`
-- Evals (free, replay recorded model calls): `make synth && make eval-reports` → `evals/reports/phase2b-*.md`
+- Evals (free, replay recorded model calls on the committed dataset): `make eval-reports` → `evals/reports/`
+
+### On Kubernetes (local)
+
+The same images run on a local [kind](https://kind.sigs.k8s.io) cluster from the Kustomize
+`local` overlay (ADR 0008):
+
+```bash
+make k8s-up      # kind cluster, images, Secret from .env, Postgres, seed job, all services
+make k8s-smoke   # waits until the 20 seeded claims settle, then prints their statuses
+make k8s-down    # deletes the cluster
+```
+
+The review UI is on <http://localhost:8080>. The `gcp` overlay and the Terraform in
+`infra/terraform` describe the same system on GKE Autopilot with Cloud SQL, Cloud Storage and
+Vertex AI Gemini; see [`infra/terraform/README.md`](infra/terraform/README.md) to deploy it.
 
 ## Development
 
@@ -28,7 +43,10 @@ Debian/Ubuntu: `libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0`).
 
 ```bash
 make sync && make test && make ui-test
+make eval-gate   # what CI runs: reports regenerate unchanged and meet the domain-spec targets
 ```
+
+CI also validates the Terraform and both Kustomize overlays (kubeconform) and builds both images.
 
 ### Synthetic data and evals
 
@@ -106,7 +124,10 @@ forms do cover such ensuing water damage; this dataset's gold labels simplify it
 
 ## Known limitations
 
-- Static dev bearer tokens; real identity (OIDC / Workload Identity) arrives in Phase 4.
+- Static dev bearer tokens for the gateway and no user sign-in. On GCP the workloads use Workload
+  Identity, but the gcp overlay and Terraform have been validated, not applied: there is no project
+  yet, and there is one overlay rather than staging and prod.
+- Claude and OpenAI are called with API keys on every runtime; only Gemini moves to Vertex AI.
 - The policy corpus is small (40 clauses) and hand-written; search is vector-only, and there is no
   groundedness check of the rationale against the cited wording.
 - The gold labels treat wear-and-tear water damage as fully excluded, unlike real HO-3 ensuing-loss
@@ -117,6 +138,5 @@ forms do cover such ensuing water damage; this dataset's gold labels simplify it
 - The thresholds were chosen on 50 dev claims where every legitimate estimate and every inflated
   one sit far apart; real claims will overlap, and the ratio should be re-fitted on real data.
 - The PDF templates name fonts they do not embed, so rendering depends on each platform's fallback
-  font. The dataset is byte-reproducible per platform only: recorded eval calls from macOS will not
-  replay against a dataset built on Linux (see ADR 0004), and `make reset` keeps `data/synth` so
-  the Compose seed does not rebuild it inside Linux.
+  font. The dataset is therefore committed (ADR 0009): CI replays those exact bytes, and running
+  `make synth` on Linux produces PDFs the macOS-recorded cassettes do not match.

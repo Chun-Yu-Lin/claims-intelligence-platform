@@ -199,7 +199,7 @@ The order follows a **walking skeleton**: one claim flows end to end first, then
 | 2a. Realistic data | 100-claim dataset over 8 scenarios, all doc types plus photos, mess transforms, LLM narratives with a fact guard, more rule checks, in-process extraction eval with cassettes, accuracy on clean vs messy docs ([spec](phase-2a-messy-data-design.md)) | 1, 5 |
 | 2b. Trust measurement | Cross-model voting (Gemini, Claude, OpenAI), calibration (ECE), routing thresholds justified by data, consistency and agent evals ([spec](phase-2b-trust-measurement-design.md)) | 1, 5 |
 | 3. Policy retrieval | 40-clause HO-3 corpus, semantic search as an MCP tool, procedure-only agent prompt, retrieval recall and citation accuracy evals ([spec](phase-3-policy-retrieval-design.md)) | 2, 3 |
-| 4. Platform + GCP | Images, Terraform, GKE + Kustomize overlays, GitHub Actions with the eval gate, GCP adapters | 5, 6 |
+| 4. Platform + GCP | Images, Kustomize base with local (kind) and gcp overlays, Terraform for GKE Autopilot, GCS and Vertex Gemini adapters, CI eval gate ([spec](phase-4-platform-design.md)) | 5, 6 |
 | 5. Business case + docs | Model-routing experiment, cost model, value summary, C4 on GitHub Pages, demo scripts, tutorial | 7, 8 |
 
 **Known risk:** Phase 1 introduces five technologies at once (Postgres, ADK, FastMCP, React, LLM extraction). Its implementation plan must be broken into very small steps.
