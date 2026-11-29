@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from claims_evals.site_numbers import REPORTS_URL, build, count, pct, usd
+from claims_evals.site_numbers import REPORTS_URL, build, count, pct, usd, vendors
 
 PAGE = Path(__file__).resolve().parents[2] / "docs/site/index.html"
 
@@ -70,6 +70,7 @@ def reports(tmp_path):
                 "manual_cost_usd": 2250000.0,
                 "automated_cost_usd": 615330.0,
                 "reviewer_cost_usd": 594000.0,
+                "platform_cost_usd": 18000.0,
                 "net_saving_usd": 1634670.0,
                 "adjuster_hours_saved": 27600.0,
                 "reviewer_minutes_per_claim": 11.88,
@@ -95,7 +96,7 @@ def test_every_figure_has_value_display_kind_and_source(reports):
     assert numbers["auto_route_share"]["display"] == "26%"
     assert numbers["review_share"]["display"] == "74%"
     assert numbers["extraction_accuracy_clean"]["display"] == "99.6%"
-    assert numbers["voters_cheapest_safe_name"]["display"] == "c + o"
+    assert numbers["voters_cheapest_safe_name"]["display"] == "c and o"
     assert numbers["voters_single_wrong_full_min"]["value"] == 2
     assert numbers["assume_build_cost_usd"] == {
         "value": 150000.0,
@@ -103,15 +104,17 @@ def test_every_figure_has_value_display_kind_and_source(reports):
         "kind": "assumed",
         "source": "build",
     }
-    assert numbers["net_saving_year"]["display"] == "$1.6M"
+    assert numbers["net_saving_year"]["display"] == "$1.63M"
     assert numbers["net_saving_year_at_target"]["display"] == "$1.9M"
 
 
 def test_formats():
     assert pct(0.26) == "26%" and pct(0.996) == "99.6%"
     assert usd(0.0275) == "$0.0275" and usd(12.31) == "$12.31" and usd(594000) == "$594k"
-    assert usd(3330) == "$3,330" and usd(1634670) == "$1.6M"
+    assert usd(3330) == "$3,330" and usd(1634670) == "$1.63M" and usd(2_250_000) == "$2.25M"
     assert count(27600) == "27,600"
+    assert vendors("claude-haiku-5-5+gpt-6-luna") == "Claude and OpenAI"
+    assert vendors("gemini-3.6-flash+claude-haiku-5-5+gpt-6-luna") == "Gemini, Claude and OpenAI"
 
 
 def test_missing_report_is_named(reports):

@@ -7,7 +7,7 @@
   },
   "assume_adjuster_cost_per_hour_usd": {
     "value": 60.0,
-    "display": "$60.00",
+    "display": "$60",
     "kind": "assumed",
     "source": "Loaded adjuster cost per hour."
   },
@@ -115,13 +115,19 @@
   },
   "manual_cost_year": {
     "value": 2250000.0,
-    "display": "$2.2M",
+    "display": "$2.25M",
     "kind": "derived",
     "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
   },
   "model_cost_per_claim": {
     "value": 0.0666,
     "display": "$0.0666",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "model_cost_year": {
+    "value": 3329.91,
+    "display": "$3,330",
     "kind": "derived",
     "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
   },
@@ -133,19 +139,25 @@
   },
   "net_saving_year": {
     "value": 1634670.09,
-    "display": "$1.6M",
+    "display": "$1.63M",
     "kind": "derived",
     "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
   },
   "net_saving_year_at_target": {
     "value": 1778670.09,
-    "display": "$1.8M",
+    "display": "$1.78M",
     "kind": "derived",
     "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
   },
   "payback_months": {
     "value": 1.1,
     "display": "1.1",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "platform_cost_year": {
+    "value": 18000.0,
+    "display": "$18k",
     "kind": "derived",
     "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
   },
@@ -187,7 +199,7 @@
   },
   "voters_cheapest_safe_name": {
     "value": "claude-haiku-5-5+gpt-6-luna",
-    "display": "claude-haiku-5-5 + gpt-6-luna",
+    "display": "Claude and OpenAI",
     "kind": "measured",
     "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-voter-sets-test.md"
   },

@@ -24,7 +24,7 @@ def pct(x: float) -> str:
 
 def usd(x: float) -> str:
     if abs(x) >= 1_000_000:
-        return f"${x / 1_000_000:.1f}M"
+        return f"${x / 1_000_000:.2f}".rstrip("0").rstrip(".") + "M"
     if abs(x) >= 10_000:
         return f"${x / 1_000:.0f}k"
     if abs(x) >= 100:
@@ -32,6 +32,19 @@ def usd(x: float) -> str:
     if abs(x) >= 1:
         return f"${x:.2f}"
     return f"${x:.4f}"
+
+
+VENDORS = {"gemini": "Gemini", "claude": "Claude", "gpt": "OpenAI"}
+
+
+def vendors(name: str) -> str:
+    """'claude-haiku-5-5+gpt-6-luna' -> 'Claude and OpenAI'."""
+    names = [VENDORS.get(m.split("-")[0], m) for m in name.split("+")]
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+def whole_usd(x: float) -> str:
+    return f"${x:,.0f}" if abs(x) < 10_000 else usd(x)
 
 
 def count(x: float) -> str:
@@ -92,13 +105,7 @@ def build(reports_root: Path) -> dict[str, dict[str, Any]]:
     measured("voters_three_cost", vs, three["cost_per_claim_usd"], usd)
     measured("voters_three_wrong_full", vs, three["wrong_at_full_agreement"], count)
     measured("voters_cheapest_safe_cost", vs, safe["cost_per_claim_usd"], usd)
-    add(
-        "voters_cheapest_safe_name",
-        safe["name"],
-        lambda x: x.replace("+", " + "),
-        "measured",
-        f"{REPORTS_URL}{vs}.md",
-    )
+    add("voters_cheapest_safe_name", safe["name"], vendors, "measured", f"{REPORTS_URL}{vs}.md")
     measured(
         "voters_single_wrong_full_min",
         vs,
@@ -107,7 +114,7 @@ def build(reports_root: Path) -> dict[str, dict[str, Any]]:
     )
 
     for key, a in case["assumptions"].items():
-        fmt = usd if key.endswith("_usd") else count
+        fmt = whole_usd if key.endswith("_usd") else count
         add(f"assume_{key}", a["value"], fmt, "assumed", a["note"])
 
     y = case["annual"]
@@ -119,6 +126,8 @@ def build(reports_root: Path) -> dict[str, dict[str, Any]]:
     derived("manual_cost_year", y["manual_cost_usd"], usd)
     derived("automated_cost_year", y["automated_cost_usd"], usd)
     derived("reviewer_cost_year", y["reviewer_cost_usd"], usd)
+    derived("model_cost_year", y["model_cost_usd"], usd)
+    derived("platform_cost_year", y["platform_cost_usd"], usd)
     derived("net_saving_year", y["net_saving_usd"], usd)
     derived("hours_saved_year", y["adjuster_hours_saved"], count)
     derived("reviewer_minutes_per_claim", y["reviewer_minutes_per_claim"], lambda x: f"{x:.1f}")
