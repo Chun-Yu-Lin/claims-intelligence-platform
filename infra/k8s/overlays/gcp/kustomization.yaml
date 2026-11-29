@@ -1,0 +1,46 @@
+# GKE Autopilot. Before applying, replace PROJECT_ID with the project id
+# (sed -i '' s/PROJECT_ID/<id>/g infra/k8s/overlays/gcp/*.yaml); the other values match the
+# Terraform outputs in infra/terraform. DATABASE_URL and the API keys go in claims-secrets.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../base
+  - service-account.yaml
+images:
+  - name: claims-python
+    newName: europe-west1-docker.pkg.dev/PROJECT_ID/claims/claims-python
+    newTag: v1
+  - name: claims-ui
+    newName: europe-west1-docker.pkg.dev/PROJECT_ID/claims/claims-ui
+    newTag: v1
+patches:
+  - target: {kind: ConfigMap, name: claims-config}
+    patch: |-
+      - op: replace
+        path: /data/RUNTIME
+        value: gcp
+      - op: add
+        path: /data/GCP_PROJECT
+        value: PROJECT_ID
+      - op: add
+        path: /data/GCP_LOCATION
+        value: europe-west1
+      - op: add
+        path: /data/GCS_BUCKET
+        value: PROJECT_ID-claims-raw
+  - target: {kind: Deployment}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/serviceAccountName
+        value: claims-workload
+  - target: {kind: Job}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/serviceAccountName
+        value: claims-workload
+  # gateway, trust-worker and seed talk to Postgres; their migrate init container runs after
+  # the proxy sidecar because the sidecar is inserted first.
+  - target: {kind: Deployment, name: "gateway|trust-worker"}
+    path: cloud-sql-proxy.yaml
+  - target: {kind: Job, name: seed}
+    path: cloud-sql-proxy.yaml
