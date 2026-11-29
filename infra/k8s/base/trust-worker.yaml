@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: trust-worker
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: trust-worker
+  template:
+    metadata:
+      labels:
+        app: trust-worker
+    spec:
+      initContainers:
+        - name: migrate
+          image: claims-python
+          command: ["claims-migrate"]
+          envFrom:
+            - secretRef: {name: claims-secrets}  # first, so the ConfigMap below wins on any
+            - configMapRef: {name: claims-config}  # key both define (e.g. a local .env value)
+      containers:
+        - name: trust-worker
+          image: claims-python
+          command: ["trust-worker"]
+          envFrom:
+            - secretRef: {name: claims-secrets}  # first, so the ConfigMap below wins on any
+            - configMapRef: {name: claims-config}  # key both define (e.g. a local .env value)
+          volumeMounts:
+            - name: object-store
+              mountPath: /data/object_store
+          resources:
+            requests: {cpu: 100m, memory: 256Mi}
+      volumes:
+        - name: object-store
+          emptyDir: {}  # the local overlay swaps in a PVC; gcp uses Cloud Storage instead

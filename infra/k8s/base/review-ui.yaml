@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: review-ui
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: review-ui
+  template:
+    metadata:
+      labels:
+        app: review-ui
+    spec:
+      containers:
+        - name: review-ui
+          image: claims-ui
+          ports:
+            - containerPort: 80
+          readinessProbe:
+            httpGet: {path: /, port: 80}
+            periodSeconds: 5
+          resources:
+            requests: {cpu: 50m, memory: 64Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: review-ui
+spec:
+  selector:
+    app: review-ui
+  ports:
+    - port: 80
+      targetPort: 80

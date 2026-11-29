@@ -1,7 +1,7 @@
 # WeasyPrint on macOS finds Homebrew's pango through this path (harmless elsewhere).
 export DYLD_FALLBACK_LIBRARY_PATH := /opt/homebrew/lib
 
-.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset eval-dev eval-dev-record eval-test eval-test-record eval-calibration eval-thresholds eval-agent-dev-record eval-agent-test-record eval-reports eval-retrieval eval-retrieval-record eval-gate
+.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset eval-dev eval-dev-record eval-test eval-test-record eval-calibration eval-thresholds eval-agent-dev-record eval-agent-test-record eval-reports eval-retrieval eval-retrieval-record eval-gate k8s-up k8s-smoke k8s-down
 
 sync:
 	uv sync --all-packages
@@ -101,3 +101,19 @@ eval-retrieval-record:
 eval-gate: eval-reports
 	git diff --exit-code evals/reports
 	uv run eval-gate
+
+# Local Kubernetes on kind (needs kind). The UI is on http://localhost:8080.
+k8s-up:
+	kind create cluster --name claims --config infra/k8s/kind-config.yaml
+	docker build -f Dockerfile.python -t claims-python:dev .
+	docker build -t claims-ui:dev services/review_ui
+	kind load docker-image claims-python:dev claims-ui:dev --name claims
+	kubectl create secret generic claims-secrets --from-env-file=.env
+	kubectl apply -k infra/k8s/overlays/local
+	kubectl wait --for=condition=complete job/seed --timeout=600s
+
+k8s-smoke:
+	./infra/k8s/smoke.sh
+
+k8s-down:
+	kind delete cluster --name claims

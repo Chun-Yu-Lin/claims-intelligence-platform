@@ -1,0 +1,10 @@
+# Shared by the seed job and the trust worker (kind runs a single node, so ReadWriteOnce works).
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: object-store
+spec:
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests:
+      storage: 1Gi

@@ -1,0 +1,59 @@
+# Local Kubernetes on kind: in-cluster Postgres, a PVC for documents, images loaded with
+# `kind load` (never pulled), and the UI on a NodePort mapped to http://localhost:8080.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../base
+  - postgres.yaml
+  - object-store.yaml
+images:
+  - name: claims-python
+    newName: claims-python
+    newTag: dev
+  - name: claims-ui
+    newName: claims-ui
+    newTag: dev
+patches:
+  - target: {kind: ConfigMap, name: claims-config}
+    patch: |-
+      - op: add
+        path: /data/DATABASE_URL
+        value: postgresql://claims:claims@postgres:5432/claims
+  - target: {kind: Deployment, name: "gateway|trust-worker|agent-service"}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/initContainers/0/imagePullPolicy
+        value: Never
+  - target: {kind: Job, name: seed}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/initContainers/0/imagePullPolicy
+        value: Never
+  - target: {kind: Deployment, name: "gateway|trust-worker|agent-service|review-ui"}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/containers/0/imagePullPolicy
+        value: Never
+  - target: {kind: Job, name: seed}
+    patch: |-
+      - op: add
+        path: /spec/template/spec/containers/0/imagePullPolicy
+        value: Never
+  - target: {kind: Deployment, name: trust-worker}
+    patch: |-
+      - op: replace
+        path: /spec/template/spec/volumes/0
+        value: {name: object-store, persistentVolumeClaim: {claimName: object-store}}
+  - target: {kind: Job, name: seed}
+    patch: |-
+      - op: replace
+        path: /spec/template/spec/volumes/0
+        value: {name: object-store, persistentVolumeClaim: {claimName: object-store}}
+  - target: {kind: Service, name: review-ui}
+    patch: |-
+      - op: add
+        path: /spec/type
+        value: NodePort
+      - op: add
+        path: /spec/ports/0/nodePort
+        value: 30080
