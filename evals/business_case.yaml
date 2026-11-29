@@ -1,0 +1,23 @@
+# Business inputs for the cost model (Phase 5 spec §3). Model costs and the auto-route share
+# are read from the committed eval reports.
+claims_per_year:
+  value: 50000
+  note: Water-damage claims handled in a year, freeze surge included.
+manual_minutes_per_claim:
+  value: 45
+  note: Intake and triage done fully by hand, from reading the documents to choosing a route.
+assisted_minutes_per_claim:
+  value: 15
+  note: An adjuster reviewing a claim sent to a person, with extracted facts and cited clauses.
+auto_route_minutes_per_claim:
+  value: 3
+  note: A spot check of a claim the system closes straight through.
+adjuster_cost_per_hour_usd:
+  value: 60
+  note: Loaded adjuster cost per hour.
+platform_cost_per_month_usd:
+  value: 1500
+  note: GKE Autopilot, Cloud SQL and storage, estimated from list prices.
+build_cost_usd:
+  value: 150000
+  note: One-off implementation and rollout.

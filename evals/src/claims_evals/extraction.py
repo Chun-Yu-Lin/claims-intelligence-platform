@@ -10,7 +10,7 @@ import json
 from collections import defaultdict
 from collections.abc import Callable, Iterable, Sequence
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -60,11 +60,24 @@ class CheckRow:
 
 
 @dataclass(frozen=True)
+class RunRow:
+    """One model call on one document: what the voter-set experiment prices."""
+
+    claim_id: str
+    doc_key: str
+    model: str
+    cost_usd: float
+    latency_ms: int
+    failed: bool
+
+
+@dataclass(frozen=True)
 class ClaimResult:
     rows: list[FieldRow]
     checks: list[CheckRow]
     cost_usd: float
     latency_ms: int
+    runs: list[RunRow] = field(default_factory=list)
 
 
 def load_split(data_dir: Path, split: str) -> list[dict[str, Any]]:
@@ -130,10 +143,14 @@ def evaluate_claim(
     if misses:  # replay must fail loudly, not score a missing recording as a failed vote
         raise LLMCallFailed(misses[0])
 
-    rows, predicted, cost, latency = [], {}, 0.0, 0
+    rows, runs, predicted, cost, latency = [], [], {}, 0.0, 0
     for d, doc, _ in docs:
         key = d["doc_key"]
         doc_runs = [all_runs[(key, c.model)] for c in configs]
+        runs += [
+            RunRow(truth.claim_id, key, r.model, float(r.cost_usd), r.latency_ms, r.output is None)
+            for r in doc_runs
+        ]
         cost += sum(float(r.cost_usd) for r in doc_runs)
         latency += sum(r.latency_ms for r in doc_runs)
         gold = truth.gold(key)
@@ -178,7 +195,9 @@ def evaluate_claim(
         )
         for check_id in expected
     ]
-    return ClaimResult(rows=rows, checks=checks, cost_usd=round(cost, 6), latency_ms=latency)
+    return ClaimResult(
+        rows=rows, checks=checks, cost_usd=round(cost, 6), latency_ms=latency, runs=runs
+    )
 
 
 def evaluate_split(
@@ -328,6 +347,9 @@ def write_outputs(
     )
     (run_dir / "checks.jsonl").write_text(
         "".join(json.dumps(asdict(c)) + "\n" for res in results for c in res.checks)
+    )
+    (run_dir / "runs.jsonl").write_text(
+        "".join(json.dumps(asdict(r)) + "\n" for res in results for r in res.runs)
     )
     reports_root.mkdir(parents=True, exist_ok=True)
     (reports_root / f"phase2b-extraction-{split}.json").write_text(json.dumps(report, indent=2))

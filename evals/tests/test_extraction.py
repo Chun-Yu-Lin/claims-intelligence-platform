@@ -79,6 +79,20 @@ def test_record_then_replay_scores_a_perfect_extractor_at_100_percent(dataset, t
     assert set(first["votes"]) == {"fake-g", "fake-c", "fake-o"} and first["failed"] == []
     assert (tmp_path / "reports/phase2b-extraction-dev.md").exists()
 
+    runs = (tmp_path / "results/dev/ensemble/extract-v2/runs.jsonl").read_text().splitlines()
+    assert len(runs) == sum(len(r.runs) for r in replayed)
+    assert set(json.loads(runs[0])) == {
+        "claim_id",
+        "doc_key",
+        "model",
+        "cost_usd",
+        "latency_ms",
+        "failed",
+    }
+    for res in replayed:
+        assert sum(r.cost_usd for r in res.runs) == pytest.approx(res.cost_usd)
+        assert len(res.runs) == 3 * len({r.doc_key for r in res.runs})  # one per doc and model
+
 
 def test_replay_without_recordings_fails_loudly(dataset, tmp_path):
     replay = CassetteLLMClient(tmp_path / "empty", mode="replay")
@@ -166,3 +180,5 @@ def test_a_failing_model_lowers_agreement_and_is_recorded(dataset):
     r = results[0].rows[0]
     assert r.agreement == 2 / 3 and r.failed == ["fake-o"]
     assert set(r.votes) == {"fake-g", "fake-c"}
+    failed = {run.model for run in results[0].runs if run.failed}
+    assert failed == {"fake-o"}

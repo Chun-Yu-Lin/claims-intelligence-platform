@@ -1,0 +1,132 @@
+{
+  "measured": {
+    "extraction_cost_per_claim_usd": {
+      "value": 0.0275,
+      "source": "phase2b-extraction-test.cost_per_claim_usd"
+    },
+    "agent_cost_per_claim_usd": {
+      "value": 0.039098235,
+      "source": "phase3-agent-test.agent_cost_per_claim_usd"
+    },
+    "auto_route_share": {
+      "value": 0.26,
+      "source": "phase3-agent-test.auto_route_share"
+    },
+    "auto_route_ceiling": {
+      "value": 0.34,
+      "source": "phase3-agent-test.auto_route_ceiling"
+    },
+    "wrong_auto_routes": {
+      "value": 0.0,
+      "source": "phase3-agent-test.wrong_auto_routes"
+    }
+  },
+  "assumptions": {
+    "claims_per_year": {
+      "value": 50000.0,
+      "note": "Water-damage claims handled in a year, freeze surge included."
+    },
+    "manual_minutes_per_claim": {
+      "value": 45.0,
+      "note": "Intake and triage done fully by hand, from reading the documents to choosing a route."
+    },
+    "assisted_minutes_per_claim": {
+      "value": 15.0,
+      "note": "An adjuster reviewing a claim sent to a person, with extracted facts and cited clauses."
+    },
+    "auto_route_minutes_per_claim": {
+      "value": 3.0,
+      "note": "A spot check of a claim the system closes straight through."
+    },
+    "adjuster_cost_per_hour_usd": {
+      "value": 60.0,
+      "note": "Loaded adjuster cost per hour."
+    },
+    "platform_cost_per_month_usd": {
+      "value": 1500.0,
+      "note": "GKE Autopilot, Cloud SQL and storage, estimated from list prices."
+    },
+    "build_cost_usd": {
+      "value": 150000.0,
+      "note": "One-off implementation and rollout."
+    }
+  },
+  "annual": {
+    "manual_cost_usd": 2250000.0,
+    "model_cost_usd": 3329.91,
+    "platform_cost_usd": 18000.0,
+    "reviewer_cost_usd": 594000.0,
+    "automated_cost_usd": 615329.91,
+    "net_saving_usd": 1634670.09,
+    "adjuster_hours_saved": 27600.0,
+    "reviewer_minutes_per_claim": 11.88,
+    "cost_per_claim_manual_usd": 45.0,
+    "cost_per_claim_automated_usd": 12.31,
+    "payback_months": 1.1
+  },
+  "sensitivity": [
+    {
+      "auto_route": "measured",
+      "auto_route_share": 0.26,
+      "assisted_minutes": 10,
+      "net_saving_usd": 1819670.09,
+      "payback_months": 0.99
+    },
+    {
+      "auto_route": "measured",
+      "auto_route_share": 0.26,
+      "assisted_minutes": 15.0,
+      "net_saving_usd": 1634670.09,
+      "payback_months": 1.1
+    },
+    {
+      "auto_route": "measured",
+      "auto_route_share": 0.26,
+      "assisted_minutes": 20,
+      "net_saving_usd": 1449670.09,
+      "payback_months": 1.24
+    },
+    {
+      "auto_route": "dataset ceiling",
+      "auto_route_share": 0.34,
+      "assisted_minutes": 10,
+      "net_saving_usd": 1847670.09,
+      "payback_months": 0.97
+    },
+    {
+      "auto_route": "dataset ceiling",
+      "auto_route_share": 0.34,
+      "assisted_minutes": 15.0,
+      "net_saving_usd": 1682670.09,
+      "payback_months": 1.07
+    },
+    {
+      "auto_route": "dataset ceiling",
+      "auto_route_share": 0.34,
+      "assisted_minutes": 20,
+      "net_saving_usd": 1517670.09,
+      "payback_months": 1.19
+    },
+    {
+      "auto_route": "target",
+      "auto_route_share": 0.5,
+      "assisted_minutes": 10,
+      "net_saving_usd": 1903670.09,
+      "payback_months": 0.95
+    },
+    {
+      "auto_route": "target",
+      "auto_route_share": 0.5,
+      "assisted_minutes": 15.0,
+      "net_saving_usd": 1778670.09,
+      "payback_months": 1.01
+    },
+    {
+      "auto_route": "target",
+      "auto_route_share": 0.5,
+      "assisted_minutes": 20,
+      "net_saving_usd": 1653670.09,
+      "payback_months": 1.09
+    }
+  ]
+}

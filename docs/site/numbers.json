@@ -1,0 +1,236 @@
+{
+  "agent_cost_per_claim": {
+    "value": 0.0391,
+    "display": "$0.0391",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase3-agent-test.md"
+  },
+  "assume_adjuster_cost_per_hour_usd": {
+    "value": 60.0,
+    "display": "$60",
+    "kind": "assumed",
+    "source": "Loaded adjuster cost per hour."
+  },
+  "assume_assisted_minutes_per_claim": {
+    "value": 15.0,
+    "display": "15",
+    "kind": "assumed",
+    "source": "An adjuster reviewing a claim sent to a person, with extracted facts and cited clauses."
+  },
+  "assume_auto_route_minutes_per_claim": {
+    "value": 3.0,
+    "display": "3",
+    "kind": "assumed",
+    "source": "A spot check of a claim the system closes straight through."
+  },
+  "assume_build_cost_usd": {
+    "value": 150000.0,
+    "display": "$150k",
+    "kind": "assumed",
+    "source": "One-off implementation and rollout."
+  },
+  "assume_claims_per_year": {
+    "value": 50000.0,
+    "display": "50,000",
+    "kind": "assumed",
+    "source": "Water-damage claims handled in a year, freeze surge included."
+  },
+  "assume_manual_minutes_per_claim": {
+    "value": 45.0,
+    "display": "45",
+    "kind": "assumed",
+    "source": "Intake and triage done fully by hand, from reading the documents to choosing a route."
+  },
+  "assume_platform_cost_per_month_usd": {
+    "value": 1500.0,
+    "display": "$1,500",
+    "kind": "assumed",
+    "source": "GKE Autopilot, Cloud SQL and storage, estimated from list prices."
+  },
+  "auto_route_ceiling": {
+    "value": 0.34,
+    "display": "34%",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase3-agent-test.md"
+  },
+  "auto_route_share": {
+    "value": 0.26,
+    "display": "26%",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase3-agent-test.md"
+  },
+  "automated_cost_year": {
+    "value": 615329.91,
+    "display": "$615k",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "citation_accuracy": {
+    "value": 0.98,
+    "display": "98%",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase3-agent-test.md"
+  },
+  "cost_per_claim_automated": {
+    "value": 12.31,
+    "display": "$12.31",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "cost_per_claim_manual": {
+    "value": 45.0,
+    "display": "$45.00",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "ece": {
+    "value": 0.0037,
+    "display": "0.004",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase2b-calibration-test.md"
+  },
+  "extraction_accuracy_clean": {
+    "value": 0.9963,
+    "display": "99.6%",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase2b-extraction-test.md"
+  },
+  "extraction_accuracy_messy": {
+    "value": 1.0,
+    "display": "100%",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase2b-extraction-test.md"
+  },
+  "extraction_cost_per_claim": {
+    "value": 0.0275,
+    "display": "$0.0275",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase2b-extraction-test.md"
+  },
+  "hours_saved_year": {
+    "value": 27600.0,
+    "display": "27,600",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "manual_cost_year": {
+    "value": 2250000.0,
+    "display": "$2.25M",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "model_cost_per_claim": {
+    "value": 0.0666,
+    "display": "$0.0666",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "model_cost_year": {
+    "value": 3329.91,
+    "display": "$3,330",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "n_test_claims": {
+    "value": 50,
+    "display": "50",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase2b-extraction-test.md"
+  },
+  "net_saving_year": {
+    "value": 1634670.09,
+    "display": "$1.63M",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "net_saving_year_at_target": {
+    "value": 1778670.09,
+    "display": "$1.78M",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "payback_months": {
+    "value": 1.1,
+    "display": "1.1",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "platform_cost_year": {
+    "value": 18000.0,
+    "display": "$18k",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "recall_at_5": {
+    "value": 1.0,
+    "display": "100%",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase3-retrieval.md"
+  },
+  "review_share": {
+    "value": 0.74,
+    "display": "74%",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase3-agent-test.md"
+  },
+  "reviewer_cost_year": {
+    "value": 594000.0,
+    "display": "$594k",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "reviewer_minutes_per_claim": {
+    "value": 11.88,
+    "display": "11.9",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "route_accuracy": {
+    "value": 1.0,
+    "display": "100%",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase3-agent-test.md"
+  },
+  "triage_cost_reduction": {
+    "value": 0.7264,
+    "display": "73%",
+    "kind": "derived",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-business-case.md"
+  },
+  "voters_cheapest_safe_cost": {
+    "value": 0.0042,
+    "display": "$0.0042",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-voter-sets-test.md"
+  },
+  "voters_cheapest_safe_name": {
+    "value": "claude-haiku-5-5+gpt-6-luna",
+    "display": "Claude and OpenAI",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-voter-sets-test.md"
+  },
+  "voters_single_wrong_full_min": {
+    "value": 2,
+    "display": "2",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-voter-sets-test.md"
+  },
+  "voters_three_cost": {
+    "value": 0.0275,
+    "display": "$0.0275",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-voter-sets-test.md"
+  },
+  "voters_three_wrong_full": {
+    "value": 0,
+    "display": "0",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase5-voter-sets-test.md"
+  },
+  "wrong_auto_routes": {
+    "value": 0.0,
+    "display": "0%",
+    "kind": "measured",
+    "source": "https://github.com/Chun-Yu-Lin/claims-intelligence-platform/blob/main/evals/reports/phase3-agent-test.md"
+  }
+}

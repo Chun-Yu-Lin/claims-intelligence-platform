@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claims triage platform</title>
+<meta name="description" content="An AI-assisted triage platform for freeze-surge water-damage claims: what it does, what it measured, what it saves, and how it stays safe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #EEF2F1;
+    --sheet: #F7F9F8;
+    --ink: #1C2628;
+    --cobalt: #2B45C8;
+    --highlighter: #F2E35E;
+    --slate: #5D6B6E;
+    --rule: rgba(43, 69, 200, 0.22);
+    --t-sm: 0.875rem;
+    --t-base: 1.0625rem;
+    --t-md: 1.3125rem;
+    --t-lg: 1.625rem;
+    --t-xl: 2.0625rem;
+    --t-hero: clamp(2.25rem, 1.3rem + 3.4vw, 3.6rem);
+    --rail: 10rem;
+    --main: 46rem;
+    --gap: 3.5rem;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 2rem; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Archivo", system-ui, sans-serif;
+    font-size: var(--t-base);
+    line-height: 1.6;
+    font-variation-settings: "wdth" 100;
+  }
+  a { color: var(--cobalt); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; border-radius: 2px; }
+  p { margin: 0 0 1rem; }
+  .n { font-variant-numeric: tabular-nums; }
+
+  .page {
+    max-width: calc(var(--rail) + var(--gap) + var(--main) + 4rem);
+    margin: 0 auto;
+    padding: 0 2rem 4rem;
+    display: grid;
+    grid-template-columns: var(--rail) minmax(0, var(--main));
+    column-gap: var(--gap);
+  }
+  .page > * { grid-column: 2; }
+  .page > .masthead, .page > .path-figure, .page > .banner { grid-column: 1 / 3; }
+
+  .masthead { padding: 5rem 0 0; }
+  h1 {
+    font-size: var(--t-hero);
+    line-height: 1.05;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+    margin: 0 0 1.5rem;
+    max-width: 22ch;
+    text-wrap: balance;
+    font-variation-settings: "wdth" 125;
+  }
+  .dek { font-size: var(--t-md); line-height: 1.5; max-width: 36em; margin: 0; text-wrap: pretty; }
+
+  .n-measured {
+    color: var(--ink);
+    text-decoration: none;
+    padding: 0 0.22em;
+    margin: 0 -0.05em;
+    background: linear-gradient(100deg, transparent 0.12em, var(--highlighter) 0.28em,
+      var(--highlighter) calc(100% - 0.28em), transparent calc(100% - 0.12em));
+    background-size: 100% 78%;
+    background-position: 0 62%;
+    background-repeat: no-repeat;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  a.n-measured:hover { text-decoration: underline; text-decoration-color: var(--cobalt); }
+
+  /* Hero: the claim's path */
+  .path-figure { margin: 3.5rem 0 0; padding-top: 2rem; border-top: 1px solid var(--rule); }
+  .path-figure figcaption { color: var(--slate); font-size: var(--t-sm); margin-top: 1.25rem; }
+  .path {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) minmax(0, 1.45fr);
+  }
+  .step { position: relative; padding: 1.6rem 0.9rem 0 0; }
+  .step::before {
+    content: "";
+    position: absolute;
+    top: 6px; left: 0; right: 0;
+    height: 2px;
+    background: var(--cobalt);
+    transform-origin: left center;
+    animation: draw 420ms cubic-bezier(.3, .7, .2, 1) both;
+    animation-delay: calc(var(--i) * 110ms);
+  }
+  .step::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: var(--paper);
+    border: 2px solid var(--cobalt);
+  }
+  .step b, .branch b { display: block; font-weight: 600; line-height: 1.3; margin-bottom: 0.3rem; }
+  .step span, .branch .what { display: block; font-size: var(--t-sm); color: var(--slate); line-height: 1.45; }
+  .fork { position: relative; display: grid; gap: 1.5rem; }
+  .branch { position: relative; padding-left: 1.75rem; }
+  .branch::before {
+    content: "";
+    position: absolute;
+    top: 6px; left: 0;
+    width: 1.25rem; height: 2px;
+    background: var(--cobalt);
+    transform-origin: left center;
+    animation: draw 300ms ease-out both;
+    animation-delay: 600ms;
+  }
+  .branch.auto::after {
+    content: "";
+    position: absolute;
+    top: 6px; left: 0;
+    width: 2px;
+    height: calc(100% + 1.5rem);
+    background: var(--cobalt);
+    transform-origin: top center;
+    animation: drop 300ms ease-out both;
+    animation-delay: 560ms;
+  }
+  .branch .share {
+    display: block;
+    font-size: var(--t-xl);
+    line-height: 1;
+    font-weight: 650;
+    margin: -0.55rem 0 0.4rem;
+    font-variation-settings: "wdth" 125;
+  }
+  .branch .share .n-measured { background-size: 100% 46%; background-position: 0 88%; }
+  @keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes drop { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+
+  /* § rail */
+  .rail { grid-column: 1; grid-row: 3 / span 5; align-self: start; position: sticky; top: 2rem; margin-top: 5rem; }
+  .rail ol { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--rule); }
+  .rail a {
+    display: grid;
+    grid-template-columns: 2rem 1fr;
+    padding: 0.4rem 0 0.4rem 0.9rem;
+    margin-left: -1px;
+    border-left: 2px solid transparent;
+    color: var(--slate);
+    text-decoration: none;
+    font-size: var(--t-sm);
+    line-height: 1.35;
+  }
+  .rail a:hover { color: var(--ink); }
+  .rail a[aria-current="true"] { color: var(--ink); border-left-color: var(--cobalt); }
+  .rail .no { font-variation-settings: "wdth" 125; font-weight: 650; color: var(--cobalt); }
+
+  /* Sections */
+  .clause { padding-top: 3.25rem; margin-top: 3rem; border-top: 1px solid var(--rule); }
+  .clause-head { display: grid; grid-template-columns: 3.25rem 1fr; align-items: baseline; margin-bottom: 1.25rem; }
+  .clause-head .no { font-size: var(--t-lg); font-weight: 700; color: var(--cobalt); font-variation-settings: "wdth" 125; }
+  h2 { font-size: var(--t-xl); line-height: 1.12; font-weight: 620; margin: 0; font-variation-settings: "wdth" 125; }
+  h3 { font-size: var(--t-base); font-weight: 650; margin: 0 0 0.6rem; }
+  .body { padding-left: 3.25rem; }
+  .lead { font-size: var(--t-md); line-height: 1.45; }
+
+  /* §2 architecture */
+  .arch { display: grid; gap: 0; margin: 1.5rem 0 2rem; }
+  .tier { display: grid; grid-template-columns: 6.5rem 1fr; align-items: stretch; }
+  .tier-name { font-size: var(--t-sm); font-weight: 600; padding-top: 0.85rem; }
+  .boxes { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0.75rem; }
+  .box { background: var(--sheet); border: 1.5px solid var(--cobalt); border-radius: 4px; padding: 0.75rem 0.9rem; }
+  .box b { display: block; font-weight: 650; line-height: 1.25; }
+  .box span { display: block; font-size: var(--t-sm); color: var(--slate); line-height: 1.4; margin-top: 0.2rem; }
+  .box.external { border-style: dashed; }
+  .link { height: 1.6rem; margin-left: 6.5rem; position: relative; }
+  .link::before { content: ""; position: absolute; left: 50%; top: 0.2rem; bottom: 0.2rem; width: 2px; background: var(--cobalt); }
+  .link::after {
+    content: "";
+    position: absolute;
+    left: calc(50% - 4px);
+    bottom: 0.15rem;
+    border: 5px solid transparent;
+    border-top-color: var(--cobalt);
+    border-bottom: 0;
+  }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .split ul, .rules ul { margin: 0; padding: 0; list-style: none; }
+  .split li { padding: 0.55rem 0; border-top: 1px solid var(--rule); font-size: 0.98rem; line-height: 1.5; }
+
+  /* §3 results, §4 ledger */
+  .results, .ledger { width: 100%; border-collapse: collapse; margin: 0.25rem 0 1.25rem; font-size: 0.98rem; }
+  .results th, .results td, .ledger th, .ledger td { text-align: left; padding: 0.6rem 0.75rem 0.6rem 0; border-top: 1px solid var(--rule); vertical-align: baseline; }
+  .results thead th, .ledger thead th { font-size: var(--t-sm); font-weight: 600; color: var(--slate); border-top: 0; }
+  .results tbody th { font-weight: 450; }
+  .results .figure, .ledger .figure { text-align: right; white-space: nowrap; padding-right: 0; }
+  .results .target { color: var(--slate); white-space: nowrap; text-align: right; font-size: var(--t-sm); padding-right: 0; padding-left: 1rem; }
+  .ledger tr.indent th { padding-left: 1.25rem; font-weight: 400; color: var(--slate); }
+  .ledger tr.total th, .ledger tr.total td { border-top: 2px solid var(--ink); font-weight: 650; font-size: var(--t-md); }
+
+  /* §5 always / never */
+  .rules { display: grid; grid-template-columns: 1fr 1fr; background: var(--sheet); border-radius: 4px; }
+  .rules > div { padding: 1.25rem 1.4rem 1.4rem; }
+  .rules > div + div { border-left: 1px solid var(--rule); }
+  .rules h3 { display: flex; align-items: center; gap: 0.55rem; }
+  .rules h3::before { content: ""; width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 2px solid var(--cobalt); }
+  .rules .always h3::before { background: var(--cobalt); box-shadow: inset 0 0 0 2px var(--sheet); }
+  .rules .never h3::before { background: linear-gradient(45deg, transparent 44%, var(--cobalt) 44%, var(--cobalt) 56%, transparent 56%); }
+  .rules li { padding: 0.5rem 0; font-size: 0.98rem; line-height: 1.5; }
+  .rules li + li { border-top: 1px solid var(--rule); }
+
+  .banner { margin: 1.5rem 0 0; padding: 0.8rem 1rem; background: var(--sheet); border-left: 3px solid var(--cobalt); font-size: var(--t-sm); }
+  footer.colophon { margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--slate); font-size: var(--t-sm); }
+
+  @media (max-width: 1000px) {
+    .page { grid-template-columns: minmax(0, 1fr); padding: 0 1rem 3rem; }
+    .page > *, .page > .masthead, .page > .path-figure, .page > .banner { grid-column: 1; }
+    .rail { display: none; }
+  }
+  @media (max-width: 760px) {
+    .masthead { padding-top: 2.75rem; }
+    .path { grid-template-columns: minmax(0, 1fr); }
+    .step { padding: 0 0 1.4rem 2rem; }
+    .step::before { top: 0; bottom: 0; left: 6px; right: auto; width: 2px; height: auto; transform-origin: top center; animation-name: drop; }
+    .branch { padding-left: 2rem; }
+    .branch::before { left: 6px; width: 1.1rem; }
+    .branch.auto::after { left: 6px; }
+    .fork::before { content: ""; position: absolute; left: 6px; top: -1.4rem; height: calc(1.4rem + 6px); width: 2px; background: var(--cobalt); }
+    .clause-head { grid-template-columns: 3rem 1fr; }
+    .clause-head .no { font-size: var(--t-md); }
+    h2 { font-size: var(--t-lg); }
+    .body { padding-left: 0; }
+    .tier { grid-template-columns: 1fr; }
+    .tier-name { padding: 0 0 0.5rem; }
+    .boxes { grid-auto-flow: row; }
+    .link { margin-left: 0; }
+    .split, .rules { grid-template-columns: 1fr; }
+    .rules > div + div { border-left: 0; border-top: 1px solid var(--rule); }
+    .results .target { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <h1>Cut water-claim triage cost by <span class="n" data-n="triage_cost_reduction">–</span> and free <span class="n" data-n="hours_saved_year">–</span> adjuster hours a year</h1>
+    <p class="dek">Three AI models read every claim packet with <span class="n" data-n="extraction_accuracy_clean">–</span> accuracy, an agent proposes coverage citing the policy, and code-enforced gates close <span class="n" data-n="auto_route_share">–</span> of claims straight through with <span class="n" data-n="wrong_auto_routes">–</span> closed wrongly. Net saving: <span class="n" data-n="net_saving_year">–</span> a year.</p>
+  </header>
+
+  <p class="banner" id="no-numbers" hidden>The figures load from <code>numbers.json</code>. Serve this folder to see them: <code>python -m http.server -d docs/site</code>.</p>
+
+  <figure class="path-figure" aria-labelledby="path-caption">
+    <ol class="path">
+      <li class="step" style="--i:0"><b>Packet arrives</b><span>Notice of loss, declarations, invoices, estimate, photos</span></li>
+      <li class="step" style="--i:1"><b>Facts extracted</b><span>Three models from different vendors vote on every fact</span></li>
+      <li class="step" style="--i:2"><b>Rules checked</b><span>Policy term, dates, arithmetic, photos</span></li>
+      <li class="step" style="--i:3"><b>Agent proposes</b><span>Route and coverage, citing policy clauses</span></li>
+      <li class="step" style="--i:4"><b>Gates decide</b><span>Five checks in code, not in the model</span></li>
+      <li class="fork">
+        <div class="branch auto">
+          <span class="share"><span class="n" data-n="auto_route_share">–</span></span>
+          <b>Closed straight through</b>
+          <span class="what">One in ten pulled for quality review</span>
+        </div>
+        <div class="branch review">
+          <span class="share"><span class="n" data-n="review_share">–</span></span>
+          <b>Sent to an adjuster</b>
+          <span class="what">With facts, flags and cited clauses assembled</span>
+        </div>
+      </li>
+    </ol>
+    <figcaption id="path-caption">Share of <span class="n" data-n="n_test_claims">–</span> held-out test claims taking each branch.</figcaption>
+  </figure>
+
+  <nav class="rail" aria-label="Sections">
+    <ol>
+      <li><a href="#s1"><span class="no">§1</span><span>The problem</span></a></li>
+      <li><a href="#s2"><span class="no">§2</span><span>The solution</span></a></li>
+      <li><a href="#s3"><span class="no">§3</span><span>The evidence</span></a></li>
+      <li><a href="#s4"><span class="no">§4</span><span>The value</span></a></li>
+      <li><a href="#s5"><span class="no">§5</span><span>Risk controls</span></a></li>
+    </ol>
+  </nav>
+
+  <section class="clause" id="s1" aria-labelledby="t1">
+    <header class="clause-head"><span class="no">§1</span><h2 id="t1">The problem</h2></header>
+    <div class="body">
+      <p class="lead">A hard freeze bursts pipes across a region in days, and water claims arrive in a wave.</p>
+      <p>Every packet holds the same six documents, and an adjuster reads and cross-checks all of them before deciding anything: <span class="n" data-n="assume_manual_minutes_per_claim">–</span> minutes a claim, <span class="n" data-n="assume_claims_per_year">–</span> claims a year.</p>
+    </div>
+  </section>
+
+  <section class="clause" id="s2" aria-labelledby="t2">
+    <header class="clause-head"><span class="no">§2</span><h2 id="t2">The solution</h2></header>
+    <div class="body">
+      <p class="lead">Machines do the reading and cross-checking. Adjusters make the decisions.</p>
+      <div class="arch" role="img" aria-label="Architecture: the adjuster uses the review UI; the trust worker, claims gateway and agent make up the platform; three model vendors and two data stores sit underneath.">
+        <div class="tier">
+          <div class="tier-name">People</div>
+          <div class="boxes">
+            <div class="box"><b>Review UI</b><span>Adjusters review, approve or override</span></div>
+          </div>
+        </div>
+        <div class="link" aria-hidden="true"></div>
+        <div class="tier">
+          <div class="tier-name">Platform</div>
+          <div class="boxes">
+            <div class="box"><b>Trust worker</b><span>Extracts every fact by three-vendor vote, runs six rule checks</span></div>
+            <div class="box"><b>Claims gateway</b><span>Searches the policy, enforces five gates in code</span></div>
+            <div class="box"><b>Agent</b><span>Proposes route and coverage, citing clauses</span></div>
+          </div>
+        </div>
+        <div class="link" aria-hidden="true"></div>
+        <div class="tier">
+          <div class="tier-name">Models and data</div>
+          <div class="boxes">
+            <div class="box external"><b>Gemini, Claude, OpenAI</b><span>One extraction vote each</span></div>
+            <div class="box"><b>Postgres</b><span>Claims, facts, decisions, history</span></div>
+            <div class="box"><b>Document store</b><span>Original PDFs and photos</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="split">
+        <div>
+          <h3>The platform</h3>
+          <ul>
+            <li>Reads every document and votes on every fact</li>
+            <li>Proposes route and coverage, citing the policy</li>
+            <li>Closes a claim only when all five gates pass</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Adjusters</h3>
+          <ul>
+            <li>Decide every claim that fails a gate</li>
+            <li>Make every denial and partial-coverage call</li>
+            <li>Review a 10% sample of auto-closed claims</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="clause" id="s3" aria-labelledby="t3">
+    <header class="clause-head"><span class="no">§3</span><h2 id="t3">The evidence</h2></header>
+    <div class="body">
+      <p>Measured on <span class="n" data-n="n_test_claims">–</span> held-out test claims, made messy on purpose with scans, missing fields and format changes.</p>
+      <table class="results">
+        <thead><tr><th scope="col">Measure</th><th scope="col" class="figure">Result</th><th scope="col" class="target">Target</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Facts read correctly, clean packets</th><td class="figure"><span class="n" data-n="extraction_accuracy_clean">–</span></td><td class="target">95%+</td></tr>
+          <tr><th scope="row">Facts read correctly, messy packets</th><td class="figure"><span class="n" data-n="extraction_accuracy_messy">–</span></td><td class="target">90%+</td></tr>
+          <tr><th scope="row">Calibration error (agreement vs. accuracy)</th><td class="figure"><span class="n" data-n="ece">–</span></td><td class="target">≤ 0.05</td></tr>
+          <tr><th scope="row">Right policy clause in the top five results</th><td class="figure"><span class="n" data-n="recall_at_5">–</span></td><td class="target">90%+</td></tr>
+          <tr><th scope="row">Agent cites the right clauses</th><td class="figure"><span class="n" data-n="citation_accuracy">–</span></td><td class="target">90%+</td></tr>
+          <tr><th scope="row">Claims wrongly closed straight through</th><td class="figure"><span class="n" data-n="wrong_auto_routes">–</span></td><td class="target">≤ 2%</td></tr>
+        </tbody>
+      </table>
+      <p>Voting across vendors is what makes agreement trustworthy: the best single model let <span class="n" data-n="voters_single_wrong_full_min">–</span> wrong facts through the gate, the three-vendor vote <span class="n" data-n="voters_three_wrong_full">–</span>.</p>
+    </div>
+  </section>
+
+  <section class="clause" id="s4" aria-labelledby="t4">
+    <header class="clause-head"><span class="no">§4</span><h2 id="t4">The value</h2></header>
+    <div class="body">
+      <table class="ledger">
+        <thead><tr><th scope="col">A year at <span class="n" data-n="assume_claims_per_year">–</span> claims</th><th scope="col" class="figure">Cost</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Manual triage, <span class="n" data-n="assume_manual_minutes_per_claim">–</span> minutes a claim at <span class="n" data-n="assume_adjuster_cost_per_hour_usd">–</span> an hour</th><td class="figure"><span class="n" data-n="manual_cost_year">–</span></td></tr>
+          <tr><th scope="row">With the platform</th><td class="figure"><span class="n" data-n="automated_cost_year">–</span></td></tr>
+          <tr class="indent"><th scope="row">Adjuster review, <span class="n" data-n="reviewer_minutes_per_claim">–</span> minutes a claim on average</th><td class="figure"><span class="n" data-n="reviewer_cost_year">–</span></td></tr>
+          <tr class="indent"><th scope="row">Platform at <span class="n" data-n="assume_platform_cost_per_month_usd">–</span> a month</th><td class="figure"><span class="n" data-n="platform_cost_year">–</span></td></tr>
+          <tr class="indent"><th scope="row">Model calls at <span class="n" data-n="model_cost_per_claim">–</span> a claim</th><td class="figure"><span class="n" data-n="model_cost_year">–</span></td></tr>
+          <tr class="total"><th scope="row">Net saving</th><td class="figure"><span class="n" data-n="net_saving_year">–</span></td></tr>
+        </tbody>
+      </table>
+      <p>Triage drops from <span class="n" data-n="cost_per_claim_manual">–</span> to <span class="n" data-n="cost_per_claim_automated">–</span> a claim, and a <span class="n" data-n="assume_build_cost_usd">–</span> build pays back in <span class="n" data-n="payback_months">–</span> months.</p>
+    </div>
+  </section>
+
+  <section class="clause" id="s5" aria-labelledby="t5">
+    <header class="clause-head"><span class="no">§5</span><h2 id="t5">Risk controls</h2></header>
+    <div class="body">
+      <div class="rules">
+        <div class="always">
+          <h3>The platform always</h3>
+          <ul>
+            <li>Checks five gates in code before closing a claim: unanimous facts, no flags, full coverage, fast-track, at most $10,000</li>
+            <li>Shows adjusters the facts, flags and cited clauses</li>
+            <li>Sends 10% of auto-closed claims to quality review</li>
+            <li>Logs every status change with who and why</li>
+          </ul>
+        </div>
+        <div class="never">
+          <h3>The platform never</h3>
+          <ul>
+            <li>Denies or partially covers a claim without an adjuster</li>
+            <li>Closes a claim above $10,000 on its own</li>
+            <li>Closes a claim when the models disagree</li>
+            <li>Ships a change that misses an accuracy target</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <p>Every figure is generated from the <a href="https://github.com/Chun-Yu-Lin/claims-intelligence-platform/tree/main/evals/reports">evaluation reports</a>. <a href="https://github.com/Chun-Yu-Lin/claims-intelligence-platform">Source on GitHub</a>.</p>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const fill = (numbers) => {
+    document.querySelectorAll("[data-n]").forEach((el) => {
+      const n = numbers[el.dataset.n];
+      if (!n) return;
+      if (n.kind === "measured") {
+        const a = document.createElement("a");
+        a.className = "n n-measured";
+        a.href = n.source;
+        a.textContent = n.display;
+        a.title = "Open the evaluation report";
+        el.replaceWith(a);
+        return;
+      }
+      el.textContent = n.display;
+    });
+  };
+  fetch("numbers.json")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(fill)
+    .catch(() => { document.getElementById("no-numbers").hidden = false; });
+
+  const links = new Map([...document.querySelectorAll(".rail a")].map((a) => [a.hash.slice(1), a]));
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      links.forEach((a) => a.removeAttribute("aria-current"));
+      links.get(e.target.id)?.setAttribute("aria-current", "true");
+    });
+  }, { rootMargin: "-30% 0px -60% 0px" });
+  document.querySelectorAll(".clause").forEach((s) => io.observe(s));
+})();
+</script>
+</body>
+</html>

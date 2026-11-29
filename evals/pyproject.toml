@@ -11,6 +11,7 @@ dependencies = [
     "agent-service",
     "uvicorn>=0.54",
     "testcontainers[postgres]>=4.15",
+    "pyyaml>=6.0.4",
 ]
 
 [project.scripts]
@@ -20,6 +21,9 @@ eval-agent = "claims_evals.agent:main"
 eval-thresholds = "claims_evals.thresholds:main"
 eval-retrieval = "claims_evals.retrieval:main"
 eval-gate = "claims_evals.gate:main"
+eval-routing = "claims_evals.routing:main"
+eval-business-case = "claims_evals.business_case:main"
+eval-site-numbers = "claims_evals.site_numbers:main"
 
 [tool.uv.sources]
 claims-core = { workspace = true }

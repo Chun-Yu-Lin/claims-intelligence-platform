@@ -1,7 +1,7 @@
 # WeasyPrint on macOS finds Homebrew's pango through this path (harmless elsewhere).
 export DYLD_FALLBACK_LIBRARY_PATH := /opt/homebrew/lib
 
-.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset eval-dev eval-dev-record eval-test eval-test-record eval-calibration eval-thresholds eval-agent-dev-record eval-agent-test-record eval-reports eval-retrieval eval-retrieval-record eval-gate k8s-up k8s-smoke k8s-down
+.PHONY: sync lint fmt test db-up db-down migrate synth ingest openapi ui-dev ui-test up down reset eval-dev eval-dev-record eval-test eval-test-record eval-calibration eval-thresholds eval-agent-dev-record eval-agent-test-record eval-reports eval-retrieval eval-retrieval-record eval-gate eval-routing k8s-up k8s-smoke k8s-down
 
 sync:
 	uv sync --all-packages
@@ -90,6 +90,10 @@ eval-reports:
 	uv run eval-retrieval --mode replay
 	uv run eval-agent --split dev --report-only
 	uv run eval-agent --split test --report-only
+	uv run eval-routing --split dev
+	uv run eval-routing --split test
+	uv run eval-business-case
+	uv run eval-site-numbers
 
 eval-retrieval:
 	uv run eval-retrieval --mode replay
@@ -99,7 +103,8 @@ eval-retrieval-record:
 
 # CI eval gate: reports regenerate unchanged and meet their targets.
 eval-gate: eval-reports
-	git diff --exit-code evals/reports
+	git diff --exit-code evals/reports docs/site/numbers.json
+	test -z "$$(git status --porcelain evals/reports docs/site)"
 	uv run eval-gate
 
 # Local Kubernetes on kind (needs kind). The UI is on http://localhost:8080.
