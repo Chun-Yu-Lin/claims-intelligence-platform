@@ -20,6 +20,7 @@ eval-agent = "claims_evals.agent:main"
 eval-thresholds = "claims_evals.thresholds:main"
 eval-retrieval = "claims_evals.retrieval:main"
 eval-gate = "claims_evals.gate:main"
+eval-routing = "claims_evals.routing:main"
 
 [tool.uv.sources]
 claims-core = { workspace = true }

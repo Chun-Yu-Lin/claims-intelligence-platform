@@ -1,0 +1,129 @@
+{
+  "split": "dev",
+  "n_claims": 50,
+  "n_fields": 994,
+  "models": [
+    "gemini-3.6-flash",
+    "claude-haiku-5-5",
+    "gpt-6-luna"
+  ],
+  "sets": [
+    {
+      "name": "gpt-6-luna",
+      "models": [
+        "gpt-6-luna"
+      ],
+      "accuracy": 0.998,
+      "accuracy_clean": 0.9984,
+      "accuracy_messy": 0.9972,
+      "gate_pass_share": 1.0,
+      "wrong_at_full_agreement": 2,
+      "wrong_at_full_agreement_share": 0.002,
+      "ece": null,
+      "cost_per_claim_usd": 0.0017,
+      "latency_ms_per_claim": 22572,
+      "frontier": true
+    },
+    {
+      "name": "claude-haiku-5-5",
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "accuracy": 0.995,
+      "accuracy_clean": 0.9984,
+      "accuracy_messy": 0.9889,
+      "gate_pass_share": 1.0,
+      "wrong_at_full_agreement": 5,
+      "wrong_at_full_agreement_share": 0.005,
+      "ece": null,
+      "cost_per_claim_usd": 0.0025,
+      "latency_ms_per_claim": 14074,
+      "frontier": false
+    },
+    {
+      "name": "claude-haiku-5-5+gpt-6-luna",
+      "models": [
+        "claude-haiku-5-5",
+        "gpt-6-luna"
+      ],
+      "accuracy": 0.995,
+      "accuracy_clean": 0.9984,
+      "accuracy_messy": 0.9889,
+      "gate_pass_share": 0.993,
+      "wrong_at_full_agreement": 0,
+      "wrong_at_full_agreement_share": 0.0,
+      "ece": 0.0015,
+      "cost_per_claim_usd": 0.0042,
+      "latency_ms_per_claim": 36645,
+      "frontier": true
+    },
+    {
+      "name": "gemini-3.6-flash",
+      "models": [
+        "gemini-3.6-flash"
+      ],
+      "accuracy": 0.993,
+      "accuracy_clean": 0.9953,
+      "accuracy_messy": 0.9889,
+      "gate_pass_share": 1.0,
+      "wrong_at_full_agreement": 7,
+      "wrong_at_full_agreement_share": 0.007,
+      "ece": null,
+      "cost_per_claim_usd": 0.0235,
+      "latency_ms_per_claim": 38978,
+      "frontier": false
+    },
+    {
+      "name": "gemini-3.6-flash+gpt-6-luna",
+      "models": [
+        "gemini-3.6-flash",
+        "gpt-6-luna"
+      ],
+      "accuracy": 0.993,
+      "accuracy_clean": 0.9953,
+      "accuracy_messy": 0.9889,
+      "gate_pass_share": 0.9909,
+      "wrong_at_full_agreement": 0,
+      "wrong_at_full_agreement_share": 0.0,
+      "ece": 0.0025,
+      "cost_per_claim_usd": 0.0251,
+      "latency_ms_per_claim": 61549,
+      "frontier": false
+    },
+    {
+      "name": "gemini-3.6-flash+claude-haiku-5-5",
+      "models": [
+        "gemini-3.6-flash",
+        "claude-haiku-5-5"
+      ],
+      "accuracy": 0.993,
+      "accuracy_clean": 0.9953,
+      "accuracy_messy": 0.9889,
+      "gate_pass_share": 0.9899,
+      "wrong_at_full_agreement": 1,
+      "wrong_at_full_agreement_share": 0.001,
+      "ece": 0.002,
+      "cost_per_claim_usd": 0.026,
+      "latency_ms_per_claim": 53051,
+      "frontier": false
+    },
+    {
+      "name": "gemini-3.6-flash+claude-haiku-5-5+gpt-6-luna",
+      "models": [
+        "gemini-3.6-flash",
+        "claude-haiku-5-5",
+        "gpt-6-luna"
+      ],
+      "accuracy": 0.999,
+      "accuracy_clean": 1.0,
+      "accuracy_messy": 0.9972,
+      "gate_pass_share": 0.9869,
+      "wrong_at_full_agreement": 0,
+      "wrong_at_full_agreement_share": 0.0,
+      "ece": 0.0034,
+      "cost_per_claim_usd": 0.0276,
+      "latency_ms_per_claim": 75623,
+      "frontier": false
+    }
+  ]
+}
